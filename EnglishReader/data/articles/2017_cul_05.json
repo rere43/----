@@ -1,0 +1,95 @@
+{
+  "id": "2017_cul_05",
+  "year": "2017",
+  "category": "Culture",
+  "title": "MeToo Movement Sparks Global Reckoning",
+  "title_zh": "MeToo运动引发全球清算",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "The MeToo movement exploded into public consciousness after allegations against Hollywood producer Harvey Weinstein triggered a cascade of revelations. Women across industries shared experiences of sexual harassment and assault using the hashtag. The movement exposed how powerful men had escaped accountability for decades.",
+      "translation": "在对好莱坞制片人哈维韦恩斯坦的指控引发一连串揭露之后，MeToo运动爆发进入公众意识。各行业的女性使用这个标签分享性骚扰和性侵犯的经历。这场运动揭露了有权势的男性如何几十年来逃脱问责。",
+      "vocab": [
+        {
+          "word": "allegations",
+          "phonetic": "/ˌæləˈɡeɪʃnz/",
+          "pos": "n.",
+          "definition": "Claims that someone has done wrong. 指控。",
+          "audio": "data/audio/vocab/allegations.mp3"
+        },
+        {
+          "word": "cascade",
+          "phonetic": "/kæˈskeɪd/",
+          "pos": "n.",
+          "definition": "A succession of events. 连锁反应。",
+          "audio": "data/audio/vocab/cascade.mp3"
+        },
+        {
+          "word": "accountability",
+          "phonetic": "/əˌkaʊntəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The obligation to accept responsibility. 问责。",
+          "audio": "data/audio/vocab/accountability.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Prominent figures in entertainment, media, politics, and business lost their positions after accusations became public. The swift consequences represented a dramatic shift from previous patterns of silence and protection. Organizations began reviewing their policies and procedures for handling harassment complaints.",
+      "translation": "娱乐、媒体、政治和商业领域的知名人物在指控公开后失去了职位。迅速的后果代表了与以往沉默和保护模式的巨大转变。各组织开始审查其处理骚扰投诉的政策和程序。",
+      "vocab": [
+        {
+          "word": "prominent",
+          "phonetic": "/ˈprɒmɪnənt/",
+          "pos": "adj.",
+          "definition": "Important or famous. 著名的。",
+          "audio": "data/audio/vocab/prominent.mp3"
+        },
+        {
+          "word": "swift",
+          "phonetic": "/swɪft/",
+          "pos": "adj.",
+          "definition": "Happening quickly. 迅速的。",
+          "audio": "data/audio/vocab/swift.mp3"
+        },
+        {
+          "word": "procedures",
+          "phonetic": "/prəˈsiːdʒəz/",
+          "pos": "n.",
+          "definition": "Established ways of doing things. 程序。",
+          "audio": "data/audio/vocab/procedures.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "The movement sparked debates about due process, the boundaries of acceptable behavior, and power dynamics in professional relationships. Some worried about potential overreach while others argued that meaningful change required uncomfortable conversations. Time magazine named the Silence Breakers as Person of the Year.",
+      "translation": "这场运动引发了关于正当程序、可接受行为的界限以及职业关系中权力动态的辩论。一些人担心可能的过度行为，而另一些人则认为有意义的变革需要令人不安的对话。时代杂志将打破沉默者评为年度人物。",
+      "vocab": [
+        {
+          "word": "due process",
+          "phonetic": "/djuː ˈprəʊses/",
+          "pos": "n.",
+          "definition": "Fair treatment through the legal system. 正当程序。",
+          "audio": "data/audio/vocab/dueprocess.mp3"
+        },
+        {
+          "word": "dynamics",
+          "phonetic": "/daɪˈnæmɪks/",
+          "pos": "n.",
+          "definition": "Forces that produce change. 动态，动力。",
+          "audio": "data/audio/vocab/dynamics.mp3"
+        },
+        {
+          "word": "overreach",
+          "phonetic": "/ˌəʊvəˈriːtʃ/",
+          "pos": "n.",
+          "definition": "Going beyond appropriate limits. 过度行为。",
+          "audio": "data/audio/vocab/overreach.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_cul_05_full.mp3"
+}

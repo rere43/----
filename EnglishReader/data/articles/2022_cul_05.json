@@ -1,0 +1,95 @@
+{
+  "id": "2022_cul_05",
+  "year": "2022",
+  "category": "Culture",
+  "title": "World Cup Captivates Global Audience",
+  "title_zh": "世界杯吸引全球观众",
+  "source": "BBC",
+  "audio": "data/audio/articles/2022_cul_05_full.mp3",
+  "chunks": [
+    {
+      "text": "The FIFA World Cup in Qatar became one of the most watched sporting events in history, despite controversies surrounding the host nation. Argentina's victory, led by Lionel Messi in what was likely his final World Cup, provided a storybook ending that captivated fans worldwide. The tournament showcased the unifying power of sport across cultural and political boundaries.",
+      "translation": "尽管围绕东道国存在争议，卡塔尔世界杯成为历史上收视率最高的体育赛事之一。阿根廷的胜利，由可能是最后一届世界杯的梅西领衔，提供了一个吸引全球球迷的童话般结局。这项赛事展示了体育跨越文化和政治边界的统一力量。",
+      "audio": "data/audio/articles/2022_cul_05_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "controversies",
+          "phonetic": "/ˈkɒntrəvɜːsiz/",
+          "pos": "n.",
+          "definition": "Prolonged public disagreements or debates. 争议，争论。",
+          "audio": "data/audio/vocab/controversies.mp3"
+        },
+        {
+          "word": "captivated",
+          "phonetic": "/ˈkæptɪveɪtɪd/",
+          "pos": "v.",
+          "definition": "Attracted and held the attention of. 吸引，迷住。",
+          "audio": "data/audio/vocab/captivated.mp3"
+        },
+        {
+          "word": "unifying",
+          "phonetic": "/ˈjuːnɪfaɪɪŋ/",
+          "pos": "adj.",
+          "definition": "Making or becoming united. 统一的，团结的。",
+          "audio": "data/audio/vocab/unifying.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The death of Queen Elizabeth II marked the end of an era for the British monarchy and prompted global reflection on colonialism and its legacy. The longest-reigning British monarch was mourned by millions, while others questioned the continued relevance of royal institutions. Her funeral became one of the most-watched broadcasts in television history.",
+      "translation": "伊丽莎白二世女王的去世标志着英国君主制一个时代的结束，并引发了全球对殖民主义及其遗产的反思。这位在位时间最长的英国君主受到数百万人的哀悼，而其他人则质疑皇室机构的持续相关性。她的葬礼成为电视史上收视率最高的转播之一。",
+      "audio": "data/audio/articles/2022_cul_05_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "monarchy",
+          "phonetic": "/ˈmɒnəki/",
+          "pos": "n.",
+          "definition": "A form of government with a monarch as head. 君主制，君主政体。",
+          "audio": "data/audio/vocab/monarchy.mp3"
+        },
+        {
+          "word": "colonialism",
+          "phonetic": "/kəˈləʊniəlɪzəm/",
+          "pos": "n.",
+          "definition": "The policy of acquiring political control over other countries. 殖民主义。",
+          "audio": "data/audio/vocab/colonialism.mp3"
+        },
+        {
+          "word": "relevance",
+          "phonetic": "/ˈreləvəns/",
+          "pos": "n.",
+          "definition": "The quality of being connected or appropriate. 相关性，关联。",
+          "audio": "data/audio/vocab/relevance.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Social media platforms faced increasing scrutiny over their impact on mental health and political discourse. Concerns about algorithmic amplification of divisive content and the spread of misinformation prompted calls for regulatory intervention. The debate over balancing free expression with platform responsibility intensified across democratic societies.",
+      "translation": "社交媒体平台因其对心理健康和政治话语的影响而面临越来越多的审查。对算法放大分裂性内容和虚假信息传播的担忧促使人们呼吁监管干预。在民主社会中，关于平衡言论自由与平台责任的辩论加剧。",
+      "audio": "data/audio/articles/2022_cul_05_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtəni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查，仔细检查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "amplification",
+          "phonetic": "/ˌæmplɪfɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of making something larger or more intense. 放大，扩大。",
+          "audio": "data/audio/vocab/amplification.mp3"
+        },
+        {
+          "word": "divisive",
+          "phonetic": "/dɪˈvaɪsɪv/",
+          "pos": "adj.",
+          "definition": "Tending to cause disagreement. 分裂的，引起分歧的。",
+          "audio": "data/audio/vocab/divisive.mp3"
+        }
+      ]
+    }
+  ]
+}

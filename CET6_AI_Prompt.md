@@ -10,29 +10,48 @@
 2. **段落长度**：每段 2-4 句，整篇约 100-120 词。
 3. **内容完整**：包含 `id`, `year`, `category`, `title`, `title_zh`, `source`。
 4. **译文与生词**：每段提供完整译文及 3-5 个核心词汇（带音标、词性、中英释义）。
-5. **JSON Format:** 仅输出 JSON。注意 `chunks` 中预留 `audio` 字段。
+5. **JSON Format:** 仅输出 JSON。`audio` 字段可留空，运行时自动识别。
 
 ```json
 {
   "id": "YYYY_cat_NN",
   "year": "YYYY",
-  "category": "Technology", 
+  "category": "Technology",
   "title": "Title",
   "title_zh": "中文标题",
   "source": "Source",
-  "audio": "", // 预留整篇朗读
   "chunks": [
     {
       "text": "Paragraph 1...",
       "translation": "译文 1...",
-      "audio": "", // 预留分段朗读
-      "vocab": [...] 
+      "vocab": [...]
     },
-    { "text": "Paragraph 2...", "translation": "译文 2...", "audio": "", "vocab": [...] },
-    { "text": "Paragraph 3...", "translation": "译文 3...", "audio": "", "vocab": [...] }
+    { "text": "Paragraph 2...", "translation": "译文 2...", "vocab": [...] },
+    { "text": "Paragraph 3...", "translation": "译文 3...", "vocab": [...] }
   ]
 }
 ```
+---
+
+## 命名规范 (运行时自动识别)
+
+应用会根据以下命名约定**自动推断音频路径**，无需在 JSON 中手动填写：
+
+| 类型 | 命名格式 | 示例 |
+|------|----------|------|
+| 文章 ID | `{year}_{category}_{number}` | `2024_tec_06` |
+| 文章文件 | `{id}.json` | `2024_tec_06.json` |
+| 全文音频 | `{id}_full.mp3` | `2024_tec_06_full.mp3` |
+| 段落音频 | `{id}_chunk_{n}.mp3` | `2024_tec_06_chunk_0.mp3` |
+| 词汇音频 | `{word}.mp3` (小写字母数字) | `malicious.mp3` |
+
+**Category 缩写：**
+- `eco` - Economy (经济)
+- `tec` - Technology (科技)
+- `edu` - Education (教育)
+- `env` - Environment (环境)
+- `cul` - Culture (文化)
+
 ---
 
 ## 文章更新流程
@@ -40,14 +59,24 @@
 ### 步骤 1: 生成文章 JSON 文件
 使用上述提示词生成指定年份的文章，保存到 `EnglishReader/data/articles/`。
 
-### 步骤 2: 更新 manifest.json
-将新文章条目添加到 `manifest.json`，保持年份降序。
+### 步骤 2: 自动生成 manifest.json
+运行脚本自动扫描 articles 目录并生成索引：
+
+```bash
+python generate_manifest.py
+```
+
+脚本会自动：
+- 扫描所有 `.json` 文章文件
+- 提取 `id`, `year`, `category`, `title`, `title_zh`
+- 按年份降序排列
+- 输出到 `manifest.json`
 
 ### 步骤 3: 批量生成音频 (高性能并发分段版)
 运行此脚本。它会为每篇文章生成：
-1. **全文朗读** (`id_full.mp3`)
-2. **分段朗读** (`id_chunk_0.mp3` 等)
-3. **生词朗读** (`word.mp3`)
+1. **全文朗读** (`{id}_full.mp3`)
+2. **分段朗读** (`{id}_chunk_{n}.mp3`)
+3. **生词朗读** (`{word}.mp3`)
 
 **脚本代码 (`generate_audio.py`)：**
 ```python
@@ -113,4 +142,96 @@ async def main():
     print("Done!")
 
 if __name__ == "__main__": asyncio.run(main())
+```
+
+### 步骤 4: 检查并修复缺失音频
+如果音频生成过程中出现失败（0字节文件或缺失），运行修复脚本：
+
+```bash
+python fix_missing_audio.py
+```
+
+脚本会自动：
+- 扫描所有文章 JSON，提取所需音频列表
+- 检测缺失文件（不存在）和损坏文件（0字节）
+- 仅重新生成有问题的音频文件
+
+**脚本代码 (`fix_missing_audio.py`)：**
+```python
+"""
+检查并修复缺失/损坏的音频文件
+"""
+import json, os, asyncio, edge_tts
+
+VOICE = "en-US-JennyNeural"
+CONCURRENCY_LIMIT = 10
+BASE_DIR = "EnglishReader/data"
+ARTICLES_DIR = os.path.join(BASE_DIR, "articles")
+AUDIO_DIR = os.path.join(BASE_DIR, "audio")
+
+def get_safe_word(word):
+    return "".join(filter(str.isalnum, word)).lower()
+
+def check_audio_file(path):
+    return os.path.exists(path) and os.path.getsize(path) > 0
+
+def scan_missing_audio():
+    missing = {"articles": [], "vocab": []}
+    vocab_checked = set()
+
+    for filename in os.listdir(ARTICLES_DIR):
+        if not filename.endswith('.json'): continue
+        with open(os.path.join(ARTICLES_DIR, filename), 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        article_id = data['id']
+
+        # 全文音频
+        full_path = os.path.join(AUDIO_DIR, "articles", f"{article_id}_full.mp3")
+        if not check_audio_file(full_path):
+            full_text = f"{data['title']}.\n\n" + " ".join([c['text'] for c in data['chunks']])
+            missing["articles"].append({"path": full_path, "text": full_text})
+
+        # 分段音频 + 词汇音频
+        for i, chunk in enumerate(data['chunks']):
+            chunk_path = os.path.join(AUDIO_DIR, "articles", f"{article_id}_chunk_{i}.mp3")
+            if not check_audio_file(chunk_path):
+                missing["articles"].append({"path": chunk_path, "text": chunk['text']})
+
+            for v in chunk.get('vocab', []):
+                safe_word = get_safe_word(v['word'])
+                if safe_word in vocab_checked: continue
+                vocab_checked.add(safe_word)
+                vocab_path = os.path.join(AUDIO_DIR, "vocab", f"{safe_word}.mp3")
+                if not check_audio_file(vocab_path):
+                    missing["vocab"].append({"path": vocab_path, "text": v['word']})
+
+    return missing
+
+async def gen_audio(text, path, semaphore):
+    async with semaphore:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.exists(path) and os.path.getsize(path) == 0:
+            os.remove(path)
+        try:
+            await edge_tts.Communicate(text, VOICE).save(path)
+            print(f"  ✓ {os.path.basename(path)}")
+        except Exception as e:
+            print(f"  ✗ {os.path.basename(path)}: {e}")
+
+async def fix_missing(missing):
+    total = len(missing["articles"]) + len(missing["vocab"])
+    if total == 0:
+        print("所有音频文件完整！")
+        return
+    print(f"发现 {total} 个缺失音频，开始修复...")
+    semaphore = asyncio.Semaphore(CONCURRENCY_LIMIT)
+    tasks = [gen_audio(item["text"], item["path"], semaphore)
+             for item in missing["articles"] + missing["vocab"]]
+    await asyncio.gather(*tasks)
+    print("修复完成！")
+
+if __name__ == "__main__":
+    missing = scan_missing_audio()
+    asyncio.run(fix_missing(missing))
 ```

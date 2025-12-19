@@ -1,0 +1,95 @@
+{
+  "id": "2018_edu_03",
+  "year": "2018",
+  "category": "Education",
+  "title": "Teachers Strike for Better Conditions",
+  "title_zh": "教师罢工争取更好条件",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "Teachers across the United States staged walkouts and strikes demanding higher pay and increased education funding. The movement began in West Virginia and spread to Oklahoma, Arizona, and other states. Educators protested years of stagnant wages and budget cuts that left schools without adequate resources.",
+      "translation": "美国各地的教师举行罢工，要求提高工资和增加教育经费。这场运动始于西弗吉尼亚州，并蔓延到俄克拉荷马州、亚利桑那州和其他州。教育工作者抗议多年来工资停滞不前和预算削减，导致学校缺乏足够的资源。",
+      "vocab": [
+        {
+          "word": "walkouts",
+          "phonetic": "/ˈwɔːkaʊts/",
+          "pos": "n.",
+          "definition": "Sudden departures as a form of protest. 罢工，退场抗议。",
+          "audio": "data/audio/vocab/walkouts.mp3"
+        },
+        {
+          "word": "stagnant",
+          "phonetic": "/ˈstæɡnənt/",
+          "pos": "adj.",
+          "definition": "Not growing or developing. 停滞的。",
+          "audio": "data/audio/vocab/stagnant.mp3"
+        },
+        {
+          "word": "adequate",
+          "phonetic": "/ˈædɪkwət/",
+          "pos": "adj.",
+          "definition": "Sufficient for a specific requirement. 足够的，充分的。",
+          "audio": "data/audio/vocab/adequate.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "The strikes highlighted the undervaluation of teaching as a profession and the challenges facing public education. Many teachers worked second jobs to make ends meet while purchasing classroom supplies with their own money. Public support for the strikes reflected growing recognition of education's importance and teachers' dedication.",
+      "translation": "罢工凸显了教学作为一种职业被低估以及公共教育面临的挑战。许多教师从事第二份工作以维持生计，同时用自己的钱购买教室用品。公众对罢工的支持反映了人们对教育重要性和教师奉献精神的日益认可。",
+      "vocab": [
+        {
+          "word": "undervaluation",
+          "phonetic": "/ˌʌndəˌvæljuˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of valuing something too low. 低估。",
+          "audio": "data/audio/vocab/undervaluation.mp3"
+        },
+        {
+          "word": "dedication",
+          "phonetic": "/ˌdedɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "Commitment to a task or purpose. 奉献，献身。",
+          "audio": "data/audio/vocab/dedication.mp3"
+        },
+        {
+          "word": "recognition",
+          "phonetic": "/ˌrekəɡˈnɪʃn/",
+          "pos": "n.",
+          "definition": "Acknowledgment of achievement or existence. 认可，承认。",
+          "audio": "data/audio/vocab/recognition.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Several states responded by approving pay raises and additional education funding. The activism inspired teachers in other countries to organize similar movements. The strikes demonstrated the power of collective action and renewed debates about education policy and the teaching profession's status in society.",
+      "translation": "几个州通过批准加薪和增加教育经费作为回应。这种行动主义激励了其他国家的教师组织类似的运动。罢工展示了集体行动的力量，并重新引发了关于教育政策和教师职业在社会中地位的辩论。",
+      "vocab": [
+        {
+          "word": "activism",
+          "phonetic": "/ˈæktɪvɪzəm/",
+          "pos": "n.",
+          "definition": "Campaigning to bring about change. 行动主义，激进主义。",
+          "audio": "data/audio/vocab/activism.mp3"
+        },
+        {
+          "word": "collective",
+          "phonetic": "/kəˈlektɪv/",
+          "pos": "adj.",
+          "definition": "Done by people acting as a group. 集体的。",
+          "audio": "data/audio/vocab/collective.mp3"
+        },
+        {
+          "word": "renewed",
+          "phonetic": "/rɪˈnjuːd/",
+          "pos": "v.",
+          "definition": "Resumed or started again. 重新开始，恢复。",
+          "audio": "data/audio/vocab/renewed.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_edu_03_full.mp3"
+}

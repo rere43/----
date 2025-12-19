@@ -1,0 +1,95 @@
+{
+  "id": "2021_eco_01",
+  "year": "2021",
+  "category": "Economy",
+  "title": "Post-Pandemic Economic Recovery Gains Momentum",
+  "title_zh": "疫情后经济复苏势头强劲",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "The global economy rebounded strongly in 2021 as vaccination campaigns enabled countries to reopen. Consumer spending surged as households deployed savings accumulated during lockdowns. Governments maintained substantial fiscal support while central banks kept interest rates near historic lows to sustain the recovery.",
+      "translation": "随着疫苗接种活动使各国得以重新开放，2021年全球经济强劲反弹。由于家庭动用了封锁期间积累的储蓄，消费支出激增。各国政府维持大规模财政支持，同时央行将利率保持在历史低位附近以维持复苏。",
+      "vocab": [
+        {
+          "word": "rebounded",
+          "phonetic": "/rɪˈbaʊndɪd/",
+          "pos": "v.",
+          "definition": "Recovered after a decline or setback. 反弹，恢复。",
+          "audio": "data/audio/vocab/rebounded.mp3"
+        },
+        {
+          "word": "accumulated",
+          "phonetic": "/əˈkjuːmjəleɪtɪd/",
+          "pos": "v.",
+          "definition": "Gathered or acquired over time. 积累，积聚。",
+          "audio": "data/audio/vocab/accumulated.mp3"
+        },
+        {
+          "word": "substantial",
+          "phonetic": "/səbˈstænʃəl/",
+          "pos": "adj.",
+          "definition": "Of considerable importance or size. 大量的，实质性的。",
+          "audio": "data/audio/vocab/substantial.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "Supply chain bottlenecks emerged as a significant challenge, causing shortages of semiconductors, shipping containers, and raw materials. Ports became congested as demand outpaced logistics capacity. These constraints pushed up prices and contributed to rising inflation concerns that would intensify throughout the year.",
+      "translation": "供应链瓶颈成为一个重大挑战，导致半导体、集装箱和原材料短缺。由于需求超过物流能力，港口变得拥堵。这些限制推高了价格，加剧了全年不断升级的通胀担忧。",
+      "vocab": [
+        {
+          "word": "bottlenecks",
+          "phonetic": "/ˈbɒtlneks/",
+          "pos": "n.",
+          "definition": "Points of congestion that slow progress. 瓶颈，障碍。",
+          "audio": "data/audio/vocab/bottlenecks.mp3"
+        },
+        {
+          "word": "congested",
+          "phonetic": "/kənˈdʒestɪd/",
+          "pos": "adj.",
+          "definition": "Overcrowded or blocked. 拥挤的，堵塞的。",
+          "audio": "data/audio/vocab/congested.mp3"
+        },
+        {
+          "word": "constraints",
+          "phonetic": "/kənˈstreɪnts/",
+          "pos": "n.",
+          "definition": "Limitations or restrictions. 限制，约束。",
+          "audio": "data/audio/vocab/constraints.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "Labor markets underwent profound transformation as workers reassessed their priorities. The phenomenon dubbed the Great Resignation saw millions voluntarily leave their jobs seeking better conditions. Remote work became permanently embedded in many industries, reshaping urban real estate markets and commuting patterns.",
+      "translation": "随着工人重新评估他们的优先事项，劳动力市场经历了深刻变革。被称为大辞职潮的现象导致数百万人自愿离职寻求更好的条件。远程工作在许多行业永久扎根，重塑了城市房地产市场和通勤模式。",
+      "vocab": [
+        {
+          "word": "reassessed",
+          "phonetic": "/ˌriːəˈsest/",
+          "pos": "v.",
+          "definition": "Evaluated again or differently. 重新评估。",
+          "audio": "data/audio/vocab/reassessed.mp3"
+        },
+        {
+          "word": "embedded",
+          "phonetic": "/ɪmˈbedɪd/",
+          "pos": "adj.",
+          "definition": "Firmly established within something. 嵌入的，根深蒂固的。",
+          "audio": "data/audio/vocab/embedded.mp3"
+        },
+        {
+          "word": "commuting",
+          "phonetic": "/kəˈmjuːtɪŋ/",
+          "pos": "n.",
+          "definition": "Traveling regularly between home and work. 通勤。",
+          "audio": "data/audio/vocab/commuting.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_eco_01_full.mp3"
+}

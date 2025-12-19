@@ -1,0 +1,95 @@
+{
+  "id": "2017_env_04",
+  "year": "2017",
+  "category": "Environment",
+  "title": "US Withdraws from Paris Climate Agreement",
+  "title_zh": "美国退出巴黎气候协定",
+  "source": "Nature Climate Change",
+  "chunks": [
+    {
+      "text": "President Trump announced the United States would withdraw from the Paris Climate Agreement, making it the only nation to reject the landmark accord. The decision drew international criticism and raised concerns about global climate cooperation. Other countries reaffirmed their commitments, with China and the European Union pledging continued leadership.",
+      "translation": "特朗普总统宣布美国将退出《巴黎气候协定》，使其成为唯一拒绝这一里程碑式协议的国家。这一决定招致国际批评，并引发了对全球气候合作的担忧。其他国家重申了他们的承诺，中国和欧盟承诺继续发挥领导作用。",
+      "vocab": [
+        {
+          "word": "withdraw",
+          "phonetic": "/wɪðˈdrɔː/",
+          "pos": "v.",
+          "definition": "Remove oneself from participation. 退出。",
+          "audio": "data/audio/vocab/withdraw.mp3"
+        },
+        {
+          "word": "landmark",
+          "phonetic": "/ˈlændmɑːk/",
+          "pos": "adj.",
+          "definition": "Marking an important stage. 里程碑式的。",
+          "audio": "data/audio/vocab/landmark.mp3"
+        },
+        {
+          "word": "reaffirmed",
+          "phonetic": "/ˌriːəˈfɜːmd/",
+          "pos": "v.",
+          "definition": "Stated again as valid. 重申。",
+          "audio": "data/audio/vocab/reaffirmed.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "American cities, states, and businesses formed coalitions to pursue climate action despite federal withdrawal. California strengthened its emissions regulations and renewable energy mandates. Corporate leaders argued that clean energy investments made economic sense regardless of government policy.",
+      "translation": "尽管联邦政府退出，美国城市、州和企业组成联盟追求气候行动。加利福尼亚加强了其排放法规和可再生能源要求。企业领导人认为，无论政府政策如何，清洁能源投资在经济上都是合理的。",
+      "vocab": [
+        {
+          "word": "coalitions",
+          "phonetic": "/ˌkəʊəˈlɪʃnz/",
+          "pos": "n.",
+          "definition": "Alliances for combined action. 联盟。",
+          "audio": "data/audio/vocab/coalitions.mp3"
+        },
+        {
+          "word": "mandates",
+          "phonetic": "/ˈmændeɪts/",
+          "pos": "n.",
+          "definition": "Official orders or requirements. 强制要求。",
+          "audio": "data/audio/vocab/mandates.mp3"
+        },
+        {
+          "word": "regardless",
+          "phonetic": "/rɪˈɡɑːdləs/",
+          "pos": "adv.",
+          "definition": "Without being affected by. 不管，无论。",
+          "audio": "data/audio/vocab/regardless.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Extreme weather events including hurricanes Harvey, Irma, and Maria caused unprecedented destruction. Scientists linked the storms' intensity to warming ocean temperatures. The disasters prompted discussions about climate adaptation and the vulnerability of coastal communities to rising seas and stronger storms.",
+      "translation": "包括哈维、艾尔玛和玛丽亚在内的极端天气事件造成了前所未有的破坏。科学家将风暴的强度与海洋温度升高联系起来。这些灾难引发了关于气候适应以及沿海社区对海平面上升和更强风暴脆弱性的讨论。",
+      "vocab": [
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "adaptation",
+          "phonetic": "/ˌædæpˈteɪʃn/",
+          "pos": "n.",
+          "definition": "The process of adjusting to new conditions. 适应。",
+          "audio": "data/audio/vocab/adaptation.mp3"
+        },
+        {
+          "word": "vulnerability",
+          "phonetic": "/ˌvʌlnərəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being exposed to harm. 脆弱性。",
+          "audio": "data/audio/vocab/vulnerability.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_env_04_full.mp3"
+}

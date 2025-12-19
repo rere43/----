@@ -1,0 +1,95 @@
+{
+  "id": "2019_cul_05",
+  "year": "2019",
+  "category": "Culture",
+  "title": "Streaming Services Transform Music Industry",
+  "title_zh": "流媒体服务改变音乐产业",
+  "source": "Rolling Stone",
+  "chunks": [
+    {
+      "text": "Streaming platforms dominated music consumption in 2019, with services like Spotify and Apple Music accounting for the majority of industry revenue. The shift from ownership to access fundamentally changed how artists released and promoted their work. Album drops became strategic events designed to maximize streaming numbers.",
+      "translation": "2019年，流媒体平台主导了音乐消费，Spotify和Apple Music等服务占据了行业收入的大部分。从所有权到访问权的转变从根本上改变了艺术家发布和推广作品的方式。专辑发行成为旨在最大化流媒体播放量的战略性事件。",
+      "vocab": [
+        {
+          "word": "dominated",
+          "phonetic": "/ˈdɒmɪneɪtɪd/",
+          "pos": "v.",
+          "definition": "Had control or influence over. 主导，支配。",
+          "audio": "data/audio/vocab/dominated.mp3"
+        },
+        {
+          "word": "consumption",
+          "phonetic": "/kənˈsʌmpʃn/",
+          "pos": "n.",
+          "definition": "The using up of resources or goods. 消费。",
+          "audio": "data/audio/vocab/consumption.mp3"
+        },
+        {
+          "word": "strategic",
+          "phonetic": "/strəˈtiːdʒɪk/",
+          "pos": "adj.",
+          "definition": "Carefully planned to achieve a goal. 战略性的。",
+          "audio": "data/audio/vocab/strategic.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Artists debated whether streaming provided fair compensation for their creative work. While top performers earned millions, smaller artists struggled to generate meaningful income from fractions of a cent per stream. Some musicians advocated for higher royalty rates and greater transparency in how platforms distributed payments.",
+      "translation": "艺术家们争论流媒体是否为他们的创作工作提供了公平的报酬。虽然顶级表演者赚取了数百万，但较小的艺术家难以从每次播放几分之一美分中获得有意义的收入。一些音乐家倡导提高版税率，并提高平台分配付款方式的透明度。",
+      "vocab": [
+        {
+          "word": "compensation",
+          "phonetic": "/ˌkɒmpenˈseɪʃn/",
+          "pos": "n.",
+          "definition": "Payment or reward for work or loss. 报酬，补偿。",
+          "audio": "data/audio/vocab/compensation.mp3"
+        },
+        {
+          "word": "royalty",
+          "phonetic": "/ˈrɔɪəlti/",
+          "pos": "n.",
+          "definition": "Payment to creators for use of their work. 版税。",
+          "audio": "data/audio/vocab/royalty.mp3"
+        },
+        {
+          "word": "advocated",
+          "phonetic": "/ˈædvəkeɪtɪd/",
+          "pos": "v.",
+          "definition": "Publicly supported or recommended. 倡导，提倡。",
+          "audio": "data/audio/vocab/advocated.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "Playlists curated by streaming platforms gained enormous influence over which songs became hits. Algorithmic recommendations shaped listener preferences and could make or break emerging artists. The power concentrated in these platforms raised concerns about cultural homogenization and the discovery of diverse musical voices.",
+      "translation": "由流媒体平台策划的播放列表对哪些歌曲成为热门歌曲产生了巨大影响。算法推荐塑造了听众的偏好，可以成就或毁掉新兴艺术家。这些平台集中的权力引发了对文化同质化和发现多元音乐声音的担忧。",
+      "vocab": [
+        {
+          "word": "curated",
+          "phonetic": "/kjʊəˈreɪtɪd/",
+          "pos": "v.",
+          "definition": "Selected and organized content. 策划，精选。",
+          "audio": "data/audio/vocab/curated.mp3"
+        },
+        {
+          "word": "algorithmic",
+          "phonetic": "/ˌælɡəˈrɪðmɪk/",
+          "pos": "adj.",
+          "definition": "Based on computer algorithms. 算法的。",
+          "audio": "data/audio/vocab/algorithmic.mp3"
+        },
+        {
+          "word": "homogenization",
+          "phonetic": "/həˌmɒdʒənaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of making things uniform. 同质化。",
+          "audio": "data/audio/vocab/homogenization.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2019_cul_05_full.mp3"
+}

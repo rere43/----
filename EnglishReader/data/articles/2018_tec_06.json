@@ -1,0 +1,95 @@
+{
+  "id": "2018_tec_06",
+  "year": "2018",
+  "category": "Technology",
+  "title": "Blockchain Beyond Cryptocurrency",
+  "title_zh": "区块链超越加密货币",
+  "source": "Harvard Business Review",
+  "chunks": [
+    {
+      "text": "Blockchain technology attracted interest from industries far beyond cryptocurrency in 2018. Major corporations explored applications in supply chain management, healthcare records, and financial services. The technology promised to create transparent, tamper-proof records without requiring trusted intermediaries.",
+      "translation": "2018年，区块链技术吸引了远超加密货币领域的行业兴趣。大型企业探索了在供应链管理、医疗记录和金融服务方面的应用。该技术承诺在不需要可信中介的情况下创建透明、防篡改的记录。",
+      "vocab": [
+        {
+          "word": "transparent",
+          "phonetic": "/trænsˈpærənt/",
+          "pos": "adj.",
+          "definition": "Open and visible to all. 透明的。",
+          "audio": "data/audio/vocab/transparent.mp3"
+        },
+        {
+          "word": "tamper-proof",
+          "phonetic": "/ˈtæmpə pruːf/",
+          "pos": "adj.",
+          "definition": "Designed to prevent unauthorized changes. 防篡改的。",
+          "audio": "data/audio/vocab/tamperproof.mp3"
+        },
+        {
+          "word": "intermediaries",
+          "phonetic": "/ˌɪntəˈmiːdiəriz/",
+          "pos": "n.",
+          "definition": "People or organizations acting between parties. 中介。",
+          "audio": "data/audio/vocab/intermediaries.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "Cryptocurrency markets experienced extreme volatility, with Bitcoin losing more than 80 percent of its peak value. The crash wiped out billions in speculative investments and dampened enthusiasm for digital currencies. Regulators worldwide grappled with how to classify and oversee these new financial instruments.",
+      "translation": "加密货币市场经历了极端波动，比特币损失了其峰值的80%以上。崩盘抹去了数十亿美元的投机投资，并削弱了对数字货币的热情。全球监管机构都在努力解决如何分类和监管这些新金融工具的问题。",
+      "vocab": [
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "Tendency to change rapidly and unpredictably. 波动性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        },
+        {
+          "word": "speculative",
+          "phonetic": "/ˈspekjələtɪv/",
+          "pos": "adj.",
+          "definition": "Involving financial risk for potential gain. 投机的。",
+          "audio": "data/audio/vocab/speculative.mp3"
+        },
+        {
+          "word": "grappled",
+          "phonetic": "/ˈɡræpld/",
+          "pos": "v.",
+          "definition": "Struggled to deal with a difficult problem. 努力解决。",
+          "audio": "data/audio/vocab/grappled.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "Critics questioned whether blockchain could deliver on its transformative promises. Many pilot projects failed to demonstrate clear advantages over existing databases. Skeptics argued that the technology was overhyped, while proponents maintained that practical applications would emerge as the technology matured.",
+      "translation": "批评者质疑区块链是否能够兑现其变革性承诺。许多试点项目未能展示出相对于现有数据库的明显优势。怀疑论者认为该技术被过度炒作，而支持者则坚持认为随着技术成熟，实际应用将会出现。",
+      "vocab": [
+        {
+          "word": "transformative",
+          "phonetic": "/trænsˈfɔːmətɪv/",
+          "pos": "adj.",
+          "definition": "Causing major change. 变革性的。",
+          "audio": "data/audio/vocab/transformative.mp3"
+        },
+        {
+          "word": "overhyped",
+          "phonetic": "/ˌəʊvəˈhaɪpt/",
+          "pos": "adj.",
+          "definition": "Excessively promoted beyond actual value. 过度炒作的。",
+          "audio": "data/audio/vocab/overhyped.mp3"
+        },
+        {
+          "word": "proponents",
+          "phonetic": "/prəˈpəʊnənts/",
+          "pos": "n.",
+          "definition": "People who advocate for something. 支持者，倡导者。",
+          "audio": "data/audio/vocab/proponents.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_tec_06_full.mp3"
+}

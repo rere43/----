@@ -1,0 +1,95 @@
+{
+  "id": "2022_tec_02",
+  "year": "2022",
+  "category": "Technology",
+  "title": "Tech Industry Faces Major Layoffs",
+  "title_zh": "科技行业面临大规模裁员",
+  "source": "TechCrunch",
+  "audio": "data/audio/articles/2022_tec_02_full.mp3",
+  "chunks": [
+    {
+      "text": "The technology sector experienced a dramatic reversal of fortune in 2022 as companies that had expanded aggressively during the pandemic began significant workforce reductions. Major firms including Meta, Amazon, and Twitter announced layoffs affecting tens of thousands of employees. Rising interest rates and slowing growth prompted a fundamental reassessment of business strategies.",
+      "translation": "2022年，科技行业经历了命运的戏剧性逆转，因为在疫情期间大举扩张的公司开始大幅裁员。包括Meta、亚马逊和Twitter在内的主要公司宣布裁员，影响数万名员工。利率上升和增长放缓促使人们对商业战略进行根本性的重新评估。",
+      "audio": "data/audio/articles/2022_tec_02_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "reversal",
+          "phonetic": "/rɪˈvɜːsl/",
+          "pos": "n.",
+          "definition": "A change to an opposite direction or position. 逆转，反转。",
+          "audio": "data/audio/vocab/reversal.mp3"
+        },
+        {
+          "word": "workforce",
+          "phonetic": "/ˈwɜːkfɔːs/",
+          "pos": "n.",
+          "definition": "The people engaged in work. 劳动力，员工队伍。",
+          "audio": "data/audio/vocab/workforce.mp3"
+        },
+        {
+          "word": "reassessment",
+          "phonetic": "/ˌriːəˈsesmənt/",
+          "pos": "n.",
+          "definition": "The act of assessing something again. 重新评估。",
+          "audio": "data/audio/vocab/reassessment.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Elon Musk's acquisition of Twitter dominated technology headlines and sparked debates about content moderation and free speech on social platforms. The chaotic transition raised questions about the stability of critical communication infrastructure under private ownership. Advertisers fled the platform amid concerns about brand safety and policy changes.",
+      "translation": "埃隆·马斯克收购Twitter主导了科技头条，并引发了关于社交平台内容审核和言论自由的辩论。混乱的过渡引发了对私人所有权下关键通信基础设施稳定性的质疑。广告商因担心品牌安全和政策变化而纷纷离开该平台。",
+      "audio": "data/audio/articles/2022_tec_02_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "acquisition",
+          "phonetic": "/ˌækwɪˈzɪʃn/",
+          "pos": "n.",
+          "definition": "The act of acquiring something. 收购，获取。",
+          "audio": "data/audio/vocab/acquisition.mp3"
+        },
+        {
+          "word": "moderation",
+          "phonetic": "/ˌmɒdəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "The action of moderating or reviewing content. 审核，调节。",
+          "audio": "data/audio/vocab/moderation.mp3"
+        },
+        {
+          "word": "chaotic",
+          "phonetic": "/keɪˈɒtɪk/",
+          "pos": "adj.",
+          "definition": "In a state of complete confusion. 混乱的，无序的。",
+          "audio": "data/audio/vocab/chaotic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite the industry downturn, artificial intelligence research continued to advance rapidly. The release of powerful image generation tools and language models previewed capabilities that would transform the technology landscape in subsequent years. Venture capital investment shifted toward AI startups as investors sought the next major technological breakthrough.",
+      "translation": "尽管行业低迷，人工智能研究继续快速发展。强大的图像生成工具和语言模型的发布预示了将在随后几年改变技术格局的能力。风险投资转向AI初创公司，因为投资者寻求下一个重大技术突破。",
+      "audio": "data/audio/articles/2022_tec_02_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "downturn",
+          "phonetic": "/ˈdaʊntɜːn/",
+          "pos": "n.",
+          "definition": "A decline in economic or business activity. 低迷，衰退。",
+          "audio": "data/audio/vocab/downturn.mp3"
+        },
+        {
+          "word": "previewed",
+          "phonetic": "/ˈpriːvjuːd/",
+          "pos": "v.",
+          "definition": "Showed or displayed in advance. 预览，预示。",
+          "audio": "data/audio/vocab/previewed.mp3"
+        },
+        {
+          "word": "breakthrough",
+          "phonetic": "/ˈbreɪkθruː/",
+          "pos": "n.",
+          "definition": "A sudden important development. 突破。",
+          "audio": "data/audio/vocab/breakthrough.mp3"
+        }
+      ]
+    }
+  ]
+}

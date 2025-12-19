@@ -1,0 +1,95 @@
+{
+  "id": "2023_tec_02",
+  "year": "2023",
+  "category": "Technology",
+  "title": "ChatGPT Sparks AI Revolution",
+  "title_zh": "ChatGPT引发AI革命",
+  "source": "Wired",
+  "audio": "data/audio/articles/2023_tec_02_full.mp3",
+  "chunks": [
+    {
+      "text": "The release of advanced large language models in late 2022 triggered an unprecedented wave of artificial intelligence adoption throughout 2023. ChatGPT and similar systems demonstrated remarkable capabilities in natural language understanding, code generation, and creative writing. Technology companies raced to integrate these tools into their products and services.",
+      "translation": "2022年底先进大型语言模型的发布在2023年全年引发了前所未有的人工智能采用浪潮。ChatGPT和类似系统在自然语言理解、代码生成和创意写作方面展示了卓越的能力。科技公司竞相将这些工具整合到他们的产品和服务中。",
+      "audio": "data/audio/articles/2023_tec_02_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "triggered",
+          "phonetic": "/ˈtrɪɡəd/",
+          "pos": "v.",
+          "definition": "Caused something to happen. 触发，引发。",
+          "audio": "data/audio/vocab/triggered.mp3"
+        },
+        {
+          "word": "remarkable",
+          "phonetic": "/rɪˈmɑːkəbl/",
+          "pos": "adj.",
+          "definition": "Worthy of attention; extraordinary. 卓越的，非凡的。",
+          "audio": "data/audio/vocab/remarkable.mp3"
+        },
+        {
+          "word": "integrate",
+          "phonetic": "/ˈɪntɪɡreɪt/",
+          "pos": "v.",
+          "definition": "Combine one thing with another. 整合，融合。",
+          "audio": "data/audio/vocab/integrate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Educational institutions grappled with the implications of AI writing assistants for academic integrity. Schools and universities developed new policies addressing the use of AI tools in coursework, while educators debated whether to embrace these technologies as learning aids or restrict them to preserve traditional assessment methods.",
+      "translation": "教育机构努力应对AI写作助手对学术诚信的影响。学校和大学制定了新政策来处理课程作业中AI工具的使用，而教育工作者则争论是将这些技术作为学习辅助工具接受，还是限制它们以保留传统的评估方法。",
+      "audio": "data/audio/articles/2023_tec_02_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "grappled",
+          "phonetic": "/ˈɡræpld/",
+          "pos": "v.",
+          "definition": "Struggled to deal with or understand. 努力应对，搏斗。",
+          "audio": "data/audio/vocab/grappled.mp3"
+        },
+        {
+          "word": "integrity",
+          "phonetic": "/ɪnˈteɡrəti/",
+          "pos": "n.",
+          "definition": "The quality of being honest and having strong moral principles. 诚信，正直。",
+          "audio": "data/audio/vocab/integrity.mp3"
+        },
+        {
+          "word": "assessment",
+          "phonetic": "/əˈsesmənt/",
+          "pos": "n.",
+          "definition": "The evaluation or estimation of something. 评估，评价。",
+          "audio": "data/audio/vocab/assessment.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Concerns about AI safety and alignment gained mainstream attention as these systems became more powerful. Researchers warned about potential risks from increasingly capable AI systems, prompting calls for regulatory oversight and responsible development practices. The debate over how to balance innovation with safety became a central theme in technology policy discussions.",
+      "translation": "随着这些系统变得更加强大，对AI安全和对齐的担忧获得了主流关注。研究人员警告日益强大的AI系统的潜在风险，促使人们呼吁监管监督和负责任的开发实践。如何平衡创新与安全的辩论成为技术政策讨论的核心主题。",
+      "audio": "data/audio/articles/2023_tec_02_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "alignment",
+          "phonetic": "/əˈlaɪnmənt/",
+          "pos": "n.",
+          "definition": "The process of adjusting to match or agree. 对齐，一致性。",
+          "audio": "data/audio/vocab/alignment.mp3"
+        },
+        {
+          "word": "oversight",
+          "phonetic": "/ˈəʊvəsaɪt/",
+          "pos": "n.",
+          "definition": "Watchful and responsible care; supervision. 监督，监管。",
+          "audio": "data/audio/vocab/oversight.mp3"
+        },
+        {
+          "word": "regulatory",
+          "phonetic": "/ˈreɡjələtəri/",
+          "pos": "adj.",
+          "definition": "Relating to or serving to regulate. 监管的，调节的。",
+          "audio": "data/audio/vocab/regulatory.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2025_edu_03",
+  "year": "2025",
+  "category": "Education",
+  "title": "AI Tutors Transform Personalized Learning",
+  "title_zh": "AI导师变革个性化学习",
+  "source": "Education Week",
+  "audio": "data/audio/articles/2025_edu_03_full.mp3",
+  "chunks": [
+    {
+      "text": "Artificial intelligence tutoring systems have fundamentally transformed educational delivery in 2025. These sophisticated platforms adapt in real-time to individual student learning patterns, providing customized instruction that was previously impossible at scale. Schools worldwide report significant improvements in student outcomes, particularly among those who previously struggled with traditional teaching methods.",
+      "translation": "2025年，人工智能辅导系统从根本上改变了教育的提供方式。这些复杂的平台能够实时适应个别学生的学习模式，提供以前无法大规模实现的定制化教学。世界各地的学校报告学生成绩显著提高，尤其是那些以前在传统教学方法中挣扎的学生。",
+      "audio": "data/audio/articles/2025_edu_03_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "sophisticated",
+          "phonetic": "/səˈfɪstɪkeɪtɪd/",
+          "pos": "adj.",
+          "definition": "Highly developed and complex. 复杂的，精密的。",
+          "audio": "data/audio/vocab/sophisticated.mp3"
+        },
+        {
+          "word": "customized",
+          "phonetic": "/ˈkʌstəmaɪzd/",
+          "pos": "adj.",
+          "definition": "Modified to suit a particular individual or task. 定制的。",
+          "audio": "data/audio/vocab/customized.mp3"
+        },
+        {
+          "word": "outcomes",
+          "phonetic": "/ˈaʊtkʌmz/",
+          "pos": "n.",
+          "definition": "The way things turn out; results. 结果，成果。",
+          "audio": "data/audio/vocab/outcomes.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, the integration of AI in education has sparked intense debate about the role of human teachers. Critics argue that over-reliance on technology may diminish crucial social and emotional learning that occurs through human interaction. Educational psychologists emphasize that AI should complement rather than replace the irreplaceable mentorship that skilled educators provide.",
+      "translation": "然而，AI在教育中的整合引发了关于人类教师角色的激烈争论。批评者认为，过度依赖技术可能会削弱通过人际互动产生的关键社交和情感学习。教育心理学家强调，AI应该补充而非取代熟练教育者提供的不可替代的指导。",
+      "audio": "data/audio/articles/2025_edu_03_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+          "pos": "n.",
+          "definition": "The action of combining things into a whole. 整合，融合。",
+          "audio": "data/audio/vocab/integration.mp3"
+        },
+        {
+          "word": "diminish",
+          "phonetic": "/dɪˈmɪnɪʃ/",
+          "pos": "v.",
+          "definition": "Make or become less. 减少，削弱。",
+          "audio": "data/audio/vocab/diminish.mp3"
+        },
+        {
+          "word": "mentorship",
+          "phonetic": "/ˈmentɔːʃɪp/",
+          "pos": "n.",
+          "definition": "The guidance provided by a mentor. 指导，辅导关系。",
+          "audio": "data/audio/vocab/mentorship.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The digital divide remains a pressing concern as AI-enhanced education becomes standard. Students in underfunded schools and developing regions often lack access to the technology and connectivity required for these advanced learning systems. Policymakers are exploring innovative funding mechanisms and public-private partnerships to ensure equitable access to AI educational tools.",
+      "translation": "随着AI增强教育成为标准，数字鸿沟仍然是一个紧迫的问题。资金不足的学校和发展中地区的学生往往缺乏使用这些先进学习系统所需的技术和网络连接。政策制定者正在探索创新的资金机制和公私合作伙伴关系，以确保公平获得AI教育工具。",
+      "audio": "data/audio/articles/2025_edu_03_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "pressing",
+          "phonetic": "/ˈpresɪŋ/",
+          "pos": "adj.",
+          "definition": "Requiring quick or immediate action or attention. 紧迫的。",
+          "audio": "data/audio/vocab/pressing.mp3"
+        },
+        {
+          "word": "connectivity",
+          "phonetic": "/ˌkɒnekˈtɪvəti/",
+          "pos": "n.",
+          "definition": "The state of being connected or interconnected. 连接性，网络连接。",
+          "audio": "data/audio/vocab/connectivity.mp3"
+        },
+        {
+          "word": "mechanisms",
+          "phonetic": "/ˈmekənɪzəmz/",
+          "pos": "n.",
+          "definition": "Systems or processes for achieving a result. 机制。",
+          "audio": "data/audio/vocab/mechanisms.mp3"
+        }
+      ]
+    }
+  ]
+}

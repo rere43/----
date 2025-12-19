@@ -1,0 +1,95 @@
+{
+  "id": "2025_env_04",
+  "year": "2025",
+  "category": "Environment",
+  "title": "Climate Tipping Points Demand Urgent Action",
+  "title_zh": "气候临界点要求紧急行动",
+  "source": "Nature Climate Change",
+  "audio": "data/audio/articles/2025_env_04_full.mp3",
+  "chunks": [
+    {
+      "text": "Scientific evidence in 2025 confirms that several critical climate tipping points are approaching faster than previously anticipated. The accelerating loss of Arctic sea ice, thawing permafrost, and destabilization of major ice sheets threaten to trigger irreversible changes in Earth's climate system. These findings have intensified calls for immediate and drastic reductions in greenhouse gas emissions.",
+      "translation": "2025年的科学证据证实，几个关键的气候临界点正在以比之前预期更快的速度逼近。北极海冰加速消失、永久冻土融化以及主要冰盖的不稳定化，威胁着触发地球气候系统不可逆转的变化。这些发现加剧了对立即大幅减少温室气体排放的呼吁。",
+      "audio": "data/audio/articles/2025_env_04_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "tipping",
+          "phonetic": "/ˈtɪpɪŋ/",
+          "pos": "adj.",
+          "definition": "Relating to a critical threshold point. 临界的。",
+          "audio": "data/audio/vocab/tipping.mp3"
+        },
+        {
+          "word": "permafrost",
+          "phonetic": "/ˈpɜːməfrɒst/",
+          "pos": "n.",
+          "definition": "Ground that remains frozen for two or more consecutive years. 永久冻土。",
+          "audio": "data/audio/vocab/permafrost.mp3"
+        },
+        {
+          "word": "irreversible",
+          "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be undone or altered. 不可逆转的。",
+          "audio": "data/audio/vocab/irreversible.mp3"
+        }
+      ]
+    },
+    {
+      "text": "In response to mounting evidence, nations have strengthened their climate commitments under the Paris Agreement framework. Renewable energy deployment has reached record levels, with solar and wind power now providing over forty percent of global electricity generation. Carbon capture technologies are being scaled up, though critics argue these solutions cannot substitute for fundamental changes in consumption patterns.",
+      "translation": "面对越来越多的证据，各国在《巴黎协定》框架下加强了气候承诺。可再生能源部署达到创纪录水平，太阳能和风能现在提供全球超过40%的发电量。碳捕获技术正在扩大规模，尽管批评者认为这些解决方案无法替代消费模式的根本改变。",
+      "audio": "data/audio/articles/2025_env_04_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "deployment",
+          "phonetic": "/dɪˈplɔɪmənt/",
+          "pos": "n.",
+          "definition": "The action of bringing resources into effective action. 部署，配置。",
+          "audio": "data/audio/vocab/deployment.mp3"
+        },
+        {
+          "word": "substitute",
+          "phonetic": "/ˈsʌbstɪtjuːt/",
+          "pos": "v.",
+          "definition": "Use or add in place of something else. 替代。",
+          "audio": "data/audio/vocab/substitute.mp3"
+        },
+        {
+          "word": "consumption",
+          "phonetic": "/kənˈsʌmpʃn/",
+          "pos": "n.",
+          "definition": "The using up of a resource. 消费，消耗。",
+          "audio": "data/audio/vocab/consumption.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Climate adaptation has become equally important as mitigation efforts. Coastal cities are investing billions in flood defenses and managed retreat programs. Agricultural systems are being redesigned to withstand extreme weather events and shifting growing seasons. The economic costs of climate change are now undeniable, with annual damages from climate-related disasters exceeding five hundred billion dollars globally.",
+      "translation": "气候适应已变得与减缓努力同等重要。沿海城市正在投资数十亿美元用于防洪设施和有管理的撤退计划。农业系统正在重新设计，以抵御极端天气事件和不断变化的生长季节。气候变化的经济成本现在是不可否认的，全球气候相关灾害造成的年度损失超过五千亿美元。",
+      "audio": "data/audio/articles/2025_env_04_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "mitigation",
+          "phonetic": "/ˌmɪtɪˈɡeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of reducing the severity of something. 减缓，缓解。",
+          "audio": "data/audio/vocab/mitigation.mp3"
+        },
+        {
+          "word": "retreat",
+          "phonetic": "/rɪˈtriːt/",
+          "pos": "n.",
+          "definition": "The act of moving back or withdrawing. 撤退。",
+          "audio": "data/audio/vocab/retreat.mp3"
+        },
+        {
+          "word": "withstand",
+          "phonetic": "/wɪðˈstænd/",
+          "pos": "v.",
+          "definition": "Remain undamaged or unaffected by; resist. 抵御，经受住。",
+          "audio": "data/audio/vocab/withstand.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2020_tec_06",
+  "year": "2020",
+  "category": "Technology",
+  "title": "Vaccine Development Achieves Historic Speed",
+  "title_zh": "疫苗研发实现历史性速度",
+  "source": "Science",
+  "chunks": [
+    {
+      "text": "Scientists developed effective COVID-19 vaccines in under a year, shattering previous records for vaccine development. The breakthrough relied on decades of prior research into mRNA technology and unprecedented global collaboration. Regulatory agencies expedited review processes while maintaining safety standards.",
+      "translation": "科学家在不到一年的时间内开发出有效的新冠疫苗，打破了以往疫苗研发的记录。这一突破依赖于数十年来对mRNA技术的前期研究和前所未有的全球合作。监管机构在保持安全标准的同时加快了审查流程。",
+      "vocab": [
+        {
+          "word": "shattering",
+          "phonetic": "/ˈʃætərɪŋ/",
+          "pos": "v.",
+          "definition": "Breaking completely or dramatically. 打破，粉碎。",
+          "audio": "data/audio/vocab/shattering.mp3"
+        },
+        {
+          "word": "collaboration",
+          "phonetic": "/kəˌlæbəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Working together toward a common goal. 合作，协作。",
+          "audio": "data/audio/vocab/collaboration.mp3"
+        },
+        {
+          "word": "expedited",
+          "phonetic": "/ˈekspədaɪtɪd/",
+          "pos": "v.",
+          "definition": "Made faster or more efficient. 加快，加速。",
+          "audio": "data/audio/vocab/expedited.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "The Pfizer-BioNTech and Moderna vaccines demonstrated over 90 percent efficacy in clinical trials, exceeding expectations. These mRNA vaccines represented a revolutionary approach that could transform treatment of other diseases. Additional vaccines from AstraZeneca, Johnson & Johnson, and Chinese manufacturers expanded global supply.",
+      "translation": "辉瑞-BioNTech和Moderna疫苗在临床试验中显示出超过90%的有效性，超出预期。这些mRNA疫苗代表了一种革命性方法，可能改变其他疾病的治疗。阿斯利康、强生和中国制造商的其他疫苗扩大了全球供应。",
+      "vocab": [
+        {
+          "word": "efficacy",
+          "phonetic": "/ˈefɪkəsi/",
+          "pos": "n.",
+          "definition": "The ability to produce a desired result. 有效性，功效。",
+          "audio": "data/audio/vocab/efficacy.mp3"
+        },
+        {
+          "word": "clinical",
+          "phonetic": "/ˈklɪnɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to medical treatment and observation. 临床的。",
+          "audio": "data/audio/vocab/clinical.mp3"
+        },
+        {
+          "word": "manufacturers",
+          "phonetic": "/ˌmænjuˈfæktʃərəz/",
+          "pos": "n.",
+          "definition": "Companies that make products. 制造商。",
+          "audio": "data/audio/vocab/manufacturers.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "Challenges emerged in manufacturing, distribution, and public acceptance of the vaccines. Cold storage requirements complicated logistics, particularly for developing countries. Misinformation about vaccine safety spread on social media, threatening to undermine immunization campaigns essential for ending the pandemic.",
+      "translation": "疫苗的生产、分发和公众接受方面出现了挑战。冷藏要求使物流变得复杂，特别是对发展中国家而言。关于疫苗安全性的错误信息在社交媒体上传播，威胁着破坏结束疫情所必需的免疫接种运动。",
+      "vocab": [
+        {
+          "word": "logistics",
+          "phonetic": "/ləˈdʒɪstɪks/",
+          "pos": "n.",
+          "definition": "The organization of complex operations. 物流，后勤。",
+          "audio": "data/audio/vocab/logistics.mp3"
+        },
+        {
+          "word": "misinformation",
+          "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "False or inaccurate information. 错误信息。",
+          "audio": "data/audio/vocab/misinformation.mp3"
+        },
+        {
+          "word": "immunization",
+          "phonetic": "/ˌɪmjunaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of making someone immune to disease. 免疫接种。",
+          "audio": "data/audio/vocab/immunization.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_tec_06_full.mp3"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2023_cul_05",
+  "year": "2023",
+  "category": "Culture",
+  "title": "Streaming Wars Reshape Entertainment",
+  "title_zh": "流媒体大战重塑娱乐业",
+  "source": "Variety",
+  "audio": "data/audio/articles/2023_cul_05_full.mp3",
+  "chunks": [
+    {
+      "text": "The streaming industry underwent significant consolidation in 2023 as companies struggled with profitability challenges. Major platforms raised subscription prices while simultaneously cracking down on password sharing practices. These changes reflected a maturation of the streaming market as the era of unlimited growth gave way to sustainable business models.",
+      "translation": "2023年，流媒体行业经历了重大整合，因为公司在盈利能力方面面临挑战。主要平台提高了订阅价格，同时打击密码共享行为。这些变化反映了流媒体市场的成熟，无限增长的时代让位于可持续的商业模式。",
+      "audio": "data/audio/articles/2023_cul_05_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "consolidation",
+          "phonetic": "/kənˌsɒlɪˈdeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of combining into a single unit. 整合，合并。",
+          "audio": "data/audio/vocab/consolidation.mp3"
+        },
+        {
+          "word": "profitability",
+          "phonetic": "/ˌprɒfɪtəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The degree to which a business yields profit. 盈利能力。",
+          "audio": "data/audio/vocab/profitability.mp3"
+        },
+        {
+          "word": "maturation",
+          "phonetic": "/ˌmætʃʊˈreɪʃn/",
+          "pos": "n.",
+          "definition": "The process of becoming mature or fully developed. 成熟，成熟化。",
+          "audio": "data/audio/vocab/maturation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Hollywood experienced its most significant labor disruption in decades as writers and actors went on strike simultaneously. The strikes centered on compensation in the streaming era and protections against artificial intelligence replacing human creative work. Production halted across the industry, delaying numerous film and television projects.",
+      "translation": "好莱坞经历了几十年来最重大的劳资纠纷，编剧和演员同时罢工。罢工的核心是流媒体时代的薪酬问题以及防止人工智能取代人类创意工作的保护措施。整个行业的制作停滞，许多电影和电视项目被推迟。",
+      "audio": "data/audio/articles/2023_cul_05_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "disruption",
+          "phonetic": "/dɪsˈrʌpʃn/",
+          "pos": "n.",
+          "definition": "Disturbance or problems that interrupt an activity. 中断，扰乱。",
+          "audio": "data/audio/vocab/disruption.mp3"
+        },
+        {
+          "word": "compensation",
+          "phonetic": "/ˌkɒmpenˈseɪʃn/",
+          "pos": "n.",
+          "definition": "Money received in return for work or services. 薪酬，报酬。",
+          "audio": "data/audio/vocab/compensation.mp3"
+        },
+        {
+          "word": "halted",
+          "phonetic": "/ˈhɔːltɪd/",
+          "pos": "v.",
+          "definition": "Brought or came to an abrupt stop. 停止，中止。",
+          "audio": "data/audio/vocab/halted.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Live entertainment and theatrical releases showed strong recovery as audiences returned to in-person experiences. Concert tours generated record revenues, while several films demonstrated that theatrical releases could still achieve blockbuster success. The cultural appetite for shared, communal entertainment experiences proved resilient despite the convenience of home viewing.",
+      "translation": "随着观众回归现场体验，现场娱乐和院线发行显示出强劲复苏。演唱会巡演创造了创纪录的收入，而几部电影证明院线发行仍然可以取得大片成功。尽管家庭观看很方便，但对共享、社区娱乐体验的文化需求证明是有韧性的。",
+      "audio": "data/audio/articles/2023_cul_05_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "theatrical",
+          "phonetic": "/θɪˈætrɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to theater or dramatic performance. 戏剧的，剧院的。",
+          "audio": "data/audio/vocab/theatrical.mp3"
+        },
+        {
+          "word": "blockbuster",
+          "phonetic": "/ˈblɒkbʌstə/",
+          "pos": "n.",
+          "definition": "A highly successful film or product. 大片，轰动作品。",
+          "audio": "data/audio/vocab/blockbuster.mp3"
+        },
+        {
+          "word": "communal",
+          "phonetic": "/ˈkɒmjʊnl/",
+          "pos": "adj.",
+          "definition": "Shared by all members of a community. 公共的，社区的。",
+          "audio": "data/audio/vocab/communal.mp3"
+        }
+      ]
+    }
+  ]
+}

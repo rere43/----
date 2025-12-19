@@ -1,0 +1,95 @@
+{
+  "id": "2024_tec_06",
+  "year": "2024",
+  "category": "Technology",
+  "title": "Cybersecurity Threats Evolve with AI Capabilities",
+  "title_zh": "网络安全威胁随AI能力演变",
+  "source": "MIT Technology Review",
+  "audio": "data/audio/articles/2024_tec_06_full.mp3",
+  "chunks": [
+    {
+      "text": "The cybersecurity landscape underwent dramatic transformation in 2024 as malicious actors began leveraging artificial intelligence to create more sophisticated attacks. AI-powered phishing campaigns demonstrated unprecedented ability to mimic legitimate communications, while automated vulnerability scanning accelerated the discovery of exploitable weaknesses in corporate systems.",
+      "translation": "2024年，随着恶意行为者开始利用人工智能创建更复杂的攻击，网络安全格局发生了巨大变化。AI驱动的网络钓鱼活动展示了前所未有的模仿合法通信的能力，而自动化漏洞扫描加速了企业系统中可利用弱点的发现。",
+      "audio": "data/audio/articles/2024_tec_06_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "malicious",
+          "phonetic": "/məˈlɪʃəs/",
+          "pos": "adj.",
+          "definition": "Intending to do harm. 恶意的，蓄意伤害的。",
+          "audio": "data/audio/vocab/malicious.mp3"
+        },
+        {
+          "word": "phishing",
+          "phonetic": "/ˈfɪʃɪŋ/",
+          "pos": "n.",
+          "definition": "Fraudulent attempt to obtain sensitive information. 网络钓鱼。",
+          "audio": "data/audio/vocab/phishing.mp3"
+        },
+        {
+          "word": "exploitable",
+          "phonetic": "/ɪkˈsplɔɪtəbl/",
+          "pos": "adj.",
+          "definition": "Capable of being used for advantage. 可利用的，可开发的。",
+          "audio": "data/audio/vocab/exploitable.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Organizations responded by deploying AI-driven defensive systems capable of detecting anomalous behavior patterns in real time. These advanced security platforms analyze network traffic, user behavior, and system logs to identify potential threats before they can cause damage. The arms race between attackers and defenders has intensified the demand for cybersecurity professionals.",
+      "translation": "组织通过部署能够实时检测异常行为模式的AI驱动防御系统来应对。这些先进的安全平台分析网络流量、用户行为和系统日志，以在潜在威胁造成损害之前识别它们。攻击者和防御者之间的军备竞赛加剧了对网络安全专业人员的需求。",
+      "audio": "data/audio/articles/2024_tec_06_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "anomalous",
+          "phonetic": "/əˈnɒmələs/",
+          "pos": "adj.",
+          "definition": "Deviating from what is standard or normal. 异常的，反常的。",
+          "audio": "data/audio/vocab/anomalous.mp3"
+        },
+        {
+          "word": "intensified",
+          "phonetic": "/ɪnˈtensɪfaɪd/",
+          "pos": "v.",
+          "definition": "Became or made more intense. 加剧，强化。",
+          "audio": "data/audio/vocab/intensified.mp3"
+        },
+        {
+          "word": "defensive",
+          "phonetic": "/dɪˈfensɪv/",
+          "pos": "adj.",
+          "definition": "Used or intended to defend or protect. 防御的，保护性的。",
+          "audio": "data/audio/vocab/defensive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments worldwide enacted stricter cybersecurity regulations requiring organizations to implement robust security measures and report breaches promptly. Critical infrastructure sectors including energy, healthcare, and financial services faced particularly stringent requirements. International cooperation on cybercrime prosecution also expanded significantly during the year.",
+      "translation": "世界各国政府颁布了更严格的网络安全法规，要求组织实施强有力的安全措施并及时报告违规行为。包括能源、医疗保健和金融服务在内的关键基础设施部门面临特别严格的要求。国际间在网络犯罪起诉方面的合作在这一年也显著扩大。",
+      "audio": "data/audio/articles/2024_tec_06_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "enacted",
+          "phonetic": "/ɪˈnæktɪd/",
+          "pos": "v.",
+          "definition": "Made into law; put into practice. 颁布，制定。",
+          "audio": "data/audio/vocab/enacted.mp3"
+        },
+        {
+          "word": "stringent",
+          "phonetic": "/ˈstrɪndʒənt/",
+          "pos": "adj.",
+          "definition": "Strict, precise, and exacting. 严格的，严厉的。",
+          "audio": "data/audio/vocab/stringent.mp3"
+        },
+        {
+          "word": "prosecution",
+          "phonetic": "/ˌprɒsɪˈkjuːʃn/",
+          "pos": "n.",
+          "definition": "The institution of legal proceedings. 起诉，检控。",
+          "audio": "data/audio/vocab/prosecution.mp3"
+        }
+      ]
+    }
+  ]
+}

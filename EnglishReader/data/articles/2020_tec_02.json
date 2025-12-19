@@ -1,0 +1,95 @@
+{
+  "id": "2020_tec_02",
+  "year": "2020",
+  "category": "Technology",
+  "title": "5G Networks Begin Global Rollout",
+  "title_zh": "5G网络开始全球部署",
+  "source": "IEEE Spectrum",
+  "chunks": [
+    {
+      "text": "Fifth-generation wireless networks launched commercially in major markets, promising revolutionary improvements in speed and connectivity. Carriers invested heavily in infrastructure, deploying thousands of new cell towers and small cells. The technology offered speeds up to 100 times faster than 4G, enabling new applications.",
+      "translation": "第五代无线网络在主要市场商业化推出，承诺在速度和连接性方面实现革命性改进。运营商大力投资基础设施，部署了数千个新的基站和小型基站。该技术提供比4G快100倍的速度，使新应用成为可能。",
+      "vocab": [
+        {
+          "word": "revolutionary",
+          "phonetic": "/ˌrevəˈluːʃənəri/",
+          "pos": "adj.",
+          "definition": "Involving dramatic change. 革命性的。",
+          "audio": "data/audio/vocab/revolutionary.mp3"
+        },
+        {
+          "word": "deploying",
+          "phonetic": "/dɪˈplɔɪɪŋ/",
+          "pos": "v.",
+          "definition": "Bringing into effective action. 部署，展开。",
+          "audio": "data/audio/vocab/deploying.mp3"
+        },
+        {
+          "word": "enabling",
+          "phonetic": "/ɪˈneɪblɪŋ/",
+          "pos": "v.",
+          "definition": "Making possible or practical. 使能够，促成。",
+          "audio": "data/audio/vocab/enabling.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Geopolitical tensions surrounded 5G deployment as the United States pressured allies to exclude Chinese equipment maker Huawei from their networks. Security concerns about potential backdoors in telecommunications infrastructure led several countries to ban or restrict Chinese vendors. This conflict highlighted technology's role in great power competition.",
+      "translation": "地缘政治紧张局势围绕着5G部署，美国向盟友施压，要求将中国设备制造商华为排除在其网络之外。对电信基础设施中潜在后门的安全担忧导致多个国家禁止或限制中国供应商。这一冲突凸显了技术在大国竞争中的作用。",
+      "vocab": [
+        {
+          "word": "pressured",
+          "phonetic": "/ˈpreʃəd/",
+          "pos": "v.",
+          "definition": "Attempted to persuade or coerce. 施压。",
+          "audio": "data/audio/vocab/pressured.mp3"
+        },
+        {
+          "word": "backdoors",
+          "phonetic": "/ˈbækdɔːz/",
+          "pos": "n.",
+          "definition": "Secret methods of bypassing security. 后门。",
+          "audio": "data/audio/vocab/backdoors.mp3"
+        },
+        {
+          "word": "vendors",
+          "phonetic": "/ˈvendəz/",
+          "pos": "n.",
+          "definition": "Companies that sell products or services. 供应商。",
+          "audio": "data/audio/vocab/vendors.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "Industry experts predicted 5G would transform sectors from healthcare to manufacturing through the Internet of Things. Connected devices could enable remote surgery, autonomous vehicles, and smart factories. However, full realization of these possibilities would require years of continued infrastructure investment and technological development.",
+      "translation": "行业专家预测，5G将通过物联网改变从医疗保健到制造业的各个领域。联网设备可以实现远程手术、自动驾驶汽车和智能工厂。然而，这些可能性的完全实现需要多年持续的基础设施投资和技术发展。",
+      "vocab": [
+        {
+          "word": "autonomous",
+          "phonetic": "/ɔːˈtɒnəməs/",
+          "pos": "adj.",
+          "definition": "Operating independently without human control. 自主的，自动的。",
+          "audio": "data/audio/vocab/autonomous.mp3"
+        },
+        {
+          "word": "realization",
+          "phonetic": "/ˌriːəlaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The achievement of something planned. 实现。",
+          "audio": "data/audio/vocab/realization.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə/",
+          "pos": "n.",
+          "definition": "Basic physical systems of a society. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_tec_02_full.mp3"
+}

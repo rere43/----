@@ -60,8 +60,8 @@ async def process_article(filename, semaphore):
             json.dump(data, f, ensure_ascii=False, indent=2)
 
 async def main():
-    # Only process new 2011-2013 articles for now
-    files = [f for f in os.listdir(ARTICLES_DIR) if f.startswith(('2011', '2012', '2013'))]
+    # Process 2017-2021 articles
+    files = [f for f in os.listdir(ARTICLES_DIR) if f.startswith(('2017', '2018', '2019', '2020', '2021'))]
     semaphore = asyncio.Semaphore(CONCURRENCY_LIMIT)
     await asyncio.gather(*[process_article(f, semaphore) for f in files])
     print("All tasks finished successfully!")

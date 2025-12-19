@@ -1,0 +1,95 @@
+{
+  "id": "2021_cul_05",
+  "year": "2021",
+  "category": "Culture",
+  "title": "Streaming Wars Reshape Entertainment",
+  "title_zh": "流媒体大战重塑娱乐业",
+  "source": "Variety",
+  "chunks": [
+    {
+      "text": "The streaming landscape transformed dramatically as major studios launched competing platforms. Disney+, HBO Max, and Paramount+ challenged Netflix's dominance with exclusive content and theatrical releases. The competition for subscribers intensified, driving unprecedented investment in original programming.",
+      "translation": "随着主要制片厂推出竞争平台，流媒体格局发生了巨大变化。Disney+、HBO Max和Paramount+以独家内容和院线发行挑战Netflix的主导地位。对订阅用户的竞争加剧，推动了对原创节目的空前投资。",
+      "vocab": [
+        {
+          "word": "dominance",
+          "phonetic": "/ˈdɒmɪnəns/",
+          "pos": "n.",
+          "definition": "Power and influence over others. 主导地位，支配。",
+          "audio": "data/audio/vocab/dominance.mp3"
+        },
+        {
+          "word": "intensified",
+          "phonetic": "/ɪnˈtensɪfaɪd/",
+          "pos": "v.",
+          "definition": "Became stronger or more extreme. 加剧，强化。",
+          "audio": "data/audio/vocab/intensified.mp3"
+        },
+        {
+          "word": "programming",
+          "phonetic": "/ˈprəʊɡræmɪŋ/",
+          "pos": "n.",
+          "definition": "Television or radio content. 节目，编程。",
+          "audio": "data/audio/vocab/programming.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Korean content achieved global breakthrough success with Squid Game becoming Netflix's most-watched series ever. The show sparked worldwide conversations about economic inequality and sparked interest in Korean language and culture. This phenomenon demonstrated streaming's power to transcend cultural and linguistic barriers.",
+      "translation": "韩国内容取得了全球性的突破成功，《鱿鱼游戏》成为Netflix有史以来观看次数最多的剧集。该剧引发了全球关于经济不平等的讨论，并激发了人们对韩语和韩国文化的兴趣。这一现象展示了流媒体跨越文化和语言障碍的力量。",
+      "vocab": [
+        {
+          "word": "breakthrough",
+          "phonetic": "/ˈbreɪkθruː/",
+          "pos": "n.",
+          "definition": "A sudden important development. 突破。",
+          "audio": "data/audio/vocab/breakthrough.mp3"
+        },
+        {
+          "word": "inequality",
+          "phonetic": "/ˌɪnɪˈkwɒləti/",
+          "pos": "n.",
+          "definition": "Lack of equality or fairness. 不平等。",
+          "audio": "data/audio/vocab/inequality.mp3"
+        },
+        {
+          "word": "transcend",
+          "phonetic": "/trænˈsend/",
+          "pos": "v.",
+          "definition": "Go beyond the limits of. 超越。",
+          "audio": "data/audio/vocab/transcend.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "The pandemic continued to disrupt traditional cinema as studios experimented with simultaneous theatrical and streaming releases. This hybrid approach angered theater owners but offered consumers unprecedented choice. The industry debated whether theatrical exclusivity windows would ever fully return.",
+      "translation": "疫情继续扰乱传统电影业，制片厂尝试同步院线和流媒体发行。这种混合方式激怒了影院业主，但为消费者提供了前所未有的选择。业界争论院线独家窗口期是否会完全恢复。",
+      "vocab": [
+        {
+          "word": "simultaneous",
+          "phonetic": "/ˌsɪmlˈteɪniəs/",
+          "pos": "adj.",
+          "definition": "Occurring at the same time. 同时的。",
+          "audio": "data/audio/vocab/simultaneous.mp3"
+        },
+        {
+          "word": "exclusivity",
+          "phonetic": "/ˌekskluːˈsɪvəti/",
+          "pos": "n.",
+          "definition": "The state of being restricted to one party. 独家，排他性。",
+          "audio": "data/audio/vocab/exclusivity.mp3"
+        },
+        {
+          "word": "theatrical",
+          "phonetic": "/θiˈætrɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to theater or cinema. 戏剧的，院线的。",
+          "audio": "data/audio/vocab/theatrical.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_cul_05_full.mp3"
+}

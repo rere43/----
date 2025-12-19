@@ -1,147 +1,587 @@
 [
   {
+    "id": "2025_cul_05",
+    "year": "2025",
+    "category": "Culture",
+    "title": "Virtual Reality Redefines Entertainment",
+    "title_zh": "虚拟现实重新定义娱乐",
+    "filename": "articles/2025_cul_05.json"
+  },
+  {
+    "id": "2025_eco_01",
+    "year": "2025",
+    "category": "Economy",
+    "title": "The Global AI Economy Takes Shape",
+    "title_zh": "全球人工智能经济成型",
+    "filename": "articles/2025_eco_01.json"
+  },
+  {
+    "id": "2025_edu_03",
+    "year": "2025",
+    "category": "Education",
+    "title": "AI Tutors Transform Personalized Learning",
+    "title_zh": "AI导师变革个性化学习",
+    "filename": "articles/2025_edu_03.json"
+  },
+  {
+    "id": "2025_env_04",
+    "year": "2025",
+    "category": "Environment",
+    "title": "Climate Tipping Points Demand Urgent Action",
+    "title_zh": "气候临界点要求紧急行动",
+    "filename": "articles/2025_env_04.json"
+  },
+  {
+    "id": "2025_tec_02",
+    "year": "2025",
+    "category": "Technology",
+    "title": "Quantum Computing Reaches Commercial Viability",
+    "title_zh": "量子计算实现商业可行性",
+    "filename": "articles/2025_tec_02.json"
+  },
+  {
+    "id": "2025_tec_06",
+    "year": "2025",
+    "category": "Technology",
+    "title": "Autonomous Vehicles Enter Mainstream Adoption",
+    "title_zh": "自动驾驶汽车进入主流应用",
+    "filename": "articles/2025_tec_06.json"
+  },
+  {
+    "id": "2024_cul_05",
+    "year": "2024",
+    "category": "Culture",
+    "title": "Social Media Platforms Face Reckoning",
+    "title_zh": "社交媒体平台面临清算",
+    "filename": "articles/2024_cul_05.json"
+  },
+  {
+    "id": "2024_eco_01",
+    "year": "2024",
+    "category": "Economy",
+    "title": "Global Supply Chains Undergo Restructuring",
+    "title_zh": "全球供应链经历重组",
+    "filename": "articles/2024_eco_01.json"
+  },
+  {
+    "id": "2024_edu_03",
+    "year": "2024",
+    "category": "Education",
+    "title": "Hybrid Learning Becomes the New Normal",
+    "title_zh": "混合学习成为新常态",
+    "filename": "articles/2024_edu_03.json"
+  },
+  {
+    "id": "2024_env_04",
+    "year": "2024",
+    "category": "Environment",
+    "title": "Extreme Weather Events Intensify Globally",
+    "title_zh": "极端天气事件在全球加剧",
+    "filename": "articles/2024_env_04.json"
+  },
+  {
+    "id": "2024_tec_02",
+    "year": "2024",
+    "category": "Technology",
+    "title": "Generative AI Transforms Creative Industries",
+    "title_zh": "生成式AI变革创意产业",
+    "filename": "articles/2024_tec_02.json"
+  },
+  {
+    "id": "2024_tec_06",
+    "year": "2024",
+    "category": "Technology",
+    "title": "Cybersecurity Threats Evolve with AI Capabilities",
+    "title_zh": "网络安全威胁随AI能力演变",
+    "filename": "articles/2024_tec_06.json"
+  },
+  {
+    "id": "2023_cul_05",
+    "year": "2023",
+    "category": "Culture",
+    "title": "Streaming Wars Reshape Entertainment",
+    "title_zh": "流媒体大战重塑娱乐业",
+    "filename": "articles/2023_cul_05.json"
+  },
+  {
+    "id": "2023_eco_01",
+    "year": "2023",
+    "category": "Economy",
+    "title": "Central Banks Battle Persistent Inflation",
+    "title_zh": "央行对抗持续通胀",
+    "filename": "articles/2023_eco_01.json"
+  },
+  {
+    "id": "2023_edu_03",
+    "year": "2023",
+    "category": "Education",
+    "title": "Post-Pandemic Learning Recovery Efforts",
+    "title_zh": "疫情后学习恢复努力",
+    "filename": "articles/2023_edu_03.json"
+  },
+  {
+    "id": "2023_env_04",
+    "year": "2023",
+    "category": "Environment",
+    "title": "Record Heat Waves Sweep the Globe",
+    "title_zh": "创纪录热浪席卷全球",
+    "filename": "articles/2023_env_04.json"
+  },
+  {
+    "id": "2023_tec_02",
+    "year": "2023",
+    "category": "Technology",
+    "title": "ChatGPT Sparks AI Revolution",
+    "title_zh": "ChatGPT引发AI革命",
+    "filename": "articles/2023_tec_02.json"
+  },
+  {
+    "id": "2023_tec_06",
+    "year": "2023",
+    "category": "Technology",
+    "title": "Electric Vehicle Adoption Accelerates",
+    "title_zh": "电动汽车普及加速",
+    "filename": "articles/2023_tec_06.json"
+  },
+  {
+    "id": "2022_cul_05",
+    "year": "2022",
+    "category": "Culture",
+    "title": "World Cup Captivates Global Audience",
+    "title_zh": "世界杯吸引全球观众",
+    "filename": "articles/2022_cul_05.json"
+  },
+  {
+    "id": "2022_eco_01",
+    "year": "2022",
+    "category": "Economy",
+    "title": "Global Inflation Surges to Multi-Decade Highs",
+    "title_zh": "全球通胀飙升至数十年高点",
+    "filename": "articles/2022_eco_01.json"
+  },
+  {
+    "id": "2022_edu_03",
+    "year": "2022",
+    "category": "Education",
+    "title": "Schools Return to Normal After Pandemic",
+    "title_zh": "学校在疫情后恢复正常",
+    "filename": "articles/2022_edu_03.json"
+  },
+  {
+    "id": "2022_env_04",
+    "year": "2022",
+    "category": "Environment",
+    "title": "Climate Summit Yields Mixed Results",
+    "title_zh": "气候峰会成果喜忧参半",
+    "filename": "articles/2022_env_04.json"
+  },
+  {
+    "id": "2022_tec_02",
+    "year": "2022",
+    "category": "Technology",
+    "title": "Tech Industry Faces Major Layoffs",
+    "title_zh": "科技行业面临大规模裁员",
+    "filename": "articles/2022_tec_02.json"
+  },
+  {
+    "id": "2022_tec_06",
+    "year": "2022",
+    "category": "Technology",
+    "title": "Metaverse Ambitions Meet Reality",
+    "title_zh": "元宇宙雄心遭遇现实",
+    "filename": "articles/2022_tec_06.json"
+  },
+  {
+    "id": "2021_cul_05",
+    "year": "2021",
+    "category": "Culture",
+    "title": "Streaming Wars Reshape Entertainment",
+    "title_zh": "流媒体大战重塑娱乐业",
+    "filename": "articles/2021_cul_05.json"
+  },
+  {
+    "id": "2021_eco_01",
+    "year": "2021",
+    "category": "Economy",
+    "title": "Post-Pandemic Economic Recovery Gains Momentum",
+    "title_zh": "疫情后经济复苏势头强劲",
+    "filename": "articles/2021_eco_01.json"
+  },
+  {
+    "id": "2021_edu_03",
+    "year": "2021",
+    "category": "Education",
+    "title": "Schools Navigate Return to In-Person Learning",
+    "title_zh": "学校应对恢复线下教学的挑战",
+    "filename": "articles/2021_edu_03.json"
+  },
+  {
+    "id": "2021_env_04",
+    "year": "2021",
+    "category": "Environment",
+    "title": "COP26 Sets New Climate Ambitions",
+    "title_zh": "COP26设定新的气候目标",
+    "filename": "articles/2021_env_04.json"
+  },
+  {
+    "id": "2021_tec_02",
+    "year": "2021",
+    "category": "Technology",
+    "title": "The Metaverse Vision Takes Shape",
+    "title_zh": "元宇宙愿景初具雏形",
+    "filename": "articles/2021_tec_02.json"
+  },
+  {
+    "id": "2021_tec_06",
+    "year": "2021",
+    "category": "Technology",
+    "title": "Global Chip Shortage Disrupts Industries",
+    "title_zh": "全球芯片短缺扰乱各行业",
+    "filename": "articles/2021_tec_06.json"
+  },
+  {
+    "id": "2020_cul_05",
+    "year": "2020",
+    "category": "Culture",
+    "title": "Black Lives Matter Movement Goes Global",
+    "title_zh": "黑人的命也是命运动走向全球",
+    "filename": "articles/2020_cul_05.json"
+  },
+  {
+    "id": "2020_eco_01",
+    "year": "2020",
+    "category": "Economy",
+    "title": "Pandemic Triggers Historic Economic Contraction",
+    "title_zh": "疫情引发历史性经济收缩",
+    "filename": "articles/2020_eco_01.json"
+  },
+  {
+    "id": "2020_edu_03",
+    "year": "2020",
+    "category": "Education",
+    "title": "Remote Learning Becomes Global Necessity",
+    "title_zh": "远程学习成为全球必需",
+    "filename": "articles/2020_edu_03.json"
+  },
+  {
+    "id": "2020_env_04",
+    "year": "2020",
+    "category": "Environment",
+    "title": "Pandemic Offers Glimpse of Cleaner World",
+    "title_zh": "疫情让人们瞥见更清洁的世界",
+    "filename": "articles/2020_env_04.json"
+  },
+  {
+    "id": "2020_tec_02",
+    "year": "2020",
+    "category": "Technology",
+    "title": "5G Networks Begin Global Rollout",
+    "title_zh": "5G网络开始全球部署",
+    "filename": "articles/2020_tec_02.json"
+  },
+  {
+    "id": "2020_tec_06",
+    "year": "2020",
+    "category": "Technology",
+    "title": "Vaccine Development Achieves Historic Speed",
+    "title_zh": "疫苗研发实现历史性速度",
+    "filename": "articles/2020_tec_06.json"
+  },
+  {
+    "id": "2019_cul_05",
+    "year": "2019",
+    "category": "Culture",
+    "title": "Streaming Services Transform Music Industry",
+    "title_zh": "流媒体服务改变音乐产业",
+    "filename": "articles/2019_cul_05.json"
+  },
+  {
+    "id": "2019_eco_01",
+    "year": "2019",
+    "category": "Economy",
+    "title": "US-China Trade War Escalates",
+    "title_zh": "中美贸易战升级",
+    "filename": "articles/2019_eco_01.json"
+  },
+  {
+    "id": "2019_edu_03",
+    "year": "2019",
+    "category": "Education",
+    "title": "College Admissions Scandal Exposes Inequality",
+    "title_zh": "大学招生丑闻暴露不平等",
+    "filename": "articles/2019_edu_03.json"
+  },
+  {
+    "id": "2019_env_04",
+    "year": "2019",
+    "category": "Environment",
+    "title": "Amazon Fires Alarm the World",
+    "title_zh": "亚马逊大火震惊世界",
+    "filename": "articles/2019_env_04.json"
+  },
+  {
+    "id": "2019_tec_02",
+    "year": "2019",
+    "category": "Technology",
+    "title": "Artificial Intelligence Advances Accelerate",
+    "title_zh": "人工智能进步加速",
+    "filename": "articles/2019_tec_02.json"
+  },
+  {
+    "id": "2019_tec_06",
+    "year": "2019",
+    "category": "Technology",
+    "title": "Tech Giants Face Antitrust Scrutiny",
+    "title_zh": "科技巨头面临反垄断审查",
+    "filename": "articles/2019_tec_06.json"
+  },
+  {
+    "id": "2018_cul_05",
+    "year": "2018",
+    "category": "Culture",
+    "title": "MeToo Movement Transforms Workplace Culture",
+    "title_zh": "MeToo运动改变职场文化",
+    "filename": "articles/2018_cul_05.json"
+  },
+  {
+    "id": "2018_eco_01",
+    "year": "2018",
+    "category": "Economy",
+    "title": "Trade Tensions Reshape Global Commerce",
+    "title_zh": "贸易紧张局势重塑全球商业",
+    "filename": "articles/2018_eco_01.json"
+  },
+  {
+    "id": "2018_edu_03",
+    "year": "2018",
+    "category": "Education",
+    "title": "Teachers Strike for Better Conditions",
+    "title_zh": "教师罢工争取更好条件",
+    "filename": "articles/2018_edu_03.json"
+  },
+  {
+    "id": "2018_env_04",
+    "year": "2018",
+    "category": "Environment",
+    "title": "Climate Report Warns of Urgent Action Needed",
+    "title_zh": "气候报告警告需要紧急行动",
+    "filename": "articles/2018_env_04.json"
+  },
+  {
+    "id": "2018_tec_02",
+    "year": "2018",
+    "category": "Technology",
+    "title": "Data Privacy Becomes Global Concern",
+    "title_zh": "数据隐私成为全球关注焦点",
+    "filename": "articles/2018_tec_02.json"
+  },
+  {
+    "id": "2018_tec_06",
+    "year": "2018",
+    "category": "Technology",
+    "title": "Blockchain Beyond Cryptocurrency",
+    "title_zh": "区块链超越加密货币",
+    "filename": "articles/2018_tec_06.json"
+  },
+  {
+    "id": "2017_cul_05",
+    "year": "2017",
+    "category": "Culture",
+    "title": "MeToo Movement Sparks Global Reckoning",
+    "title_zh": "MeToo运动引发全球清算",
+    "filename": "articles/2017_cul_05.json"
+  },
+  {
+    "id": "2017_eco_01",
+    "year": "2017",
+    "category": "Economy",
+    "title": "Global Economy Experiences Synchronized Growth",
+    "title_zh": "全球经济经历同步增长",
+    "filename": "articles/2017_eco_01.json"
+  },
+  {
+    "id": "2017_edu_03",
+    "year": "2017",
+    "category": "Education",
+    "title": "Student Debt Crisis Deepens",
+    "title_zh": "学生债务危机加深",
+    "filename": "articles/2017_edu_03.json"
+  },
+  {
+    "id": "2017_env_04",
+    "year": "2017",
+    "category": "Environment",
+    "title": "US Withdraws from Paris Climate Agreement",
+    "title_zh": "美国退出巴黎气候协定",
+    "filename": "articles/2017_env_04.json"
+  },
+  {
+    "id": "2017_tec_02",
+    "year": "2017",
+    "category": "Technology",
+    "title": "Artificial Intelligence Enters Mainstream",
+    "title_zh": "人工智能进入主流",
+    "filename": "articles/2017_tec_02.json"
+  },
+  {
+    "id": "2017_tec_06",
+    "year": "2017",
+    "category": "Technology",
+    "title": "Social Media's Role in Society Questioned",
+    "title_zh": "社交媒体在社会中的角色受到质疑",
+    "filename": "articles/2017_tec_06.json"
+  },
+  {
+    "id": "2013_cul_05",
+    "year": "2013",
+    "category": "Culture",
+    "title": "The Global Impact of Streaming Services",
+    "title_zh": "流媒体服务的全球影响",
+    "filename": "articles/2013_cul_05.json"
+  },
+  {
     "id": "2013_eco_01",
     "year": "2013",
     "category": "Economy",
-    "title": "The Rise of E-commerce in China",
-    "title_zh": "中国电子商务的崛起",
+    "title": "The Rise of Global E-commerce Dominance",
+    "title_zh": "全球电子商务主导地位的崛起",
     "filename": "articles/2013_eco_01.json"
-  },
-  {
-    "id": "2013_tec_02",
-    "year": "2013",
-    "category": "Technology",
-    "title": "The Snowden Revelations",
-    "title_zh": "斯诺登泄密事件",
-    "filename": "articles/2013_tec_02.json"
   },
   {
     "id": "2013_edu_03",
     "year": "2013",
     "category": "Education",
-    "title": "The Personalized Learning Movement",
-    "title_zh": "个性化学习运动",
+    "title": "The Evolution of Personalized Learning",
+    "title_zh": "个性化学习的演进",
     "filename": "articles/2013_edu_03.json"
   },
   {
     "id": "2013_env_04",
     "year": "2013",
     "category": "Environment",
-    "title": "Typhoon Haiyan and Disaster Preparedness",
-    "title_zh": "台风“海燕”与防灾准备",
+    "title": "Typhoon Haiyan and Global Climate Action",
+    "title_zh": "台风“海燕”与全球气候行动",
     "filename": "articles/2013_env_04.json"
   },
   {
-    "id": "2013_cul_05",
+    "id": "2013_tec_02",
     "year": "2013",
-    "category": "Culture",
-    "title": "The Impact of Streaming on Music",
-    "title_zh": "流媒体对音乐的影响",
-    "filename": "articles/2013_cul_05.json"
+    "category": "Technology",
+    "title": "Privacy and Security in the Surveillance Era",
+    "title_zh": "监控时代的隐私与安全",
+    "filename": "articles/2013_tec_02.json"
   },
   {
     "id": "2013_tec_06",
     "year": "2013",
     "category": "Technology",
-    "title": "The 3D Printing Revolution",
-    "title_zh": "3D 打印革命",
+    "title": "The Breakthrough of 3D Printing Technology",
+    "title_zh": "3D 打印技术的突破",
     "filename": "articles/2013_tec_06.json"
+  },
+  {
+    "id": "2012_cul_05",
+    "year": "2012",
+    "category": "Culture",
+    "title": "The Spirit of Unity in London",
+    "title_zh": "伦敦的团结精神",
+    "filename": "articles/2012_cul_05.json"
   },
   {
     "id": "2012_eco_01",
     "year": "2012",
     "category": "Economy",
-    "title": "The Eurozone Survival Struggle",
-    "title_zh": "欧元区生存之战",
+    "title": "Whatever It Takes to Save the Euro",
+    "title_zh": "不惜一切代价拯救欧元",
     "filename": "articles/2012_eco_01.json"
-  },
-  {
-    "id": "2012_tec_02",
-    "year": "2012",
-    "category": "Technology",
-    "title": "The Arrival of Curiosity on Mars",
-    "title_zh": "“好奇号”登陆火星",
-    "filename": "articles/2012_tec_02.json"
   },
   {
     "id": "2012_edu_03",
     "year": "2012",
     "category": "Education",
-    "title": "The Year of the MOOC",
-    "title_zh": "MOOC 之年",
+    "title": "The Digital Disruption of Higher Education",
+    "title_zh": "高等教育的数字化颠覆",
     "filename": "articles/2012_edu_03.json"
   },
   {
     "id": "2012_env_04",
     "year": "2012",
     "category": "Environment",
-    "title": "Superstorm Sandy and Climate Change",
-    "title_zh": "飓风“桑迪”与气候变化",
+    "title": "Extreme Weather and Climate Resiliency",
+    "title_zh": "极端天气与气候恢复力",
     "filename": "articles/2012_env_04.json"
   },
   {
-    "id": "2012_cul_05",
+    "id": "2012_tec_02",
     "year": "2012",
-    "category": "Culture",
-    "title": "London Olympics Celebrate Unity",
-    "title_zh": "伦敦奥运会庆祝团结",
-    "filename": "articles/2012_cul_05.json"
+    "category": "Technology",
+    "title": "A Technological Marvel Lands on Mars",
+    "title_zh": "登陆火星的技术奇迹",
+    "filename": "articles/2012_tec_02.json"
   },
   {
     "id": "2012_tec_06",
     "year": "2012",
     "category": "Technology",
-    "title": "The Higgs Boson Discovery",
-    "title_zh": "希格斯玻色子的发现",
+    "title": "The Discovery of the God Particle",
+    "title_zh": "上帝粒子的发现",
     "filename": "articles/2012_tec_06.json"
+  },
+  {
+    "id": "2011_cul_05",
+    "year": "2011",
+    "category": "Culture",
+    "title": "Digital Connectivity and Social Movements",
+    "title_zh": "数字连接与社会运动",
+    "filename": "articles/2011_cul_05.json"
   },
   {
     "id": "2011_eco_01",
     "year": "2011",
     "category": "Economy",
-    "title": "The Sharing Economy Gains Ground",
-    "title_zh": "共享经济崭露头角",
+    "title": "The Emergence of the Sharing Economy",
+    "title_zh": "共享经济的兴起",
     "filename": "articles/2011_eco_01.json"
   },
   {
-    "id": "2011_tec_02",
+    "id": "2011_eco_06",
     "year": "2011",
-    "category": "Technology",
-    "title": "Cloud Computing Reshapes IT",
-    "title_zh": "云计算重塑IT行业",
-    "filename": "articles/2011_tec_02.json"
+    "category": "Economy",
+    "title": "The Global Gold Rush and Inflation Fears",
+    "title_zh": "全球淘金热与通胀担忧",
+    "filename": "articles/2011_eco_06.json"
   },
   {
     "id": "2011_edu_03",
     "year": "2011",
     "category": "Education",
-    "title": "The Rise of MOOCs",
-    "title_zh": "大规模在线开放课程的兴起",
+    "title": "The Democratization of Elite Knowledge",
+    "title_zh": "精英知识的大众化",
     "filename": "articles/2011_edu_03.json"
   },
   {
     "id": "2011_env_04",
     "year": "2011",
     "category": "Environment",
-    "title": "Fukushima's Impact on Nuclear Energy",
-    "title_zh": "福岛事故对核能的影响",
+    "title": "The Fukushima Nuclear Crisis and Its Legacy",
+    "title_zh": "福岛核危机及其遗产",
     "filename": "articles/2011_env_04.json"
   },
   {
-    "id": "2011_cul_05",
+    "id": "2011_tec_02",
     "year": "2011",
-    "category": "Culture",
-    "title": "Social Media and the Arab Spring",
-    "title_zh": "社交媒体与“阿拉伯之春”",
-    "filename": "articles/2011_cul_05.json"
+    "category": "Technology",
+    "title": "The Resurgence of Artificial Intelligence",
+    "title_zh": "人工智能的复兴",
+    "filename": "articles/2011_tec_02.json"
   },
   {
-    "id": "2011_eco_06",
-    "year": "2011",
-    "category": "Economy",
-    "title": "The Global Gold Rush",
-    "title_zh": "全球淘金热",
-    "filename": "articles/2011_eco_06.json"
+    "id": "2010_cul_05",
+    "year": "2010",
+    "category": "Culture",
+    "title": "WikiLeaks and the Era of Transparency",
+    "title_zh": "维基解密与透明时代",
+    "filename": "articles/2010_cul_05.json"
   },
   {
     "id": "2010_eco_01",
@@ -150,14 +590,6 @@
     "title": "The Eurozone Debt Crisis Erupts",
     "title_zh": "欧元区债务危机爆发",
     "filename": "articles/2010_eco_01.json"
-  },
-  {
-    "id": "2010_tec_02",
-    "year": "2010",
-    "category": "Technology",
-    "title": "The iPad Defines the Tablet Market",
-    "title_zh": "iPad定义平板电脑市场",
-    "filename": "articles/2010_tec_02.json"
   },
   {
     "id": "2010_edu_03",
@@ -176,14 +608,6 @@
     "filename": "articles/2010_env_04.json"
   },
   {
-    "id": "2010_cul_05",
-    "year": "2010",
-    "category": "Culture",
-    "title": "WikiLeaks and the Era of Transparency",
-    "title_zh": "维基解密与透明时代",
-    "filename": "articles/2010_cul_05.json"
-  },
-  {
     "id": "2010_env_06",
     "year": "2010",
     "category": "Environment",
@@ -192,20 +616,28 @@
     "filename": "articles/2010_env_06.json"
   },
   {
+    "id": "2010_tec_02",
+    "year": "2010",
+    "category": "Technology",
+    "title": "The iPad Defines the Tablet Market",
+    "title_zh": "iPad定义平板电脑市场",
+    "filename": "articles/2010_tec_02.json"
+  },
+  {
+    "id": "2009_cul_05",
+    "year": "2009",
+    "category": "Culture",
+    "title": "The King of Pop's Legacy",
+    "title_zh": "流行音乐之王的遗产",
+    "filename": "articles/2009_cul_05.json"
+  },
+  {
     "id": "2009_eco_01",
     "year": "2009",
     "category": "Economy",
     "title": "The Great Recession and Stimulus Efforts",
     "title_zh": "大衰退与刺激计划",
     "filename": "articles/2009_eco_01.json"
-  },
-  {
-    "id": "2009_tec_02",
-    "year": "2009",
-    "category": "Technology",
-    "title": "Windows 7 and the Rise of Bitcoin",
-    "title_zh": "Windows 7与比特币的兴起",
-    "filename": "articles/2009_tec_02.json"
   },
   {
     "id": "2009_edu_03",
@@ -224,12 +656,12 @@
     "filename": "articles/2009_env_04.json"
   },
   {
-    "id": "2009_cul_05",
+    "id": "2009_tec_02",
     "year": "2009",
-    "category": "Culture",
-    "title": "The King of Pop's Legacy",
-    "title_zh": "流行音乐之王的遗产",
-    "filename": "articles/2009_cul_05.json"
+    "category": "Technology",
+    "title": "Windows 7 and the Rise of Bitcoin",
+    "title_zh": "Windows 7与比特币的兴起",
+    "filename": "articles/2009_tec_02.json"
   },
   {
     "id": "2009_tec_06",
@@ -240,6 +672,14 @@
     "filename": "articles/2009_tec_06.json"
   },
   {
+    "id": "2008_cul_05",
+    "year": "2008",
+    "category": "Culture",
+    "title": "A Historic Election Reshapes Politics",
+    "title_zh": "一场重塑政治的历史性选举",
+    "filename": "articles/2008_cul_05.json"
+  },
+  {
     "id": "2008_eco_01",
     "year": "2008",
     "category": "Economy",
@@ -248,12 +688,12 @@
     "filename": "articles/2008_eco_01.json"
   },
   {
-    "id": "2008_tec_02",
+    "id": "2008_eco_06",
     "year": "2008",
-    "category": "Technology",
-    "title": "The App Store Launches a New Era",
-    "title_zh": "应用商店开启新纪元",
-    "filename": "articles/2008_tec_02.json"
+    "category": "Economy",
+    "title": "Oil Price Volatility Shakes Markets",
+    "title_zh": "油价波动震动市场",
+    "filename": "articles/2008_eco_06.json"
   },
   {
     "id": "2008_edu_03",
@@ -272,20 +712,20 @@
     "filename": "articles/2008_env_04.json"
   },
   {
-    "id": "2008_cul_05",
+    "id": "2008_tec_02",
     "year": "2008",
-    "category": "Culture",
-    "title": "A Historic Election Reshapes Politics",
-    "title_zh": "一场重塑政治的历史性选举",
-    "filename": "articles/2008_cul_05.json"
+    "category": "Technology",
+    "title": "The App Store Launches a New Era",
+    "title_zh": "应用商店开启新纪元",
+    "filename": "articles/2008_tec_02.json"
   },
   {
-    "id": "2008_eco_06",
-    "year": "2008",
-    "category": "Economy",
-    "title": "Oil Price Volatility Shakes Markets",
-    "title_zh": "油价波动震动市场",
-    "filename": "articles/2008_eco_06.json"
+    "id": "2007_cul_05",
+    "year": "2007",
+    "category": "Culture",
+    "title": "Social Media Goes Mainstream",
+    "title_zh": "社交媒体走向主流",
+    "filename": "articles/2007_cul_05.json"
   },
   {
     "id": "2007_eco_01",
@@ -296,12 +736,12 @@
     "filename": "articles/2007_eco_01.json"
   },
   {
-    "id": "2007_tec_02",
+    "id": "2007_eco_06",
     "year": "2007",
-    "category": "Technology",
-    "title": "The iPhone Revolutionizes Mobile Computing",
-    "title_zh": "iPhone彻底改变移动计算",
-    "filename": "articles/2007_tec_02.json"
+    "category": "Economy",
+    "title": "Rising Food Prices Spark Global Concern",
+    "title_zh": "食品价格上涨引发全球关注",
+    "filename": "articles/2007_eco_06.json"
   },
   {
     "id": "2007_edu_03",
@@ -320,20 +760,20 @@
     "filename": "articles/2007_env_04.json"
   },
   {
-    "id": "2007_cul_05",
+    "id": "2007_tec_02",
     "year": "2007",
-    "category": "Culture",
-    "title": "Social Media Goes Mainstream",
-    "title_zh": "社交媒体走向主流",
-    "filename": "articles/2007_cul_05.json"
+    "category": "Technology",
+    "title": "The iPhone Revolutionizes Mobile Computing",
+    "title_zh": "iPhone彻底改变移动计算",
+    "filename": "articles/2007_tec_02.json"
   },
   {
-    "id": "2007_eco_06",
-    "year": "2007",
-    "category": "Economy",
-    "title": "Rising Food Prices Spark Global Concern",
-    "title_zh": "食品价格上涨引发全球关注",
-    "filename": "articles/2007_eco_06.json"
+    "id": "2006_cul_05",
+    "year": "2006",
+    "category": "Culture",
+    "title": "World Cup Rekindles Shared Rituals",
+    "title_zh": "世界杯重燃共同仪式",
+    "filename": "articles/2006_cul_05.json"
   },
   {
     "id": "2006_eco_01",
@@ -344,12 +784,12 @@
     "filename": "articles/2006_eco_01.json"
   },
   {
-    "id": "2006_tec_02",
+    "id": "2006_eco_06",
     "year": "2006",
-    "category": "Technology",
-    "title": "Web 2.0 Accelerates Social Platforms",
-    "title_zh": "Web 2.0加速社交平台发展",
-    "filename": "articles/2006_tec_02.json"
+    "category": "Economy",
+    "title": "Microfinance Gains Global Recognition",
+    "title_zh": "小额信贷获得全球认可",
+    "filename": "articles/2006_eco_06.json"
   },
   {
     "id": "2006_edu_03",
@@ -368,20 +808,20 @@
     "filename": "articles/2006_env_04.json"
   },
   {
-    "id": "2006_cul_05",
+    "id": "2006_tec_02",
     "year": "2006",
-    "category": "Culture",
-    "title": "World Cup Rekindles Shared Rituals",
-    "title_zh": "世界杯重燃共同仪式",
-    "filename": "articles/2006_cul_05.json"
+    "category": "Technology",
+    "title": "Web 2.0 Accelerates Social Platforms",
+    "title_zh": "Web 2.0加速社交平台发展",
+    "filename": "articles/2006_tec_02.json"
   },
   {
-    "id": "2006_eco_06",
-    "year": "2006",
-    "category": "Economy",
-    "title": "Microfinance Gains Global Recognition",
-    "title_zh": "小额信贷获得全球认可",
-    "filename": "articles/2006_eco_06.json"
+    "id": "2005_cul_05",
+    "year": "2005",
+    "category": "Culture",
+    "title": "The Harry Potter Phenomenon Reaches New Heights",
+    "title_zh": "哈利波特现象达到新高度",
+    "filename": "articles/2005_cul_05.json"
   },
   {
     "id": "2005_eco_01",
@@ -392,12 +832,12 @@
     "filename": "articles/2005_eco_01.json"
   },
   {
-    "id": "2005_tec_02",
+    "id": "2005_eco_06",
     "year": "2005",
-    "category": "Technology",
-    "title": "Video Sharing Platforms Revolutionize Media",
-    "title_zh": "视频分享平台革新媒体",
-    "filename": "articles/2005_tec_02.json"
+    "category": "Economy",
+    "title": "Commodity Supercycle Reshapes Global Trade",
+    "title_zh": "大宗商品超级周期重塑全球贸易",
+    "filename": "articles/2005_eco_06.json"
   },
   {
     "id": "2005_edu_03",
@@ -416,20 +856,20 @@
     "filename": "articles/2005_env_04.json"
   },
   {
-    "id": "2005_cul_05",
+    "id": "2005_tec_02",
     "year": "2005",
-    "category": "Culture",
-    "title": "The Harry Potter Phenomenon Reaches New Heights",
-    "title_zh": "哈利波特现象达到新高度",
-    "filename": "articles/2005_cul_05.json"
+    "category": "Technology",
+    "title": "Video Sharing Platforms Revolutionize Media",
+    "title_zh": "视频分享平台革新媒体",
+    "filename": "articles/2005_tec_02.json"
   },
   {
-    "id": "2005_eco_06",
-    "year": "2005",
-    "category": "Economy",
-    "title": "Commodity Supercycle Reshapes Global Trade",
-    "title_zh": "大宗商品超级周期重塑全球贸易",
-    "filename": "articles/2005_eco_06.json"
+    "id": "2004_cul_05",
+    "year": "2004",
+    "category": "Culture",
+    "title": "Athens Olympics Revive Ancient Traditions",
+    "title_zh": "雅典奥运会复兴古老传统",
+    "filename": "articles/2004_cul_05.json"
   },
   {
     "id": "2004_eco_01",
@@ -440,12 +880,12 @@
     "filename": "articles/2004_eco_01.json"
   },
   {
-    "id": "2004_tec_02",
+    "id": "2004_eco_06",
     "year": "2004",
-    "category": "Technology",
-    "title": "Social Networking Platforms Transform Online Interaction",
-    "title_zh": "社交网络平台改变在线互动",
-    "filename": "articles/2004_tec_02.json"
+    "category": "Economy",
+    "title": "Housing Market Boom Raises Bubble Concerns",
+    "title_zh": "房地产市场繁荣引发泡沫担忧",
+    "filename": "articles/2004_eco_06.json"
   },
   {
     "id": "2004_edu_03",
@@ -464,20 +904,20 @@
     "filename": "articles/2004_env_04.json"
   },
   {
-    "id": "2004_cul_05",
+    "id": "2004_tec_02",
     "year": "2004",
-    "category": "Culture",
-    "title": "Athens Olympics Revive Ancient Traditions",
-    "title_zh": "雅典奥运会复兴古老传统",
-    "filename": "articles/2004_cul_05.json"
+    "category": "Technology",
+    "title": "Social Networking Platforms Transform Online Interaction",
+    "title_zh": "社交网络平台改变在线互动",
+    "filename": "articles/2004_tec_02.json"
   },
   {
-    "id": "2004_eco_06",
-    "year": "2004",
-    "category": "Economy",
-    "title": "Housing Market Boom Raises Bubble Concerns",
-    "title_zh": "房地产市场繁荣引发泡沫担忧",
-    "filename": "articles/2004_eco_06.json"
+    "id": "2003_cul_05",
+    "year": "2003",
+    "category": "Culture",
+    "title": "Fantasy Literature Achieves Mainstream Dominance",
+    "title_zh": "奇幻文学实现主流主导地位",
+    "filename": "articles/2003_cul_05.json"
   },
   {
     "id": "2003_eco_01",
@@ -488,12 +928,12 @@
     "filename": "articles/2003_eco_01.json"
   },
   {
-    "id": "2003_tec_02",
+    "id": "2003_eco_06",
     "year": "2003",
-    "category": "Technology",
-    "title": "The Human Genome Project Reaches Completion",
-    "title_zh": "人类基因组计划完成",
-    "filename": "articles/2003_tec_02.json"
+    "category": "Economy",
+    "title": "Offshore Outsourcing Transforms Global Labor Markets",
+    "title_zh": "离岸外包改变全球劳动力市场",
+    "filename": "articles/2003_eco_06.json"
   },
   {
     "id": "2003_edu_03",
@@ -512,20 +952,20 @@
     "filename": "articles/2003_env_04.json"
   },
   {
-    "id": "2003_cul_05",
+    "id": "2003_tec_02",
     "year": "2003",
-    "category": "Culture",
-    "title": "Fantasy Literature Achieves Mainstream Dominance",
-    "title_zh": "奇幻文学实现主流主导地位",
-    "filename": "articles/2003_cul_05.json"
+    "category": "Technology",
+    "title": "The Human Genome Project Reaches Completion",
+    "title_zh": "人类基因组计划完成",
+    "filename": "articles/2003_tec_02.json"
   },
   {
-    "id": "2003_eco_06",
-    "year": "2003",
-    "category": "Economy",
-    "title": "Offshore Outsourcing Transforms Global Labor Markets",
-    "title_zh": "离岸外包改变全球劳动力市场",
-    "filename": "articles/2003_eco_06.json"
+    "id": "2002_cul_05",
+    "year": "2002",
+    "category": "Culture",
+    "title": "The Reality Television Phenomenon Expands",
+    "title_zh": "真人秀电视现象扩展",
+    "filename": "articles/2002_cul_05.json"
   },
   {
     "id": "2002_eco_01",
@@ -536,12 +976,12 @@
     "filename": "articles/2002_eco_01.json"
   },
   {
-    "id": "2002_tec_02",
+    "id": "2002_eco_06",
     "year": "2002",
-    "category": "Technology",
-    "title": "Camera Phones Transform Mobile Communication",
-    "title_zh": "拍照手机改变移动通信",
-    "filename": "articles/2002_tec_02.json"
+    "category": "Economy",
+    "title": "Corporate Scandals Shake Investor Confidence",
+    "title_zh": "公司丑闻动摇投资者信心",
+    "filename": "articles/2002_eco_06.json"
   },
   {
     "id": "2002_edu_03",
@@ -560,20 +1000,20 @@
     "filename": "articles/2002_env_04.json"
   },
   {
-    "id": "2002_cul_05",
+    "id": "2002_tec_02",
     "year": "2002",
-    "category": "Culture",
-    "title": "The Reality Television Phenomenon Expands",
-    "title_zh": "真人秀电视现象扩展",
-    "filename": "articles/2002_cul_05.json"
+    "category": "Technology",
+    "title": "Camera Phones Transform Mobile Communication",
+    "title_zh": "拍照手机改变移动通信",
+    "filename": "articles/2002_tec_02.json"
   },
   {
-    "id": "2002_eco_06",
-    "year": "2002",
-    "category": "Economy",
-    "title": "Corporate Scandals Shake Investor Confidence",
-    "title_zh": "公司丑闻动摇投资者信心",
-    "filename": "articles/2002_eco_06.json"
+    "id": "2001_cul_05",
+    "year": "2001",
+    "category": "Culture",
+    "title": "The Rise of Reality Television",
+    "title_zh": "真人秀电视的兴起",
+    "filename": "articles/2001_cul_05.json"
   },
   {
     "id": "2001_eco_01",
@@ -584,12 +1024,12 @@
     "filename": "articles/2001_eco_01.json"
   },
   {
-    "id": "2001_tec_02",
+    "id": "2001_eco_06",
     "year": "2001",
-    "category": "Technology",
-    "title": "Wikipedia Launches a Knowledge Revolution",
-    "title_zh": "维基百科发起知识革命",
-    "filename": "articles/2001_tec_02.json"
+    "category": "Economy",
+    "title": "China Joins the World Trade Organization",
+    "title_zh": "中国加入世界贸易组织",
+    "filename": "articles/2001_eco_06.json"
   },
   {
     "id": "2001_edu_03",
@@ -608,20 +1048,20 @@
     "filename": "articles/2001_env_04.json"
   },
   {
-    "id": "2001_cul_05",
+    "id": "2001_tec_02",
     "year": "2001",
-    "category": "Culture",
-    "title": "The Rise of Reality Television",
-    "title_zh": "真人秀电视的兴起",
-    "filename": "articles/2001_cul_05.json"
+    "category": "Technology",
+    "title": "Wikipedia Launches a Knowledge Revolution",
+    "title_zh": "维基百科发起知识革命",
+    "filename": "articles/2001_tec_02.json"
   },
   {
-    "id": "2001_eco_06",
-    "year": "2001",
-    "category": "Economy",
-    "title": "China Joins the World Trade Organization",
-    "title_zh": "中国加入世界贸易组织",
-    "filename": "articles/2001_eco_06.json"
+    "id": "2000_cul_05",
+    "year": "2000",
+    "category": "Culture",
+    "title": "Globalization and Cultural Identity in the New Era",
+    "title_zh": "新时代的全球化与文化认同",
+    "filename": "articles/2000_cul_05.json"
   },
   {
     "id": "2000_eco_01",
@@ -630,14 +1070,6 @@
     "title": "The Rise of E-commerce in the New Millennium",
     "title_zh": "新千年电子商务的崛起",
     "filename": "articles/2000_eco_01.json"
-  },
-  {
-    "id": "2000_tec_02",
-    "year": "2000",
-    "category": "Technology",
-    "title": "Y2K: Lessons from the Millennium Bug",
-    "title_zh": "千年虫：来自千禧年漏洞的教训",
-    "filename": "articles/2000_tec_02.json"
   },
   {
     "id": "2000_edu_03",
@@ -656,12 +1088,12 @@
     "filename": "articles/2000_env_04.json"
   },
   {
-    "id": "2000_cul_05",
+    "id": "2000_tec_02",
     "year": "2000",
-    "category": "Culture",
-    "title": "Globalization and Cultural Identity in the New Era",
-    "title_zh": "新时代的全球化与文化认同",
-    "filename": "articles/2000_cul_05.json"
+    "category": "Technology",
+    "title": "Y2K: Lessons from the Millennium Bug",
+    "title_zh": "千年虫：来自千禧年漏洞的教训",
+    "filename": "articles/2000_tec_02.json"
   },
   {
     "id": "2000_tec_06",

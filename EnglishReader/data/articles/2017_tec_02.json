@@ -1,0 +1,95 @@
+{
+  "id": "2017_tec_02",
+  "year": "2017",
+  "category": "Technology",
+  "title": "Artificial Intelligence Enters Mainstream",
+  "title_zh": "人工智能进入主流",
+  "source": "MIT Technology Review",
+  "chunks": [
+    {
+      "text": "Artificial intelligence moved from research labs into everyday applications in 2017. Voice assistants like Amazon's Alexa and Google Home became common household devices. Machine learning algorithms powered recommendation systems, fraud detection, and autonomous vehicle development across industries.",
+      "translation": "2017年，人工智能从研究实验室进入日常应用。亚马逊的Alexa和谷歌Home等语音助手成为常见的家用设备。机器学习算法为各行业的推荐系统、欺诈检测和自动驾驶汽车开发提供动力。",
+      "vocab": [
+        {
+          "word": "mainstream",
+          "phonetic": "/ˈmeɪnstriːm/",
+          "pos": "n.",
+          "definition": "The dominant trend in opinion or fashion. 主流。",
+          "audio": "data/audio/vocab/mainstream.mp3"
+        },
+        {
+          "word": "algorithms",
+          "phonetic": "/ˈælɡərɪðəmz/",
+          "pos": "n.",
+          "definition": "Sets of rules for solving problems. 算法。",
+          "audio": "data/audio/vocab/algorithms.mp3"
+        },
+        {
+          "word": "autonomous",
+          "phonetic": "/ɔːˈtɒnəməs/",
+          "pos": "adj.",
+          "definition": "Operating independently without human control. 自主的。",
+          "audio": "data/audio/vocab/autonomous.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "DeepMind's AlphaGo defeated the world's top Go player, demonstrating AI's ability to master complex strategic thinking. The victory marked a milestone in artificial intelligence development. Researchers began exploring how similar techniques could be applied to scientific research, drug discovery, and other challenging domains.",
+      "translation": "DeepMind的AlphaGo击败了世界顶级围棋选手，展示了AI掌握复杂战略思维的能力。这一胜利标志着人工智能发展的一个里程碑。研究人员开始探索如何将类似技术应用于科学研究、药物发现和其他具有挑战性的领域。",
+      "vocab": [
+        {
+          "word": "milestone",
+          "phonetic": "/ˈmaɪlstəʊn/",
+          "pos": "n.",
+          "definition": "A significant stage in development. 里程碑。",
+          "audio": "data/audio/vocab/milestone.mp3"
+        },
+        {
+          "word": "strategic",
+          "phonetic": "/strəˈtiːdʒɪk/",
+          "pos": "adj.",
+          "definition": "Relating to long-term planning. 战略的。",
+          "audio": "data/audio/vocab/strategic.mp3"
+        },
+        {
+          "word": "domains",
+          "phonetic": "/dəˈmeɪnz/",
+          "pos": "n.",
+          "definition": "Areas of knowledge or activity. 领域。",
+          "audio": "data/audio/vocab/domains.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "Concerns grew about AI's societal implications, including job displacement and algorithmic bias. Experts debated whether artificial intelligence posed existential risks to humanity. Technology companies established ethics boards and research initiatives to address these challenges while continuing to advance the technology.",
+      "translation": "人们对AI的社会影响越来越担忧，包括工作岗位流失和算法偏见。专家们争论人工智能是否对人类构成生存风险。科技公司成立了伦理委员会和研究计划，以应对这些挑战，同时继续推进技术发展。",
+      "vocab": [
+        {
+          "word": "displacement",
+          "phonetic": "/dɪsˈpleɪsmənt/",
+          "pos": "n.",
+          "definition": "The act of forcing something from its position. 取代，流失。",
+          "audio": "data/audio/vocab/displacement.mp3"
+        },
+        {
+          "word": "existential",
+          "phonetic": "/ˌeɡzɪˈstenʃl/",
+          "pos": "adj.",
+          "definition": "Relating to existence or survival. 存在的，生存的。",
+          "audio": "data/audio/vocab/existential.mp3"
+        },
+        {
+          "word": "ethics",
+          "phonetic": "/ˈeθɪks/",
+          "pos": "n.",
+          "definition": "Moral principles governing behavior. 伦理，道德。",
+          "audio": "data/audio/vocab/ethics.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_tec_02_full.mp3"
+}

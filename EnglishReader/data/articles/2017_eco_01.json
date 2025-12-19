@@ -1,0 +1,95 @@
+{
+  "id": "2017_eco_01",
+  "year": "2017",
+  "category": "Economy",
+  "title": "Global Economy Experiences Synchronized Growth",
+  "title_zh": "全球经济经历同步增长",
+  "source": "IMF World Economic Outlook",
+  "chunks": [
+    {
+      "text": "The global economy achieved its strongest performance in years, with growth accelerating across developed and emerging markets simultaneously. Consumer confidence reached multi-year highs as unemployment fell in major economies. Stock markets surged to record levels, driven by corporate earnings growth and expectations of continued expansion.",
+      "translation": "全球经济取得了多年来最强劲的表现，发达市场和新兴市场同时加速增长。随着主要经济体失业率下降，消费者信心达到多年来的高点。在企业盈利增长和持续扩张预期的推动下，股市飙升至创纪录水平。",
+      "vocab": [
+        {
+          "word": "synchronized",
+          "phonetic": "/ˈsɪŋkrənaɪzd/",
+          "pos": "adj.",
+          "definition": "Occurring at the same time or rate. 同步的。",
+          "audio": "data/audio/vocab/synchronized.mp3"
+        },
+        {
+          "word": "accelerating",
+          "phonetic": "/əkˈseləreɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Increasing in speed or rate. 加速。",
+          "audio": "data/audio/vocab/accelerating.mp3"
+        },
+        {
+          "word": "surged",
+          "phonetic": "/sɜːdʒd/",
+          "pos": "v.",
+          "definition": "Increased suddenly and powerfully. 激增。",
+          "audio": "data/audio/vocab/surged.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "Central banks began cautiously withdrawing the extraordinary monetary stimulus implemented after the financial crisis. The Federal Reserve continued raising interest rates while the European Central Bank signaled plans to reduce bond purchases. This normalization process required careful communication to avoid disrupting financial markets.",
+      "translation": "央行开始谨慎地撤回金融危机后实施的非常规货币刺激措施。美联储继续加息，而欧洲央行则发出了减少债券购买的计划信号。这一正常化过程需要谨慎沟通，以避免扰乱金融市场。",
+      "vocab": [
+        {
+          "word": "cautiously",
+          "phonetic": "/ˈkɔːʃəsli/",
+          "pos": "adv.",
+          "definition": "In a careful way to avoid problems. 谨慎地。",
+          "audio": "data/audio/vocab/cautiously.mp3"
+        },
+        {
+          "word": "stimulus",
+          "phonetic": "/ˈstɪmjələs/",
+          "pos": "n.",
+          "definition": "Something that encourages activity. 刺激措施。",
+          "audio": "data/audio/vocab/stimulus.mp3"
+        },
+        {
+          "word": "normalization",
+          "phonetic": "/ˌnɔːməlaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of returning to normal. 正常化。",
+          "audio": "data/audio/vocab/normalization.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "Bitcoin captured public attention as its price soared from under $1,000 to nearly $20,000 by year's end. The cryptocurrency frenzy attracted both retail investors seeking quick profits and institutional interest in blockchain technology. Skeptics warned of a speculative bubble while enthusiasts predicted digital currencies would transform finance.",
+      "translation": "比特币吸引了公众的注意，其价格从不到1000美元飙升至年底的近20000美元。加密货币狂热吸引了寻求快速获利的散户投资者和对区块链技术感兴趣的机构。怀疑论者警告存在投机泡沫，而热衷者则预测数字货币将改变金融业。",
+      "vocab": [
+        {
+          "word": "soared",
+          "phonetic": "/sɔːd/",
+          "pos": "v.",
+          "definition": "Rose rapidly to a high level. 飙升。",
+          "audio": "data/audio/vocab/soared.mp3"
+        },
+        {
+          "word": "frenzy",
+          "phonetic": "/ˈfrenzi/",
+          "pos": "n.",
+          "definition": "A state of wild excitement or activity. 狂热。",
+          "audio": "data/audio/vocab/frenzy.mp3"
+        },
+        {
+          "word": "bubble",
+          "phonetic": "/ˈbʌbl/",
+          "pos": "n.",
+          "definition": "An unsustainable rise in prices. 泡沫。",
+          "audio": "data/audio/vocab/bubble.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_eco_01_full.mp3"
+}

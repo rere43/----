@@ -1,0 +1,95 @@
+{
+  "id": "2023_eco_01",
+  "year": "2023",
+  "category": "Economy",
+  "title": "Central Banks Battle Persistent Inflation",
+  "title_zh": "央行对抗持续通胀",
+  "source": "The Economist",
+  "audio": "data/audio/articles/2023_eco_01_full.mp3",
+  "chunks": [
+    {
+      "text": "Central banks around the world maintained aggressive monetary tightening throughout 2023 as inflation proved more persistent than initially anticipated. Interest rate hikes reached levels not seen in decades, creating significant headwinds for economic growth while gradually bringing price increases under control. The delicate balance between fighting inflation and avoiding recession dominated policy discussions.",
+      "translation": "2023年，由于通胀比最初预期的更加持久，世界各地的央行全年保持激进的货币紧缩政策。利率上调达到了几十年来未见的水平，在逐步控制价格上涨的同时，对经济增长造成了重大阻力。在对抗通胀和避免衰退之间的微妙平衡主导了政策讨论。",
+      "audio": "data/audio/articles/2023_eco_01_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "tightening",
+          "phonetic": "/ˈtaɪtnɪŋ/",
+          "pos": "n.",
+          "definition": "The action of making monetary policy more restrictive. 紧缩，收紧。",
+          "audio": "data/audio/vocab/tightening.mp3"
+        },
+        {
+          "word": "persistent",
+          "phonetic": "/pəˈsɪstənt/",
+          "pos": "adj.",
+          "definition": "Continuing firmly despite difficulty. 持续的，顽固的。",
+          "audio": "data/audio/vocab/persistent.mp3"
+        },
+        {
+          "word": "headwinds",
+          "phonetic": "/ˈhedwɪndz/",
+          "pos": "n.",
+          "definition": "Forces that slow progress or growth. 逆风，阻力。",
+          "audio": "data/audio/vocab/headwinds.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The housing market experienced significant cooling as mortgage rates climbed to multi-year highs. Home sales declined sharply in many markets, though prices remained elevated due to limited inventory. First-time homebuyers faced particularly challenging conditions, with affordability reaching historic lows in major metropolitan areas.",
+      "translation": "随着抵押贷款利率攀升至多年高点，房地产市场经历了显著降温。许多市场的房屋销售大幅下降，但由于库存有限，价格仍然居高不下。首次购房者面临特别具有挑战性的条件，主要大都市地区的可负担性达到历史最低水平。",
+      "audio": "data/audio/articles/2023_eco_01_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "mortgage",
+          "phonetic": "/ˈmɔːɡɪdʒ/",
+          "pos": "n.",
+          "definition": "A loan for purchasing property. 抵押贷款，按揭。",
+          "audio": "data/audio/vocab/mortgage.mp3"
+        },
+        {
+          "word": "inventory",
+          "phonetic": "/ˈɪnvəntri/",
+          "pos": "n.",
+          "definition": "A complete list of items; available stock. 库存，存货。",
+          "audio": "data/audio/vocab/inventory.mp3"
+        },
+        {
+          "word": "affordability",
+          "phonetic": "/əˌfɔːdəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The state of being affordable. 可负担性，经济实惠。",
+          "audio": "data/audio/vocab/affordability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Labor markets remained surprisingly resilient despite the restrictive monetary environment. Unemployment rates stayed near historic lows in many developed economies, supporting consumer spending even as borrowing costs increased. This labor market strength complicated central bank efforts to reduce inflation without triggering a severe economic downturn.",
+      "translation": "尽管货币环境紧缩，劳动力市场仍然出人意料地保持韧性。许多发达经济体的失业率保持在历史低点附近，即使借贷成本增加，也支撑了消费者支出。这种劳动力市场的强劲使央行在不引发严重经济衰退的情况下降低通胀的努力变得复杂。",
+      "audio": "data/audio/articles/2023_eco_01_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "resilient",
+          "phonetic": "/rɪˈzɪliənt/",
+          "pos": "adj.",
+          "definition": "Able to recover quickly from difficulties. 有韧性的，有弹性的。",
+          "audio": "data/audio/vocab/resilient.mp3"
+        },
+        {
+          "word": "restrictive",
+          "phonetic": "/rɪˈstrɪktɪv/",
+          "pos": "adj.",
+          "definition": "Imposing restrictions or limitations. 限制性的，约束的。",
+          "audio": "data/audio/vocab/restrictive.mp3"
+        },
+        {
+          "word": "downturn",
+          "phonetic": "/ˈdaʊntɜːn/",
+          "pos": "n.",
+          "definition": "A decline in economic activity. 衰退，下滑。",
+          "audio": "data/audio/vocab/downturn.mp3"
+        }
+      ]
+    }
+  ]
+}

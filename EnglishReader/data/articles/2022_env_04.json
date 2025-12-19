@@ -1,0 +1,95 @@
+{
+  "id": "2022_env_04",
+  "year": "2022",
+  "category": "Environment",
+  "title": "Climate Summit Yields Mixed Results",
+  "title_zh": "气候峰会成果喜忧参半",
+  "source": "The Guardian",
+  "audio": "data/audio/articles/2022_env_04_full.mp3",
+  "chunks": [
+    {
+      "text": "The COP27 climate conference in Egypt produced a landmark agreement to establish a fund compensating developing nations for climate-related damages. This loss and damage fund represented a significant diplomatic breakthrough after decades of resistance from wealthy countries. However, progress on reducing greenhouse gas emissions remained disappointingly slow.",
+      "translation": "在埃及举行的COP27气候大会达成了一项具有里程碑意义的协议，建立一个基金来补偿发展中国家的气候相关损失。这个损失和损害基金代表了在富裕国家数十年抵制之后的重大外交突破。然而，在减少温室气体排放方面的进展仍然令人失望地缓慢。",
+      "audio": "data/audio/articles/2022_env_04_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "landmark",
+          "phonetic": "/ˈlændmɑːk/",
+          "pos": "adj.",
+          "definition": "Marking an important stage or turning point. 里程碑式的，标志性的。",
+          "audio": "data/audio/vocab/landmark.mp3"
+        },
+        {
+          "word": "compensating",
+          "phonetic": "/ˈkɒmpenseɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Giving something to make up for loss or damage. 补偿，赔偿。",
+          "audio": "data/audio/vocab/compensating.mp3"
+        },
+        {
+          "word": "diplomatic",
+          "phonetic": "/ˌdɪpləˈmætɪk/",
+          "pos": "adj.",
+          "definition": "Relating to international relations. 外交的。",
+          "audio": "data/audio/vocab/diplomatic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Extreme weather events continued to demonstrate the accelerating impacts of climate change. Devastating floods in Pakistan displaced millions and caused billions in damages, while drought conditions affected agricultural production across multiple continents. Scientists emphasized that such events would become more frequent and severe without dramatic emissions reductions.",
+      "translation": "极端天气事件继续展示气候变化加速的影响。巴基斯坦毁灭性的洪水使数百万人流离失所，造成数十亿美元的损失，而干旱条件影响了多个大陆的农业生产。科学家强调，如果不大幅减少排放，此类事件将变得更加频繁和严重。",
+      "audio": "data/audio/articles/2022_env_04_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "devastating",
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Highly destructive or damaging. 毁灭性的，破坏性的。",
+          "audio": "data/audio/vocab/devastating.mp3"
+        },
+        {
+          "word": "displaced",
+          "phonetic": "/dɪsˈpleɪst/",
+          "pos": "v.",
+          "definition": "Forced to leave one's home. 使流离失所。",
+          "audio": "data/audio/vocab/displaced.mp3"
+        },
+        {
+          "word": "emissions",
+          "phonetic": "/ɪˈmɪʃnz/",
+          "pos": "n.",
+          "definition": "Substances discharged into the air. 排放物，排放。",
+          "audio": "data/audio/vocab/emissions.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Investment in renewable energy reached record levels as countries sought energy security amid geopolitical tensions. Solar and wind power installations accelerated, while interest in nuclear energy revived as a low-carbon alternative. The energy transition gained momentum despite short-term increases in fossil fuel consumption driven by supply disruptions.",
+      "translation": "随着各国在地缘政治紧张局势中寻求能源安全，可再生能源投资达到创纪录水平。太阳能和风能装机加速，而核能作为低碳替代品的兴趣复苏。尽管供应中断导致化石燃料消费短期增加，能源转型仍获得了动力。",
+      "audio": "data/audio/articles/2022_env_04_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "geopolitical",
+          "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to politics and geography. 地缘政治的。",
+          "audio": "data/audio/vocab/geopolitical.mp3"
+        },
+        {
+          "word": "revived",
+          "phonetic": "/rɪˈvaɪvd/",
+          "pos": "v.",
+          "definition": "Restored to life or consciousness. 复苏，恢复。",
+          "audio": "data/audio/vocab/revived.mp3"
+        },
+        {
+          "word": "momentum",
+          "phonetic": "/məˈmentəm/",
+          "pos": "n.",
+          "definition": "The force that keeps something moving. 动力，势头。",
+          "audio": "data/audio/vocab/momentum.mp3"
+        }
+      ]
+    }
+  ]
+}

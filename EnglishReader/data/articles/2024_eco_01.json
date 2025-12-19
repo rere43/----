@@ -1,0 +1,95 @@
+{
+  "id": "2024_eco_01",
+  "year": "2024",
+  "category": "Economy",
+  "title": "Global Supply Chains Undergo Restructuring",
+  "title_zh": "全球供应链经历重组",
+  "source": "Financial Times",
+  "audio": "data/audio/articles/2024_eco_01_full.mp3",
+  "chunks": [
+    {
+      "text": "The year 2024 witnessed a fundamental restructuring of global supply chains as companies prioritized resilience over pure efficiency. Geopolitical tensions and lessons learned from recent disruptions prompted multinational corporations to diversify their manufacturing bases and reduce dependence on single-source suppliers. This shift toward regionalization marked a significant departure from decades of globalization.",
+      "translation": "2024年见证了全球供应链的根本性重组，企业将韧性置于纯粹效率之上。地缘政治紧张局势和从近期中断中吸取的教训促使跨国公司多元化其制造基地，减少对单一来源供应商的依赖。这种向区域化的转变标志着与数十年全球化的重大背离。",
+      "audio": "data/audio/articles/2024_eco_01_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "resilience",
+          "phonetic": "/rɪˈzɪliəns/",
+          "pos": "n.",
+          "definition": "The capacity to recover quickly from difficulties. 韧性，恢复力。",
+          "audio": "data/audio/vocab/resilience.mp3"
+        },
+        {
+          "word": "geopolitical",
+          "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to politics, especially international relations, as influenced by geography. 地缘政治的。",
+          "audio": "data/audio/vocab/geopolitical.mp3"
+        },
+        {
+          "word": "diversify",
+          "phonetic": "/daɪˈvɜːsɪfaɪ/",
+          "pos": "v.",
+          "definition": "Make or become more varied. 使多样化。",
+          "audio": "data/audio/vocab/diversify.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Emerging economies in Southeast Asia and Latin America benefited substantially from this realignment. Countries like Vietnam, Indonesia, and Mexico attracted significant foreign investment as companies sought alternatives to traditional manufacturing hubs. This redistribution of industrial capacity created new economic opportunities while raising concerns about environmental standards in rapidly industrializing regions.",
+      "translation": "东南亚和拉丁美洲的新兴经济体从这一重新调整中获益匪浅。越南、印度尼西亚和墨西哥等国家吸引了大量外国投资，因为企业寻求传统制造中心的替代方案。这种工业产能的重新分配创造了新的经济机会，同时也引发了对快速工业化地区环境标准的担忧。",
+      "audio": "data/audio/articles/2024_eco_01_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "realignment",
+          "phonetic": "/ˌriːəˈlaɪnmənt/",
+          "pos": "n.",
+          "definition": "The action of changing or restoring to a different position. 重新调整。",
+          "audio": "data/audio/vocab/realignment.mp3"
+        },
+        {
+          "word": "redistribution",
+          "phonetic": "/ˌriːdɪstrɪˈbjuːʃn/",
+          "pos": "n.",
+          "definition": "The distribution of something in a different way. 重新分配。",
+          "audio": "data/audio/vocab/redistribution.mp3"
+        },
+        {
+          "word": "industrializing",
+          "phonetic": "/ɪnˈdʌstriəlaɪzɪŋ/",
+          "pos": "v.",
+          "definition": "Developing industries on a wide scale. 工业化。",
+          "audio": "data/audio/vocab/industrializing.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Technology played a crucial role in enabling this transformation. Advanced analytics and artificial intelligence allowed companies to model complex supply chain scenarios and identify potential vulnerabilities. Digital platforms facilitated coordination among geographically dispersed suppliers, while automation reduced the labor cost advantages that had previously driven offshoring decisions.",
+      "translation": "技术在推动这一转型中发挥了关键作用。先进的分析和人工智能使企业能够模拟复杂的供应链场景并识别潜在的脆弱性。数字平台促进了地理分散的供应商之间的协调，而自动化减少了以前推动离岸决策的劳动力成本优势。",
+      "audio": "data/audio/articles/2024_eco_01_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "vulnerabilities",
+          "phonetic": "/ˌvʌlnərəˈbɪlətiz/",
+          "pos": "n.",
+          "definition": "The quality of being exposed to the possibility of harm. 脆弱性，漏洞。",
+          "audio": "data/audio/vocab/vulnerabilities.mp3"
+        },
+        {
+          "word": "dispersed",
+          "phonetic": "/dɪˈspɜːst/",
+          "pos": "adj.",
+          "definition": "Distributed over a wide area. 分散的。",
+          "audio": "data/audio/vocab/dispersed.mp3"
+        },
+        {
+          "word": "offshoring",
+          "phonetic": "/ˈɒfʃɔːrɪŋ/",
+          "pos": "n.",
+          "definition": "The practice of moving business operations abroad. 离岸外包。",
+          "audio": "data/audio/vocab/offshoring.mp3"
+        }
+      ]
+    }
+  ]
+}

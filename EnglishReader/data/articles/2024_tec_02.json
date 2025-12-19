@@ -1,0 +1,95 @@
+{
+  "id": "2024_tec_02",
+  "year": "2024",
+  "category": "Technology",
+  "title": "Generative AI Transforms Creative Industries",
+  "title_zh": "生成式AI变革创意产业",
+  "source": "Wired",
+  "audio": "data/audio/articles/2024_tec_02_full.mp3",
+  "chunks": [
+    {
+      "text": "Generative artificial intelligence reached unprecedented sophistication in 2024, fundamentally disrupting creative industries worldwide. These systems can now produce text, images, music, and video that rival human-created content in quality and originality. The technology has democratized creative production, enabling individuals without traditional artistic training to realize their creative visions.",
+      "translation": "2024年，生成式人工智能达到了前所未有的复杂程度，从根本上颠覆了全球创意产业。这些系统现在可以生成在质量和原创性方面可与人类创作内容相媲美的文本、图像、音乐和视频。该技术使创意生产民主化，使没有传统艺术训练的个人能够实现他们的创意愿景。",
+      "audio": "data/audio/articles/2024_tec_02_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "sophistication",
+          "phonetic": "/səˌfɪstɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The quality of being sophisticated or complex. 复杂性，精密度。",
+          "audio": "data/audio/vocab/sophistication.mp3"
+        },
+        {
+          "word": "disrupting",
+          "phonetic": "/dɪsˈrʌptɪŋ/",
+          "pos": "v.",
+          "definition": "Radically changing an industry or market. 颠覆，扰乱。",
+          "audio": "data/audio/vocab/disrupting.mp3"
+        },
+        {
+          "word": "originality",
+          "phonetic": "/əˌrɪdʒɪˈnæləti/",
+          "pos": "n.",
+          "definition": "The ability to think independently and creatively. 原创性，独创性。",
+          "audio": "data/audio/vocab/originality.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The implications for employment in creative fields have sparked intense debate. While some argue that AI will eliminate jobs for writers, artists, and designers, others contend that these tools will augment human creativity rather than replace it. Many professionals are adapting by developing skills in prompt engineering and AI collaboration.",
+      "translation": "对创意领域就业的影响引发了激烈的争论。虽然有些人认为AI将消除作家、艺术家和设计师的工作，但其他人认为这些工具将增强而非取代人类的创造力。许多专业人士正在通过发展提示工程和AI协作技能来适应。",
+      "audio": "data/audio/articles/2024_tec_02_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "implications",
+          "phonetic": "/ˌɪmplɪˈkeɪʃnz/",
+          "pos": "n.",
+          "definition": "The possible effects or results of an action. 影响，含义。",
+          "audio": "data/audio/vocab/implications.mp3"
+        },
+        {
+          "word": "contend",
+          "phonetic": "/kənˈtend/",
+          "pos": "v.",
+          "definition": "Assert something as a position in an argument. 主张，争辩。",
+          "audio": "data/audio/vocab/contend.mp3"
+        },
+        {
+          "word": "augment",
+          "phonetic": "/ɔːɡˈment/",
+          "pos": "v.",
+          "definition": "Make something greater by adding to it. 增强，扩大。",
+          "audio": "data/audio/vocab/augment.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Legal and ethical questions surrounding AI-generated content remain unresolved. Copyright disputes over training data and ownership of AI outputs have proliferated in courts worldwide. Policymakers are struggling to develop regulatory frameworks that protect intellectual property rights while fostering innovation in this rapidly evolving technological landscape.",
+      "translation": "围绕AI生成内容的法律和伦理问题仍未解决。关于训练数据和AI输出所有权的版权纠纷在全球法院激增。政策制定者正在努力制定监管框架，在保护知识产权的同时促进这一快速发展的技术领域的创新。",
+      "audio": "data/audio/articles/2024_tec_02_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "proliferated",
+          "phonetic": "/prəˈlɪfəreɪtɪd/",
+          "pos": "v.",
+          "definition": "Increased rapidly in number. 激增，扩散。",
+          "audio": "data/audio/vocab/proliferated.mp3"
+        },
+        {
+          "word": "intellectual",
+          "phonetic": "/ˌɪntəˈlektʃuəl/",
+          "pos": "adj.",
+          "definition": "Relating to the intellect or its use. 知识的，智力的。",
+          "audio": "data/audio/vocab/intellectual.mp3"
+        },
+        {
+          "word": "fostering",
+          "phonetic": "/ˈfɒstərɪŋ/",
+          "pos": "v.",
+          "definition": "Encouraging the development of something. 促进，培养。",
+          "audio": "data/audio/vocab/fostering.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2022_eco_01",
+  "year": "2022",
+  "category": "Economy",
+  "title": "Global Inflation Surges to Multi-Decade Highs",
+  "title_zh": "全球通胀飙升至数十年高点",
+  "source": "Financial Times",
+  "audio": "data/audio/articles/2022_eco_01_full.mp3",
+  "chunks": [
+    {
+      "text": "Inflation emerged as the dominant economic story of 2022, reaching levels not seen in four decades across major economies. Supply chain disruptions, energy price spikes, and strong consumer demand combined to push prices sharply higher. Central banks responded with aggressive interest rate increases, marking the end of an era of ultra-low borrowing costs.",
+      "translation": "通胀成为2022年的主要经济话题，在主要经济体达到了四十年来未见的水平。供应链中断、能源价格飙升和强劲的消费需求共同推动价格大幅上涨。央行以激进的加息作为回应，标志着超低借贷成本时代的结束。",
+      "audio": "data/audio/articles/2022_eco_01_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "dominant",
+          "phonetic": "/ˈdɒmɪnənt/",
+          "pos": "adj.",
+          "definition": "Most important, powerful, or influential. 主导的，占优势的。",
+          "audio": "data/audio/vocab/dominant.mp3"
+        },
+        {
+          "word": "disruptions",
+          "phonetic": "/dɪsˈrʌpʃnz/",
+          "pos": "n.",
+          "definition": "Disturbances that interrupt normal processes. 中断，扰乱。",
+          "audio": "data/audio/vocab/disruptions.mp3"
+        },
+        {
+          "word": "aggressive",
+          "phonetic": "/əˈɡresɪv/",
+          "pos": "adj.",
+          "definition": "Pursuing aims forcefully. 激进的，积极进取的。",
+          "audio": "data/audio/vocab/aggressive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The conflict in Ukraine sent shockwaves through global energy and food markets. European nations scrambled to reduce dependence on Russian natural gas, while wheat and fertilizer shortages threatened food security in developing countries. These disruptions highlighted the vulnerabilities of interconnected global supply networks.",
+      "translation": "乌克兰冲突给全球能源和食品市场带来了冲击波。欧洲国家争相减少对俄罗斯天然气的依赖，而小麦和化肥短缺威胁着发展中国家的粮食安全。这些中断凸显了相互关联的全球供应网络的脆弱性。",
+      "audio": "data/audio/articles/2022_eco_01_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "shockwaves",
+          "phonetic": "/ˈʃɒkweɪvz/",
+          "pos": "n.",
+          "definition": "Waves of strong reaction or impact. 冲击波，震动。",
+          "audio": "data/audio/vocab/shockwaves.mp3"
+        },
+        {
+          "word": "scrambled",
+          "phonetic": "/ˈskræmbld/",
+          "pos": "v.",
+          "definition": "Made hurried efforts to do something. 争先恐后，仓促行动。",
+          "audio": "data/audio/vocab/scrambled.mp3"
+        },
+        {
+          "word": "interconnected",
+          "phonetic": "/ˌɪntəkəˈnektɪd/",
+          "pos": "adj.",
+          "definition": "Having all parts linked together. 相互关联的。",
+          "audio": "data/audio/vocab/interconnected.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Cryptocurrency markets experienced a dramatic collapse, with major tokens losing more than two-thirds of their value. The failure of prominent exchanges and lending platforms erased billions in investor wealth and raised questions about regulatory oversight of digital assets. The crypto winter prompted calls for clearer rules governing this emerging asset class.",
+      "translation": "加密货币市场经历了戏剧性的崩溃，主要代币损失了超过三分之二的价值。知名交易所和借贷平台的倒闭抹去了数十亿投资者财富，并引发了对数字资产监管的质疑。加密寒冬促使人们呼吁制定更明确的规则来管理这一新兴资产类别。",
+      "audio": "data/audio/articles/2022_eco_01_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "collapse",
+          "phonetic": "/kəˈlæps/",
+          "pos": "n.",
+          "definition": "A sudden failure or breakdown. 崩溃，倒塌。",
+          "audio": "data/audio/vocab/collapse.mp3"
+        },
+        {
+          "word": "prominent",
+          "phonetic": "/ˈprɒmɪnənt/",
+          "pos": "adj.",
+          "definition": "Important; famous. 著名的，突出的。",
+          "audio": "data/audio/vocab/prominent.mp3"
+        },
+        {
+          "word": "emerging",
+          "phonetic": "/ɪˈmɜːdʒɪŋ/",
+          "pos": "adj.",
+          "definition": "Coming into existence or prominence. 新兴的，崛起的。",
+          "audio": "data/audio/vocab/emerging.mp3"
+        }
+      ]
+    }
+  ]
+}

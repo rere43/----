@@ -1,0 +1,95 @@
+{
+  "id": "2021_tec_02",
+  "year": "2021",
+  "category": "Technology",
+  "title": "The Metaverse Vision Takes Shape",
+  "title_zh": "元宇宙愿景初具雏形",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "Facebook's rebranding to Meta in October 2021 thrust the metaverse concept into mainstream consciousness. The company announced plans to invest billions in building immersive virtual worlds where people could work, socialize, and play. This bold pivot signaled a major bet on the future of digital interaction.",
+      "translation": "2021年10月，Facebook更名为Meta，将元宇宙概念推入主流意识。该公司宣布计划投资数十亿美元建设沉浸式虚拟世界，人们可以在其中工作、社交和娱乐。这一大胆转型标志着对数字互动未来的重大押注。",
+      "vocab": [
+        {
+          "word": "thrust",
+          "phonetic": "/θrʌst/",
+          "pos": "v.",
+          "definition": "Pushed suddenly or forcefully. 推入，猛推。",
+          "audio": "data/audio/vocab/thrust.mp3"
+        },
+        {
+          "word": "immersive",
+          "phonetic": "/ɪˈmɜːsɪv/",
+          "pos": "adj.",
+          "definition": "Providing a deeply engaging experience. 沉浸式的。",
+          "audio": "data/audio/vocab/immersive.mp3"
+        },
+        {
+          "word": "pivot",
+          "phonetic": "/ˈpɪvət/",
+          "pos": "n.",
+          "definition": "A significant change in strategy or direction. 转型，转向。",
+          "audio": "data/audio/vocab/pivot.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Virtual reality headsets and augmented reality applications gained traction as enabling technologies for metaverse experiences. Gaming platforms like Roblox and Fortnite demonstrated the appeal of persistent virtual spaces. Investors poured capital into startups developing the infrastructure for this emerging digital frontier.",
+      "translation": "虚拟现实头显和增强现实应用作为元宇宙体验的使能技术获得了发展势头。Roblox和Fortnite等游戏平台展示了持久虚拟空间的吸引力。投资者向开发这一新兴数字前沿基础设施的初创公司注入资金。",
+      "vocab": [
+        {
+          "word": "traction",
+          "phonetic": "/ˈtrækʃn/",
+          "pos": "n.",
+          "definition": "Progress or momentum in gaining acceptance. 发展势头，牵引力。",
+          "audio": "data/audio/vocab/traction.mp3"
+        },
+        {
+          "word": "persistent",
+          "phonetic": "/pəˈsɪstənt/",
+          "pos": "adj.",
+          "definition": "Continuing to exist over time. 持久的，持续的。",
+          "audio": "data/audio/vocab/persistent.mp3"
+        },
+        {
+          "word": "frontier",
+          "phonetic": "/frʌnˈtɪə/",
+          "pos": "n.",
+          "definition": "The extreme limit of understanding or achievement. 前沿，边界。",
+          "audio": "data/audio/vocab/frontier.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "Critics questioned whether the metaverse represented genuine innovation or merely repackaged existing technologies. Concerns arose about privacy, addiction, and the concentration of power in platforms controlling virtual environments. The debate highlighted tensions between technological optimism and skepticism about corporate motives.",
+      "translation": "批评者质疑元宇宙是否代表真正的创新，还是仅仅重新包装了现有技术。人们对隐私、成瘾以及控制虚拟环境的平台权力集中表示担忧。这场辩论凸显了技术乐观主义与对企业动机怀疑之间的紧张关系。",
+      "vocab": [
+        {
+          "word": "repackaged",
+          "phonetic": "/riːˈpækɪdʒd/",
+          "pos": "v.",
+          "definition": "Presented in a new way without substantial change. 重新包装。",
+          "audio": "data/audio/vocab/repackaged.mp3"
+        },
+        {
+          "word": "concentration",
+          "phonetic": "/ˌkɒnsnˈtreɪʃn/",
+          "pos": "n.",
+          "definition": "The gathering of something in one place. 集中，聚集。",
+          "audio": "data/audio/vocab/concentration.mp3"
+        },
+        {
+          "word": "skepticism",
+          "phonetic": "/ˈskeptɪsɪzəm/",
+          "pos": "n.",
+          "definition": "A doubting or questioning attitude. 怀疑态度。",
+          "audio": "data/audio/vocab/skepticism.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_tec_02_full.mp3"
+}

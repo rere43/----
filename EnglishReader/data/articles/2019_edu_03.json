@@ -1,0 +1,95 @@
+{
+  "id": "2019_edu_03",
+  "year": "2019",
+  "category": "Education",
+  "title": "College Admissions Scandal Exposes Inequality",
+  "title_zh": "大学招生丑闻暴露不平等",
+  "source": "The Atlantic",
+  "chunks": [
+    {
+      "text": "A massive college admissions scandal revealed how wealthy families manipulated the system to secure places at elite universities. Federal prosecutors charged dozens of parents, including celebrities and business executives, with bribery and fraud. The scheme involved fabricating athletic credentials and cheating on standardized tests.",
+      "translation": "一起大规模的大学招生丑闻揭示了富裕家庭如何操纵系统以确保在精英大学获得名额。联邦检察官指控数十名家长（包括名人和企业高管）犯有贿赂和欺诈罪。该计划涉及伪造运动员资格和在标准化考试中作弊。",
+      "vocab": [
+        {
+          "word": "manipulated",
+          "phonetic": "/məˈnɪpjuleɪtɪd/",
+          "pos": "v.",
+          "definition": "Controlled or influenced unfairly. 操纵。",
+          "audio": "data/audio/vocab/manipulated.mp3"
+        },
+        {
+          "word": "prosecutors",
+          "phonetic": "/ˈprɒsɪkjuːtəz/",
+          "pos": "n.",
+          "definition": "Lawyers who conduct legal proceedings. 检察官。",
+          "audio": "data/audio/vocab/prosecutors.mp3"
+        },
+        {
+          "word": "fabricating",
+          "phonetic": "/ˈfæbrɪkeɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Inventing or creating falsely. 伪造，捏造。",
+          "audio": "data/audio/vocab/fabricating.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "The scandal intensified scrutiny of legacy admissions and preferences for donors' children. Critics argued that legal advantages for wealthy applicants were equally problematic as the illegal schemes. Universities faced pressure to increase transparency about their admissions processes and criteria.",
+      "translation": "丑闻加剧了对校友子女录取和捐赠者子女优待的审查。批评者认为，富裕申请人的合法优势与非法计划同样存在问题。大学面临着提高招生流程和标准透明度的压力。",
+      "vocab": [
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtɪni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查，仔细检查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "legacy",
+          "phonetic": "/ˈleɡəsi/",
+          "pos": "n.",
+          "definition": "Status as child of alumni. 校友子女身份。",
+          "audio": "data/audio/vocab/legacy.mp3"
+        },
+        {
+          "word": "transparency",
+          "phonetic": "/trænsˈpærənsi/",
+          "pos": "n.",
+          "definition": "Openness and accountability. 透明度。",
+          "audio": "data/audio/vocab/transparency.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "The case sparked broader conversations about meritocracy and access to higher education. Student debt continued rising while questions mounted about the value of expensive degrees. Some institutions began eliminating standardized test requirements, acknowledging that such tests often reflected socioeconomic status rather than academic potential.",
+      "translation": "此案引发了关于精英制度和高等教育机会的更广泛讨论。学生债务持续上升，而对昂贵学位价值的质疑也在增加。一些机构开始取消标准化考试要求，承认此类考试往往反映的是社会经济地位而非学术潜力。",
+      "vocab": [
+        {
+          "word": "meritocracy",
+          "phonetic": "/ˌmerɪˈtɒkrəsi/",
+          "pos": "n.",
+          "definition": "System where advancement is based on ability. 精英制度，能力主义。",
+          "audio": "data/audio/vocab/meritocracy.mp3"
+        },
+        {
+          "word": "eliminating",
+          "phonetic": "/ɪˈlɪmɪneɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Completely removing or getting rid of. 消除，取消。",
+          "audio": "data/audio/vocab/eliminating.mp3"
+        },
+        {
+          "word": "socioeconomic",
+          "phonetic": "/ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+          "pos": "adj.",
+          "definition": "Relating to social and economic factors. 社会经济的。",
+          "audio": "data/audio/vocab/socioeconomic.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2019_edu_03_full.mp3"
+}

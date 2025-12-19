@@ -1,0 +1,95 @@
+{
+  "id": "2021_edu_03",
+  "year": "2021",
+  "category": "Education",
+  "title": "Schools Navigate Return to In-Person Learning",
+  "title_zh": "学校应对恢复线下教学的挑战",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "Schools worldwide faced the complex challenge of resuming in-person instruction after extended closures. Educators implemented safety protocols including mask requirements, improved ventilation, and regular testing. The transition revealed significant learning losses, particularly among disadvantaged students who lacked resources for effective remote learning.",
+      "translation": "全球学校面临着在长期关闭后恢复线下教学的复杂挑战。教育工作者实施了安全协议，包括口罩要求、改善通风和定期检测。这一过渡揭示了显著的学习损失，尤其是在缺乏有效远程学习资源的弱势学生中。",
+      "vocab": [
+        {
+          "word": "resuming",
+          "phonetic": "/rɪˈzjuːmɪŋ/",
+          "pos": "v.",
+          "definition": "Beginning again after interruption. 恢复，重新开始。",
+          "audio": "data/audio/vocab/resuming.mp3"
+        },
+        {
+          "word": "ventilation",
+          "phonetic": "/ˌventɪˈleɪʃn/",
+          "pos": "n.",
+          "definition": "The provision of fresh air to a space. 通风。",
+          "audio": "data/audio/vocab/ventilation.mp3"
+        },
+        {
+          "word": "disadvantaged",
+          "phonetic": "/ˌdɪsədˈvɑːntɪdʒd/",
+          "pos": "adj.",
+          "definition": "Lacking resources or opportunities. 处于不利地位的。",
+          "audio": "data/audio/vocab/disadvantaged.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "Mental health emerged as a critical concern as students struggled with anxiety, depression, and social isolation. Schools expanded counseling services and implemented social-emotional learning programs. Teachers reported increased behavioral challenges as young people readjusted to classroom environments after months of isolation.",
+      "translation": "随着学生与焦虑、抑郁和社会孤立作斗争，心理健康成为一个关键问题。学校扩大了咨询服务并实施了社会情感学习项目。教师报告说，在数月的隔离后，年轻人重新适应课堂环境时出现了更多的行为挑战。",
+      "vocab": [
+        {
+          "word": "anxiety",
+          "phonetic": "/æŋˈzaɪəti/",
+          "pos": "n.",
+          "definition": "A feeling of worry or unease. 焦虑。",
+          "audio": "data/audio/vocab/anxiety.mp3"
+        },
+        {
+          "word": "counseling",
+          "phonetic": "/ˈkaʊnsəlɪŋ/",
+          "pos": "n.",
+          "definition": "Professional guidance for personal problems. 咨询，辅导。",
+          "audio": "data/audio/vocab/counseling.mp3"
+        },
+        {
+          "word": "readjusted",
+          "phonetic": "/ˌriːəˈdʒʌstɪd/",
+          "pos": "v.",
+          "definition": "Adapted again to changed circumstances. 重新适应。",
+          "audio": "data/audio/vocab/readjusted.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "The pandemic accelerated adoption of educational technology that would persist beyond the crisis. Hybrid learning models combining online and in-person instruction became standard options. Schools invested in digital infrastructure and teacher training to leverage technology for personalized learning approaches.",
+      "translation": "疫情加速了教育技术的采用，这些技术将在危机之后持续存在。结合在线和线下教学的混合学习模式成为标准选项。学校投资于数字基础设施和教师培训，以利用技术实现个性化学习方法。",
+      "vocab": [
+        {
+          "word": "accelerated",
+          "phonetic": "/əkˈseləreɪtɪd/",
+          "pos": "v.",
+          "definition": "Increased in speed or rate. 加速。",
+          "audio": "data/audio/vocab/accelerated.mp3"
+        },
+        {
+          "word": "hybrid",
+          "phonetic": "/ˈhaɪbrɪd/",
+          "pos": "adj.",
+          "definition": "Combining two different elements. 混合的。",
+          "audio": "data/audio/vocab/hybrid.mp3"
+        },
+        {
+          "word": "leverage",
+          "phonetic": "/ˈliːvərɪdʒ/",
+          "pos": "v.",
+          "definition": "Use something to maximum advantage. 利用，发挥作用。",
+          "audio": "data/audio/vocab/leverage.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_edu_03_full.mp3"
+}

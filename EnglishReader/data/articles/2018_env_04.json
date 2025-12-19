@@ -1,0 +1,95 @@
+{
+  "id": "2018_env_04",
+  "year": "2018",
+  "category": "Environment",
+  "title": "Climate Report Warns of Urgent Action Needed",
+  "title_zh": "气候报告警告需要紧急行动",
+  "source": "IPCC",
+  "chunks": [
+    {
+      "text": "The Intergovernmental Panel on Climate Change released a landmark report warning that limiting global warming to 1.5 degrees Celsius required unprecedented changes. The report detailed catastrophic consequences of exceeding this threshold, including more extreme weather, rising seas, and ecosystem collapse. Scientists emphasized that the window for action was rapidly closing.",
+      "translation": "政府间气候变化专门委员会发布了一份里程碑式的报告，警告将全球变暖限制在1.5摄氏度需要前所未有的变革。报告详细说明了超过这一阈值的灾难性后果，包括更极端的天气、海平面上升和生态系统崩溃。科学家强调，行动的窗口正在迅速关闭。",
+      "vocab": [
+        {
+          "word": "landmark",
+          "phonetic": "/ˈlændmɑːk/",
+          "pos": "adj.",
+          "definition": "Marking an important stage or turning point. 里程碑式的。",
+          "audio": "data/audio/vocab/landmark.mp3"
+        },
+        {
+          "word": "threshold",
+          "phonetic": "/ˈθreʃhəʊld/",
+          "pos": "n.",
+          "definition": "A level or point at which something begins. 阈值，门槛。",
+          "audio": "data/audio/vocab/threshold.mp3"
+        },
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Involving or causing sudden great damage. 灾难性的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "Extreme weather events reinforced the report's warnings throughout the year. California experienced its deadliest and most destructive wildfires on record. Hurricanes, floods, and heat waves caused billions in damages and displaced communities worldwide. Insurance companies began reassessing climate-related risks.",
+      "translation": "全年的极端天气事件强化了报告的警告。加利福尼亚经历了有记录以来最致命、最具破坏性的野火。飓风、洪水和热浪造成了数十亿美元的损失，并使全球各地的社区流离失所。保险公司开始重新评估与气候相关的风险。",
+      "vocab": [
+        {
+          "word": "reinforced",
+          "phonetic": "/ˌriːɪnˈfɔːst/",
+          "pos": "v.",
+          "definition": "Strengthened or supported. 强化，加强。",
+          "audio": "data/audio/vocab/reinforced.mp3"
+        },
+        {
+          "word": "destructive",
+          "phonetic": "/dɪˈstrʌktɪv/",
+          "pos": "adj.",
+          "definition": "Causing great damage. 破坏性的。",
+          "audio": "data/audio/vocab/destructive.mp3"
+        },
+        {
+          "word": "displaced",
+          "phonetic": "/dɪsˈpleɪst/",
+          "pos": "v.",
+          "definition": "Forced to leave one's home. 使流离失所。",
+          "audio": "data/audio/vocab/displaced.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Youth climate activists emerged as powerful voices demanding action from governments and corporations. Greta Thunberg began her school strike for climate in Sweden, inspiring a global movement. The growing activism reflected frustration with political inaction and concern about the world younger generations would inherit.",
+      "translation": "青年气候活动人士成为要求政府和企业采取行动的有力声音。格蕾塔·通贝里在瑞典开始了她的气候罢课，激励了一场全球运动。日益增长的行动主义反映了对政治不作为的沮丧以及对年轻一代将继承的世界的担忧。",
+      "vocab": [
+        {
+          "word": "activists",
+          "phonetic": "/ˈæktɪvɪsts/",
+          "pos": "n.",
+          "definition": "People who campaign for change. 活动人士。",
+          "audio": "data/audio/vocab/activists.mp3"
+        },
+        {
+          "word": "frustration",
+          "phonetic": "/frʌˈstreɪʃn/",
+          "pos": "n.",
+          "definition": "Feeling of disappointment or annoyance. 沮丧，挫败感。",
+          "audio": "data/audio/vocab/frustration.mp3"
+        },
+        {
+          "word": "inherit",
+          "phonetic": "/ɪnˈherɪt/",
+          "pos": "v.",
+          "definition": "Receive from predecessors. 继承。",
+          "audio": "data/audio/vocab/inherit.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_env_04_full.mp3"
+}

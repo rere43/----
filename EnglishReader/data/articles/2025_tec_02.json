@@ -1,0 +1,95 @@
+{
+  "id": "2025_tec_02",
+  "year": "2025",
+  "category": "Technology",
+  "title": "Quantum Computing Reaches Commercial Viability",
+  "title_zh": "量子计算实现商业可行性",
+  "source": "MIT Technology Review",
+  "audio": "data/audio/articles/2025_tec_02_full.mp3",
+  "chunks": [
+    {
+      "text": "The year 2025 marks a pivotal moment in computing history as quantum computers achieve practical commercial applications. Leading technology companies have demonstrated quantum systems capable of solving complex optimization problems that would take classical supercomputers millennia to complete. This breakthrough promises to revolutionize fields from drug discovery to climate modeling.",
+      "translation": "2025年标志着计算历史上的关键时刻，量子计算机实现了实际的商业应用。领先的科技公司已经展示了能够解决复杂优化问题的量子系统，这些问题用传统超级计算机需要数千年才能完成。这一突破有望彻底改变从药物研发到气候建模等领域。",
+      "audio": "data/audio/articles/2025_tec_02_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "pivotal",
+          "phonetic": "/ˈpɪvətl/",
+          "pos": "adj.",
+          "definition": "Of crucial importance in relation to the development of something. 关键的，核心的。",
+          "audio": "data/audio/vocab/pivotal.mp3"
+        },
+        {
+          "word": "optimization",
+          "phonetic": "/ˌɒptɪmaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of making the best use of a situation or resource. 优化。",
+          "audio": "data/audio/vocab/optimization.mp3"
+        },
+        {
+          "word": "millennia",
+          "phonetic": "/mɪˈleniə/",
+          "pos": "n.",
+          "definition": "Plural of millennium; periods of a thousand years. 数千年。",
+          "audio": "data/audio/vocab/millennia.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The implications for cybersecurity are profound and concerning. Current encryption methods that protect financial transactions and sensitive communications could become vulnerable to quantum attacks. In response, governments and corporations are racing to implement quantum-resistant cryptographic protocols before malicious actors can exploit these vulnerabilities.",
+      "translation": "对网络安全的影响是深远且令人担忧的。目前保护金融交易和敏感通信的加密方法可能会受到量子攻击的威胁。作为回应，政府和企业正在竞相实施抗量子加密协议，以防恶意行为者利用这些漏洞。",
+      "audio": "data/audio/articles/2025_tec_02_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "implications",
+          "phonetic": "/ˌɪmplɪˈkeɪʃnz/",
+          "pos": "n.",
+          "definition": "The possible effects or results of an action or decision. 影响，含义。",
+          "audio": "data/audio/vocab/implications.mp3"
+        },
+        {
+          "word": "vulnerable",
+          "phonetic": "/ˈvʌlnərəbl/",
+          "pos": "adj.",
+          "definition": "Susceptible to physical or emotional attack or harm. 脆弱的，易受攻击的。",
+          "audio": "data/audio/vocab/vulnerable.mp3"
+        },
+        {
+          "word": "cryptographic",
+          "phonetic": "/ˌkrɪptəˈɡræfɪk/",
+          "pos": "adj.",
+          "definition": "Relating to the art of writing or solving codes. 加密的，密码学的。",
+          "audio": "data/audio/vocab/cryptographic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite the excitement, significant challenges remain. Quantum computers require extremely cold operating temperatures and are prone to errors from environmental interference. Researchers are developing error-correction techniques and hybrid classical-quantum systems to address these limitations. The consensus among experts is that widespread quantum computing adoption will unfold gradually over the coming decade.",
+      "translation": "尽管令人兴奋，但仍存在重大挑战。量子计算机需要极低的运行温度，并且容易受到环境干扰而产生错误。研究人员正在开发纠错技术和经典-量子混合系统来解决这些限制。专家们的共识是，量子计算的广泛应用将在未来十年逐步展开。",
+      "audio": "data/audio/articles/2025_tec_02_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "interference",
+          "phonetic": "/ˌɪntəˈfɪərəns/",
+          "pos": "n.",
+          "definition": "The action of interfering or process of being interfered with. 干扰。",
+          "audio": "data/audio/vocab/interference.mp3"
+        },
+        {
+          "word": "consensus",
+          "phonetic": "/kənˈsensəs/",
+          "pos": "n.",
+          "definition": "General agreement among a group of people. 共识，一致意见。",
+          "audio": "data/audio/vocab/consensus.mp3"
+        },
+        {
+          "word": "unfold",
+          "phonetic": "/ʌnˈfəʊld/",
+          "pos": "v.",
+          "definition": "To develop or be revealed gradually. 展开，逐渐呈现。",
+          "audio": "data/audio/vocab/unfold.mp3"
+        }
+      ]
+    }
+  ]
+}

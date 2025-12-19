@@ -1,0 +1,95 @@
+{
+  "id": "2022_tec_06",
+  "year": "2022",
+  "category": "Technology",
+  "title": "Metaverse Ambitions Meet Reality",
+  "title_zh": "元宇宙雄心遭遇现实",
+  "source": "Wired",
+  "audio": "data/audio/articles/2022_tec_06_full.mp3",
+  "chunks": [
+    {
+      "text": "Technology companies invested billions in metaverse development, envisioning immersive virtual worlds that would transform how people work, socialize, and play. Meta's aggressive pivot toward this vision led to massive spending on virtual reality hardware and software development. However, consumer adoption remained limited, raising questions about the timeline for mainstream acceptance.",
+      "translation": "科技公司在元宇宙开发上投资数十亿美元，设想沉浸式虚拟世界将改变人们工作、社交和娱乐的方式。Meta向这一愿景的激进转型导致在虚拟现实硬件和软件开发上的大量支出。然而，消费者采用率仍然有限，引发了对主流接受时间表的质疑。",
+      "audio": "data/audio/articles/2022_tec_06_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "immersive",
+          "phonetic": "/ɪˈmɜːsɪv/",
+          "pos": "adj.",
+          "definition": "Providing a completely absorbing experience. 沉浸式的。",
+          "audio": "data/audio/vocab/immersive.mp3"
+        },
+        {
+          "word": "pivot",
+          "phonetic": "/ˈpɪvət/",
+          "pos": "n.",
+          "definition": "A significant change in strategy or direction. 转型，转向。",
+          "audio": "data/audio/vocab/pivot.mp3"
+        },
+        {
+          "word": "adoption",
+          "phonetic": "/əˈdɒpʃn/",
+          "pos": "n.",
+          "definition": "The action of taking up or starting to use something. 采用，接受。",
+          "audio": "data/audio/vocab/adoption.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Advances in artificial intelligence generated both excitement and concern throughout the technology industry. Image generation systems like DALL-E and Stable Diffusion demonstrated remarkable creative capabilities, while language models showed increasing sophistication. These developments foreshadowed the AI revolution that would accelerate dramatically in the following year.",
+      "translation": "人工智能的进步在整个科技行业引发了兴奋和担忧。像DALL-E和Stable Diffusion这样的图像生成系统展示了卓越的创造能力，而语言模型显示出越来越高的复杂性。这些发展预示了将在次年急剧加速的AI革命。",
+      "audio": "data/audio/articles/2022_tec_06_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "sophistication",
+          "phonetic": "/səˌfɪstɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The quality of being sophisticated or complex. 复杂性，精密度。",
+          "audio": "data/audio/vocab/sophistication.mp3"
+        },
+        {
+          "word": "foreshadowed",
+          "phonetic": "/fɔːˈʃædəʊd/",
+          "pos": "v.",
+          "definition": "Indicated or suggested beforehand. 预示，预兆。",
+          "audio": "data/audio/vocab/foreshadowed.mp3"
+        },
+        {
+          "word": "dramatically",
+          "phonetic": "/drəˈmætɪkli/",
+          "pos": "adv.",
+          "definition": "In a striking or impressive manner. 戏剧性地，显著地。",
+          "audio": "data/audio/vocab/dramatically.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Semiconductor shortages continued to constrain production across multiple industries, from automobiles to consumer electronics. The strategic importance of chip manufacturing prompted governments to invest heavily in domestic production capacity. These supply chain vulnerabilities accelerated efforts to reduce dependence on concentrated manufacturing regions.",
+      "translation": "半导体短缺继续限制从汽车到消费电子等多个行业的生产。芯片制造的战略重要性促使政府大力投资国内生产能力。这些供应链脆弱性加速了减少对集中制造地区依赖的努力。",
+      "audio": "data/audio/articles/2022_tec_06_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "semiconductor",
+          "phonetic": "/ˌsemikənˈdʌktə/",
+          "pos": "n.",
+          "definition": "A material with electrical conductivity between conductors and insulators. 半导体。",
+          "audio": "data/audio/vocab/semiconductor.mp3"
+        },
+        {
+          "word": "constrain",
+          "phonetic": "/kənˈstreɪn/",
+          "pos": "v.",
+          "definition": "Severely restrict or limit. 限制，约束。",
+          "audio": "data/audio/vocab/constrain.mp3"
+        },
+        {
+          "word": "concentrated",
+          "phonetic": "/ˈkɒnsntreɪtɪd/",
+          "pos": "adj.",
+          "definition": "Gathered together in one place. 集中的，密集的。",
+          "audio": "data/audio/vocab/concentrated.mp3"
+        }
+      ]
+    }
+  ]
+}

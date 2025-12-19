@@ -1,0 +1,95 @@
+{
+  "id": "2020_env_04",
+  "year": "2020",
+  "category": "Environment",
+  "title": "Pandemic Offers Glimpse of Cleaner World",
+  "title_zh": "疫情让人们瞥见更清洁的世界",
+  "source": "National Geographic",
+  "chunks": [
+    {
+      "text": "Global lockdowns produced dramatic but temporary improvements in air quality and carbon emissions. Satellite imagery revealed clear skies over normally polluted cities as industrial activity and transportation declined sharply. Wildlife ventured into urban areas vacated by humans, offering striking images of nature reclaiming space.",
+      "translation": "全球封锁在空气质量和碳排放方面产生了显著但暂时的改善。卫星图像显示，随着工业活动和交通运输急剧下降，通常污染严重的城市上空变得晴朗。野生动物冒险进入人类撤离的城市地区，呈现出大自然收复空间的惊人画面。",
+      "vocab": [
+        {
+          "word": "emissions",
+          "phonetic": "/ɪˈmɪʃnz/",
+          "pos": "n.",
+          "definition": "Substances discharged into the air. 排放物。",
+          "audio": "data/audio/vocab/emissions.mp3"
+        },
+        {
+          "word": "imagery",
+          "phonetic": "/ˈɪmɪdʒəri/",
+          "pos": "n.",
+          "definition": "Visual images collectively. 图像，影像。",
+          "audio": "data/audio/vocab/imagery.mp3"
+        },
+        {
+          "word": "reclaiming",
+          "phonetic": "/rɪˈkleɪmɪŋ/",
+          "pos": "v.",
+          "definition": "Taking back possession of. 收复，重新获得。",
+          "audio": "data/audio/vocab/reclaiming.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "Environmental advocates hoped the pandemic would catalyze lasting changes in behavior and policy. Discussions emerged about green recovery packages that would prioritize sustainable infrastructure and clean energy. However, some governments relaxed environmental regulations to support struggling industries during the economic crisis.",
+      "translation": "环保倡导者希望疫情能够催化行为和政策的持久改变。关于优先考虑可持续基础设施和清洁能源的绿色复苏方案的讨论出现了。然而，一些政府在经济危机期间放松了环境法规以支持陷入困境的行业。",
+      "vocab": [
+        {
+          "word": "catalyze",
+          "phonetic": "/ˈkætəlaɪz/",
+          "pos": "v.",
+          "definition": "Cause or accelerate a reaction or change. 催化，促进。",
+          "audio": "data/audio/vocab/catalyze.mp3"
+        },
+        {
+          "word": "prioritize",
+          "phonetic": "/praɪˈɒrɪtaɪz/",
+          "pos": "v.",
+          "definition": "Treat as more important than others. 优先考虑。",
+          "audio": "data/audio/vocab/prioritize.mp3"
+        },
+        {
+          "word": "regulations",
+          "phonetic": "/ˌreɡjuˈleɪʃnz/",
+          "pos": "n.",
+          "definition": "Official rules or directives. 法规，规定。",
+          "audio": "data/audio/vocab/regulations.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Scientists warned that emissions would quickly rebound without structural changes to energy systems and transportation. The brief environmental respite demonstrated what was possible but also highlighted the scale of transformation needed. Climate activists called for pandemic recovery funds to accelerate the transition to renewable energy.",
+      "translation": "科学家警告说，如果不对能源系统和交通运输进行结构性改变，排放将迅速反弹。短暂的环境喘息展示了可能性，但也凸显了所需转型的规模。气候活动人士呼吁将疫情复苏资金用于加速向可再生能源的过渡。",
+      "vocab": [
+        {
+          "word": "rebound",
+          "phonetic": "/rɪˈbaʊnd/",
+          "pos": "v.",
+          "definition": "Recover or bounce back. 反弹，恢复。",
+          "audio": "data/audio/vocab/rebound.mp3"
+        },
+        {
+          "word": "respite",
+          "phonetic": "/ˈrespaɪt/",
+          "pos": "n.",
+          "definition": "A short period of rest or relief. 喘息，暂缓。",
+          "audio": "data/audio/vocab/respite.mp3"
+        },
+        {
+          "word": "transition",
+          "phonetic": "/trænˈzɪʃn/",
+          "pos": "n.",
+          "definition": "The process of changing from one state to another. 过渡，转型。",
+          "audio": "data/audio/vocab/transition.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_env_04_full.mp3"
+}

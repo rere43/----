@@ -1,0 +1,95 @@
+{
+  "id": "2025_cul_05",
+  "year": "2025",
+  "category": "Culture",
+  "title": "Virtual Reality Redefines Entertainment",
+  "title_zh": "虚拟现实重新定义娱乐",
+  "source": "Wired Magazine",
+  "audio": "data/audio/articles/2025_cul_05_full.mp3",
+  "chunks": [
+    {
+      "text": "Virtual reality has transcended its gaming origins to become a dominant force in mainstream entertainment by 2025. Immersive concerts, theatrical performances, and sporting events now attract millions of participants who experience these events from the comfort of their homes. The technology has democratized access to cultural experiences previously limited by geography and economics.",
+      "translation": "到2025年，虚拟现实已超越其游戏起源，成为主流娱乐的主导力量。沉浸式音乐会、戏剧表演和体育赛事现在吸引了数百万参与者，他们在家中舒适地体验这些活动。这项技术使以前受地理和经济限制的文化体验变得民主化。",
+      "audio": "data/audio/articles/2025_cul_05_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "transcended",
+          "phonetic": "/trænˈsendɪd/",
+          "pos": "v.",
+          "definition": "Gone beyond the limits of something. 超越。",
+          "audio": "data/audio/vocab/transcended.mp3"
+        },
+        {
+          "word": "immersive",
+          "phonetic": "/ɪˈmɜːsɪv/",
+          "pos": "adj.",
+          "definition": "Providing a completely absorbing experience. 沉浸式的。",
+          "audio": "data/audio/vocab/immersive.mp3"
+        },
+        {
+          "word": "democratized",
+          "phonetic": "/dɪˈmɒkrətaɪzd/",
+          "pos": "v.",
+          "definition": "Made accessible to everyone. 使民主化，普及化。",
+          "audio": "data/audio/vocab/democratized.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The film and television industry has undergone radical transformation as interactive storytelling becomes the norm. Viewers no longer passively consume content but actively shape narratives through their choices and interactions. This shift has created new artistic possibilities while challenging traditional notions of authorship and creative control.",
+      "translation": "随着互动叙事成为常态，电影和电视行业经历了根本性的转变。观众不再被动地消费内容，而是通过他们的选择和互动积极塑造叙事。这种转变创造了新的艺术可能性，同时挑战了传统的作者身份和创作控制概念。",
+      "audio": "data/audio/articles/2025_cul_05_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "radical",
+          "phonetic": "/ˈrædɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to fundamental change. 根本的，彻底的。",
+          "audio": "data/audio/vocab/radical.mp3"
+        },
+        {
+          "word": "narratives",
+          "phonetic": "/ˈnærətɪvz/",
+          "pos": "n.",
+          "definition": "Spoken or written accounts of connected events; stories. 叙事，故事。",
+          "audio": "data/audio/vocab/narratives.mp3"
+        },
+        {
+          "word": "authorship",
+          "phonetic": "/ˈɔːθəʃɪp/",
+          "pos": "n.",
+          "definition": "The state of being the writer of a book or creator of something. 作者身份。",
+          "audio": "data/audio/vocab/authorship.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Social psychologists have raised concerns about the psychological effects of prolonged virtual reality use. Studies indicate that excessive immersion in virtual environments may impact users' perception of reality and social relationships. Industry leaders are responding by implementing usage guidelines and developing features that encourage healthy engagement with virtual experiences.",
+      "translation": "社会心理学家对长时间使用虚拟现实的心理影响表示担忧。研究表明，过度沉浸在虚拟环境中可能会影响用户对现实的感知和社会关系。行业领导者正在通过实施使用指南和开发鼓励健康参与虚拟体验的功能来回应。",
+      "audio": "data/audio/articles/2025_cul_05_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "prolonged",
+          "phonetic": "/prəˈlɒŋd/",
+          "pos": "adj.",
+          "definition": "Continuing for a long time. 长时间的，持久的。",
+          "audio": "data/audio/vocab/prolonged.mp3"
+        },
+        {
+          "word": "perception",
+          "phonetic": "/pəˈsepʃn/",
+          "pos": "n.",
+          "definition": "The way in which something is understood or interpreted. 感知，认知。",
+          "audio": "data/audio/vocab/perception.mp3"
+        },
+        {
+          "word": "implementing",
+          "phonetic": "/ˈɪmplɪmentɪŋ/",
+          "pos": "v.",
+          "definition": "Putting a decision or plan into effect. 实施，执行。",
+          "audio": "data/audio/vocab/implementing.mp3"
+        }
+      ]
+    }
+  ]
+}

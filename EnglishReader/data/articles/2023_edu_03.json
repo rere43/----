@@ -1,0 +1,95 @@
+{
+  "id": "2023_edu_03",
+  "year": "2023",
+  "category": "Education",
+  "title": "Post-Pandemic Learning Recovery Efforts",
+  "title_zh": "疫情后学习恢复努力",
+  "source": "Education Week",
+  "audio": "data/audio/articles/2023_edu_03_full.mp3",
+  "chunks": [
+    {
+      "text": "Schools worldwide intensified efforts to address learning losses accumulated during the pandemic years. Standardized test scores revealed significant declines in reading and mathematics proficiency, particularly among disadvantaged students. Governments allocated substantial funding for tutoring programs, extended school days, and summer learning initiatives.",
+      "translation": "世界各地的学校加大力度解决疫情期间累积的学习损失。标准化考试成绩显示阅读和数学能力显著下降，尤其是在弱势学生中。政府为辅导项目、延长学校日和暑期学习计划拨付了大量资金。",
+      "audio": "data/audio/articles/2023_edu_03_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "intensified",
+          "phonetic": "/ɪnˈtensɪfaɪd/",
+          "pos": "v.",
+          "definition": "Made or became more intense. 加强，加剧。",
+          "audio": "data/audio/vocab/intensified.mp3"
+        },
+        {
+          "word": "proficiency",
+          "phonetic": "/prəˈfɪʃnsi/",
+          "pos": "n.",
+          "definition": "A high degree of competence or skill. 熟练，精通。",
+          "audio": "data/audio/vocab/proficiency.mp3"
+        },
+        {
+          "word": "allocated",
+          "phonetic": "/ˈæləkeɪtɪd/",
+          "pos": "v.",
+          "definition": "Distributed for a particular purpose. 分配，拨付。",
+          "audio": "data/audio/vocab/allocated.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Mental health support in schools expanded dramatically as educators recognized the psychological toll of pandemic disruptions on young people. Counseling services, social-emotional learning curricula, and wellness programs became standard features in many school systems. The holistic approach to student wellbeing represented a significant shift in educational priorities.",
+      "translation": "随着教育工作者认识到疫情干扰对年轻人的心理影响，学校的心理健康支持大幅扩展。咨询服务、社会情感学习课程和健康项目成为许多学校系统的标准功能。对学生福祉的整体方法代表了教育优先事项的重大转变。",
+      "audio": "data/audio/articles/2023_edu_03_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "psychological",
+          "phonetic": "/ˌsaɪkəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to the mind and mental processes. 心理的，精神的。",
+          "audio": "data/audio/vocab/psychological.mp3"
+        },
+        {
+          "word": "curricula",
+          "phonetic": "/kəˈrɪkjələ/",
+          "pos": "n.",
+          "definition": "Plural of curriculum; courses of study. 课程（复数）。",
+          "audio": "data/audio/vocab/curricula.mp3"
+        },
+        {
+          "word": "holistic",
+          "phonetic": "/həʊˈlɪstɪk/",
+          "pos": "adj.",
+          "definition": "Characterized by treating the whole person. 整体的，全面的。",
+          "audio": "data/audio/vocab/holistic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Teacher shortages reached critical levels in many regions, forcing schools to increase class sizes and rely on substitute instructors. Burnout from pandemic-era demands drove many experienced educators to leave the profession. Recruitment efforts focused on improving compensation, working conditions, and professional development opportunities to attract new talent.",
+      "translation": "许多地区的教师短缺达到了危急水平，迫使学校增加班级规模并依赖代课教师。疫情时期需求带来的倦怠驱使许多经验丰富的教育工作者离开这个职业。招聘工作侧重于改善薪酬、工作条件和专业发展机会以吸引新人才。",
+      "audio": "data/audio/articles/2023_edu_03_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "substitute",
+          "phonetic": "/ˈsʌbstɪtjuːt/",
+          "pos": "n.",
+          "definition": "A person acting in place of another. 代替者，替补。",
+          "audio": "data/audio/vocab/substitute.mp3"
+        },
+        {
+          "word": "burnout",
+          "phonetic": "/ˈbɜːnaʊt/",
+          "pos": "n.",
+          "definition": "Physical or mental exhaustion from overwork. 倦怠，精疲力竭。",
+          "audio": "data/audio/vocab/burnout.mp3"
+        },
+        {
+          "word": "compensation",
+          "phonetic": "/ˌkɒmpenˈseɪʃn/",
+          "pos": "n.",
+          "definition": "Money received in return for work. 薪酬，报酬。",
+          "audio": "data/audio/vocab/compensation.mp3"
+        }
+      ]
+    }
+  ]
+}

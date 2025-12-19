@@ -1,0 +1,95 @@
+{
+  "id": "2019_tec_06",
+  "year": "2019",
+  "category": "Technology",
+  "title": "Tech Giants Face Antitrust Scrutiny",
+  "title_zh": "科技巨头面临反垄断审查",
+  "source": "Wall Street Journal",
+  "chunks": [
+    {
+      "text": "Regulators in the United States and Europe launched major antitrust investigations into the largest technology companies. Google, Facebook, Amazon, and Apple faced questions about whether their market dominance harmed competition and consumers. The probes examined practices ranging from data collection to preferential treatment of their own products.",
+      "translation": "美国和欧洲的监管机构对最大的科技公司发起了重大反垄断调查。谷歌、Facebook、亚马逊和苹果面临着关于其市场主导地位是否损害竞争和消费者的质疑。调查审查了从数据收集到优待自家产品等各种做法。",
+      "vocab": [
+        {
+          "word": "antitrust",
+          "phonetic": "/ˌæntiˈtrʌst/",
+          "pos": "adj.",
+          "definition": "Relating to laws preventing monopolies. 反垄断的。",
+          "audio": "data/audio/vocab/antitrust.mp3"
+        },
+        {
+          "word": "dominance",
+          "phonetic": "/ˈdɒmɪnəns/",
+          "pos": "n.",
+          "definition": "Power and influence over others. 主导地位，支配。",
+          "audio": "data/audio/vocab/dominance.mp3"
+        },
+        {
+          "word": "preferential",
+          "phonetic": "/ˌprefəˈrenʃl/",
+          "pos": "adj.",
+          "definition": "Giving advantage to particular people or things. 优惠的，优待的。",
+          "audio": "data/audio/vocab/preferential.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "Politicians across the political spectrum called for breaking up big tech companies or imposing stricter regulations. Concerns centered on privacy violations, the spread of misinformation, and the platforms' influence on democratic processes. Former employees became whistleblowers, revealing internal practices that prioritized engagement over user wellbeing.",
+      "translation": "各政治派别的政客呼吁拆分大型科技公司或实施更严格的监管。担忧集中在隐私侵犯、虚假信息传播以及平台对民主进程的影响上。前员工成为举报人，揭露了优先考虑用户参与度而非用户福祉的内部做法。",
+      "vocab": [
+        {
+          "word": "spectrum",
+          "phonetic": "/ˈspektrəm/",
+          "pos": "n.",
+          "definition": "A range of different positions or opinions. 范围，光谱。",
+          "audio": "data/audio/vocab/spectrum.mp3"
+        },
+        {
+          "word": "violations",
+          "phonetic": "/ˌvaɪəˈleɪʃnz/",
+          "pos": "n.",
+          "definition": "Acts of breaking rules or laws. 违反，侵犯。",
+          "audio": "data/audio/vocab/violations.mp3"
+        },
+        {
+          "word": "whistleblowers",
+          "phonetic": "/ˈwɪslbləʊəz/",
+          "pos": "n.",
+          "definition": "People who expose wrongdoing in organizations. 举报人，告密者。",
+          "audio": "data/audio/vocab/whistleblowers.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "The tech industry defended its practices, arguing that large scale enabled innovation and consumer benefits. Companies pointed to intense competition from rivals and the free services they provided to billions of users. The debate highlighted fundamental questions about how to regulate digital platforms that had become essential infrastructure.",
+      "translation": "科技行业为其做法辩护，认为大规模能够实现创新和消费者利益。公司指出来自竞争对手的激烈竞争以及他们向数十亿用户提供的免费服务。这场辩论凸显了如何监管已成为基础设施的数字平台这一根本问题。",
+      "vocab": [
+        {
+          "word": "innovation",
+          "phonetic": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "definition": "The introduction of new ideas or methods. 创新。",
+          "audio": "data/audio/vocab/innovation.mp3"
+        },
+        {
+          "word": "rivals",
+          "phonetic": "/ˈraɪvlz/",
+          "pos": "n.",
+          "definition": "Competitors or opponents. 竞争对手。",
+          "audio": "data/audio/vocab/rivals.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə/",
+          "pos": "n.",
+          "definition": "Basic systems and services of a society. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2019_tec_06_full.mp3"
+}

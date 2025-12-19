@@ -254,6 +254,28 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target.closest('.vocab-word')) document.getElementById('vocab-tooltip').style.display = 'none';
     });
 
+    // 根据命名约定自动生成音频路径
+    function resolveAudioPaths(data) {
+        const id = data.id;
+        // 文章级音频
+        if (!data.audio) {
+            data.audio = `data/audio/articles/${id}_full.mp3`;
+        }
+        // 段落和词汇音频
+        data.chunks.forEach((chunk, i) => {
+            if (!chunk.audio) {
+                chunk.audio = `data/audio/articles/${id}_chunk_${i}.mp3`;
+            }
+            (chunk.vocab || []).forEach(v => {
+                if (!v.audio) {
+                    const safeWord = v.word.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+                    v.audio = `data/audio/vocab/${safeWord}.mp3`;
+                }
+            });
+        });
+        return data;
+    }
+
     async function loadManifest() {
         const res = await fetch('data/manifest.json');
         currentManifest = await res.json();
@@ -270,7 +292,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function loadArticle(file) {
         const res = await fetch(`data/${file}`);
-        const data = await res.json();
+        let data = await res.json();
+        // 运行时自动补全音频路径
+        data = resolveAudioPaths(data);
         if (!history[data.id]) { history[data.id] = true; localStorage.setItem('cet6_history', JSON.stringify(history)); populateArticles(els.yearSelect.value); }
         render(data);
     }

@@ -1,0 +1,95 @@
+{
+  "id": "2017_tec_06",
+  "year": "2017",
+  "category": "Technology",
+  "title": "Social Media's Role in Society Questioned",
+  "title_zh": "社交媒体在社会中的角色受到质疑",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "Revelations about Russian interference in the 2016 US election through social media platforms sparked intense scrutiny of technology companies. Facebook, Twitter, and Google faced congressional hearings about foreign manipulation of their platforms. The companies acknowledged that millions of Americans had been exposed to divisive content from Russian-linked accounts.",
+      "translation": "关于俄罗斯通过社交媒体平台干预2016年美国大选的揭露引发了对科技公司的严格审查。Facebook、Twitter和谷歌面临国会关于外国操纵其平台的听证会。这些公司承认，数百万美国人接触到了与俄罗斯相关账户发布的分裂性内容。",
+      "vocab": [
+        {
+          "word": "interference",
+          "phonetic": "/ˌɪntəˈfɪərəns/",
+          "pos": "n.",
+          "definition": "The act of interfering or meddling. 干预。",
+          "audio": "data/audio/vocab/interference.mp3"
+        },
+        {
+          "word": "manipulation",
+          "phonetic": "/məˌnɪpjuˈleɪʃn/",
+          "pos": "n.",
+          "definition": "Controlling something in a skillful manner. 操纵。",
+          "audio": "data/audio/vocab/manipulation.mp3"
+        },
+        {
+          "word": "divisive",
+          "phonetic": "/dɪˈvaɪsɪv/",
+          "pos": "adj.",
+          "definition": "Tending to cause disagreement. 分裂性的。",
+          "audio": "data/audio/vocab/divisive.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "Former technology executives publicly expressed regret about the products they had helped create. Critics argued that social media platforms were designed to be addictive and exploited psychological vulnerabilities. The backlash prompted discussions about digital wellness and the need for users to reclaim control over their attention.",
+      "translation": "前科技高管公开表达了对他们帮助创造的产品的遗憾。批评者认为，社交媒体平台被设计成令人上瘾的，并利用了心理弱点。这种反弹引发了关于数字健康以及用户需要重新控制注意力的讨论。",
+      "vocab": [
+        {
+          "word": "regret",
+          "phonetic": "/rɪˈɡret/",
+          "pos": "n.",
+          "definition": "A feeling of sadness about something done. 遗憾。",
+          "audio": "data/audio/vocab/regret.mp3"
+        },
+        {
+          "word": "addictive",
+          "phonetic": "/əˈdɪktɪv/",
+          "pos": "adj.",
+          "definition": "Causing a strong habit or dependency. 令人上瘾的。",
+          "audio": "data/audio/vocab/addictive.mp3"
+        },
+        {
+          "word": "backlash",
+          "phonetic": "/ˈbæklæʃ/",
+          "pos": "n.",
+          "definition": "A strong negative reaction. 强烈反对。",
+          "audio": "data/audio/vocab/backlash.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "Fake news and misinformation spread rapidly across platforms, challenging traditional journalism and public discourse. Technology companies struggled to balance free expression with the need to combat harmful content. The debate highlighted fundamental questions about the responsibilities of platforms that had become essential public infrastructure.",
+      "translation": "假新闻和错误信息在各平台上迅速传播，挑战着传统新闻业和公共话语。科技公司努力在言论自由与打击有害内容的需要之间取得平衡。这场辩论凸显了关于已成为基本公共基础设施的平台责任的根本问题。",
+      "vocab": [
+        {
+          "word": "misinformation",
+          "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "False or inaccurate information. 错误信息。",
+          "audio": "data/audio/vocab/misinformation.mp3"
+        },
+        {
+          "word": "discourse",
+          "phonetic": "/ˈdɪskɔːs/",
+          "pos": "n.",
+          "definition": "Written or spoken communication. 话语，讨论。",
+          "audio": "data/audio/vocab/discourse.mp3"
+        },
+        {
+          "word": "combat",
+          "phonetic": "/ˈkɒmbæt/",
+          "pos": "v.",
+          "definition": "Take action to reduce or prevent. 打击，对抗。",
+          "audio": "data/audio/vocab/combat.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_tec_06_full.mp3"
+}

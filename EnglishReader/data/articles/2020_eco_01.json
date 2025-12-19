@@ -1,0 +1,95 @@
+{
+  "id": "2020_eco_01",
+  "year": "2020",
+  "category": "Economy",
+  "title": "Pandemic Triggers Historic Economic Contraction",
+  "title_zh": "疫情引发历史性经济收缩",
+  "source": "Financial Times",
+  "chunks": [
+    {
+      "text": "The COVID-19 pandemic triggered the sharpest global economic contraction since the Great Depression. Lockdowns halted business activity across sectors, with travel, hospitality, and retail suffering devastating losses. Unemployment soared as companies laid off workers or reduced hours to survive the crisis.",
+      "translation": "新冠疫情引发了自大萧条以来最剧烈的全球经济收缩。封锁措施使各行业的商业活动陷入停顿，旅游、酒店和零售业遭受了毁灭性损失。随着公司裁员或减少工时以度过危机，失业率飙升。",
+      "vocab": [
+        {
+          "word": "contraction",
+          "phonetic": "/kənˈtrækʃn/",
+          "pos": "n.",
+          "definition": "A decrease in economic activity. 收缩，萎缩。",
+          "audio": "data/audio/vocab/contraction.mp3"
+        },
+        {
+          "word": "halted",
+          "phonetic": "/hɔːltɪd/",
+          "pos": "v.",
+          "definition": "Brought to a stop. 停止，中断。",
+          "audio": "data/audio/vocab/halted.mp3"
+        },
+        {
+          "word": "devastating",
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Causing severe damage or destruction. 毁灭性的。",
+          "audio": "data/audio/vocab/devastating.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "Governments responded with unprecedented fiscal stimulus packages totaling trillions of dollars. Central banks slashed interest rates and launched massive bond-buying programs. These interventions prevented economic collapse but raised concerns about mounting public debt and potential long-term inflation.",
+      "translation": "各国政府以前所未有的财政刺激方案作为回应，总额达数万亿美元。央行大幅削减利率并启动大规模债券购买计划。这些干预措施防止了经济崩溃，但引发了对公共债务增加和潜在长期通胀的担忧。",
+      "vocab": [
+        {
+          "word": "stimulus",
+          "phonetic": "/ˈstɪmjələs/",
+          "pos": "n.",
+          "definition": "Something that encourages activity or growth. 刺激，激励。",
+          "audio": "data/audio/vocab/stimulus.mp3"
+        },
+        {
+          "word": "interventions",
+          "phonetic": "/ˌɪntəˈvenʃnz/",
+          "pos": "n.",
+          "definition": "Actions taken to improve a situation. 干预措施。",
+          "audio": "data/audio/vocab/interventions.mp3"
+        },
+        {
+          "word": "mounting",
+          "phonetic": "/ˈmaʊntɪŋ/",
+          "pos": "adj.",
+          "definition": "Increasing in amount or intensity. 不断增加的。",
+          "audio": "data/audio/vocab/mounting.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "The pandemic accelerated digital transformation across industries. E-commerce sales surged as consumers shifted to online shopping. Remote work became mainstream virtually overnight, benefiting technology companies while disrupting commercial real estate markets in major cities.",
+      "translation": "疫情加速了各行业的数字化转型。随着消费者转向网上购物，电子商务销售额激增。远程工作几乎在一夜之间成为主流，使科技公司受益，同时扰乱了主要城市的商业房地产市场。",
+      "vocab": [
+        {
+          "word": "transformation",
+          "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "A thorough or dramatic change. 转型，变革。",
+          "audio": "data/audio/vocab/transformation.mp3"
+        },
+        {
+          "word": "surged",
+          "phonetic": "/sɜːdʒd/",
+          "pos": "v.",
+          "definition": "Increased suddenly and powerfully. 激增，猛涨。",
+          "audio": "data/audio/vocab/surged.mp3"
+        },
+        {
+          "word": "disrupting",
+          "phonetic": "/dɪsˈrʌptɪŋ/",
+          "pos": "v.",
+          "definition": "Causing disorder or interruption. 扰乱，颠覆。",
+          "audio": "data/audio/vocab/disrupting.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_eco_01_full.mp3"
+}

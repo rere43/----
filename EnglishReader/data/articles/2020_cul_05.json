@@ -1,0 +1,95 @@
+{
+  "id": "2020_cul_05",
+  "year": "2020",
+  "category": "Culture",
+  "title": "Black Lives Matter Movement Goes Global",
+  "title_zh": "黑人的命也是命运动走向全球",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "The death of George Floyd in Minneapolis sparked the largest protest movement in American history. Millions took to the streets demanding police reform and racial justice. The movement spread internationally, with demonstrations in cities across Europe, Asia, and Australia expressing solidarity and confronting local racism.",
+      "translation": "乔治·弗洛伊德在明尼阿波利斯的死亡引发了美国历史上最大规模的抗议运动。数百万人走上街头，要求警察改革和种族正义。这场运动在国际上蔓延，欧洲、亚洲和澳大利亚各城市的示威活动表达了团结并对抗当地的种族主义。",
+      "vocab": [
+        {
+          "word": "sparked",
+          "phonetic": "/spɑːkt/",
+          "pos": "v.",
+          "definition": "Triggered or set off. 引发，激起。",
+          "audio": "data/audio/vocab/sparked.mp3"
+        },
+        {
+          "word": "solidarity",
+          "phonetic": "/ˌsɒlɪˈdærəti/",
+          "pos": "n.",
+          "definition": "Unity based on shared interests or goals. 团结，声援。",
+          "audio": "data/audio/vocab/solidarity.mp3"
+        },
+        {
+          "word": "confronting",
+          "phonetic": "/kənˈfrʌntɪŋ/",
+          "pos": "v.",
+          "definition": "Facing up to and dealing with. 对抗，面对。",
+          "audio": "data/audio/vocab/confronting.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Corporations and institutions issued statements supporting racial equality and pledged donations to civil rights organizations. Statues of historical figures associated with slavery and colonialism were removed or toppled. Critics debated whether these symbolic gestures would translate into meaningful structural change.",
+      "translation": "企业和机构发表声明支持种族平等，并承诺向民权组织捐款。与奴隶制和殖民主义相关的历史人物雕像被移除或推倒。批评者争论这些象征性姿态是否会转化为有意义的结构性变革。",
+      "vocab": [
+        {
+          "word": "pledged",
+          "phonetic": "/pledʒd/",
+          "pos": "v.",
+          "definition": "Made a formal promise. 承诺，保证。",
+          "audio": "data/audio/vocab/pledged.mp3"
+        },
+        {
+          "word": "colonialism",
+          "phonetic": "/kəˈləʊniəlɪzəm/",
+          "pos": "n.",
+          "definition": "The practice of acquiring political control over other countries. 殖民主义。",
+          "audio": "data/audio/vocab/colonialism.mp3"
+        },
+        {
+          "word": "symbolic",
+          "phonetic": "/sɪmˈbɒlɪk/",
+          "pos": "adj.",
+          "definition": "Serving as a symbol or representation. 象征性的。",
+          "audio": "data/audio/vocab/symbolic.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "The movement prompted widespread examination of systemic racism in policing, education, healthcare, and employment. Some cities began experimenting with police reform measures including budget reallocation. The cultural reckoning extended to media, entertainment, and sports, where organizations addressed diversity and representation.",
+      "translation": "这场运动促使人们广泛审视警务、教育、医疗和就业中的系统性种族主义。一些城市开始尝试警察改革措施，包括预算重新分配。文化清算延伸到媒体、娱乐和体育领域，各组织开始解决多样性和代表性问题。",
+      "vocab": [
+        {
+          "word": "systemic",
+          "phonetic": "/sɪˈstemɪk/",
+          "pos": "adj.",
+          "definition": "Relating to a system as a whole. 系统性的。",
+          "audio": "data/audio/vocab/systemic.mp3"
+        },
+        {
+          "word": "reallocation",
+          "phonetic": "/ˌriːæləˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of distributing resources differently. 重新分配。",
+          "audio": "data/audio/vocab/reallocation.mp3"
+        },
+        {
+          "word": "reckoning",
+          "phonetic": "/ˈrekənɪŋ/",
+          "pos": "n.",
+          "definition": "A time of judgment or settling accounts. 清算，审判。",
+          "audio": "data/audio/vocab/reckoning.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_cul_05_full.mp3"
+}

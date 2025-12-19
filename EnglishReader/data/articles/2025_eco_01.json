@@ -1,0 +1,95 @@
+{
+  "id": "2025_eco_01",
+  "year": "2025",
+  "category": "Economy",
+  "title": "The Global AI Economy Takes Shape",
+  "title_zh": "全球人工智能经济成型",
+  "source": "The Economist",
+  "audio": "data/audio/articles/2025_eco_01_full.mp3",
+  "chunks": [
+    {
+      "text": "By 2025, artificial intelligence has become the primary driver of economic transformation across industries. Major corporations are investing unprecedented amounts in AI infrastructure, with global spending exceeding two trillion dollars annually. This technological revolution is reshaping labor markets, creating new categories of employment while rendering traditional roles obsolete.",
+      "translation": "到2025年，人工智能已成为各行业经济转型的主要驱动力。大型企业正在对AI基础设施进行前所未有的投资，全球年度支出超过两万亿美元。这场技术革命正在重塑劳动力市场，创造新的就业类别，同时使传统角色变得过时。",
+      "audio": "data/audio/articles/2025_eco_01_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə/",
+          "pos": "n.",
+          "definition": "The basic physical systems of a business or nation. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        },
+        {
+          "word": "obsolete",
+          "phonetic": "/ˈɒbsəliːt/",
+          "pos": "adj.",
+          "definition": "No longer produced or used; out of date. 过时的，淘汰的。",
+          "audio": "data/audio/vocab/obsolete.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments worldwide are grappling with the regulatory challenges posed by AI-driven economies. Questions of data sovereignty, algorithmic transparency, and equitable distribution of AI benefits dominate policy discussions. The emergence of AI-powered financial systems has prompted central banks to accelerate their digital currency initiatives.",
+      "translation": "世界各国政府正在努力应对人工智能驱动经济带来的监管挑战。数据主权、算法透明度和AI收益公平分配等问题主导着政策讨论。AI驱动的金融系统的出现促使各国央行加速其数字货币计划。",
+      "audio": "data/audio/articles/2025_eco_01_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "grappling",
+          "phonetic": "/ˈɡræplɪŋ/",
+          "pos": "v.",
+          "definition": "Struggling to deal with or overcome something. 努力应对。",
+          "audio": "data/audio/vocab/grappling.mp3"
+        },
+        {
+          "word": "sovereignty",
+          "phonetic": "/ˈsɒvrənti/",
+          "pos": "n.",
+          "definition": "Supreme power or authority; self-governance. 主权。",
+          "audio": "data/audio/vocab/sovereignty.mp3"
+        },
+        {
+          "word": "equitable",
+          "phonetic": "/ˈekwɪtəbl/",
+          "pos": "adj.",
+          "definition": "Fair and impartial. 公平的，公正的。",
+          "audio": "data/audio/vocab/equitable.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The productivity gains from AI adoption have been substantial but unevenly distributed. Developed nations with robust technological ecosystems have captured the majority of economic benefits, while developing countries risk falling further behind. International organizations are calling for collaborative frameworks to ensure AI serves as a tool for global prosperity rather than widening inequality.",
+      "translation": "AI应用带来的生产力提升是巨大的，但分布不均。拥有强大技术生态系统的发达国家获得了大部分经济收益，而发展中国家面临进一步落后的风险。国际组织呼吁建立合作框架，确保AI成为促进全球繁荣的工具，而非加剧不平等。",
+      "audio": "data/audio/articles/2025_eco_01_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "substantial",
+          "phonetic": "/səbˈstænʃl/",
+          "pos": "adj.",
+          "definition": "Of considerable importance, size, or worth. 大量的，重大的。",
+          "audio": "data/audio/vocab/substantial.mp3"
+        },
+        {
+          "word": "collaborative",
+          "phonetic": "/kəˈlæbərətɪv/",
+          "pos": "adj.",
+          "definition": "Involving two or more parties working together. 合作的，协作的。",
+          "audio": "data/audio/vocab/collaborative.mp3"
+        },
+        {
+          "word": "prosperity",
+          "phonetic": "/prɒˈsperəti/",
+          "pos": "n.",
+          "definition": "The state of being successful, especially financially. 繁荣，兴旺。",
+          "audio": "data/audio/vocab/prosperity.mp3"
+        }
+      ]
+    }
+  ]
+}

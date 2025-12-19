@@ -1,0 +1,95 @@
+{
+  "id": "2020_edu_03",
+  "year": "2020",
+  "category": "Education",
+  "title": "Remote Learning Becomes Global Necessity",
+  "title_zh": "远程学习成为全球必需",
+  "source": "UNESCO",
+  "chunks": [
+    {
+      "text": "School closures affected over 1.5 billion students worldwide as education systems scrambled to implement remote learning. Teachers rapidly adapted to video conferencing platforms and digital tools with minimal preparation. The sudden shift exposed vast inequalities in access to technology and internet connectivity.",
+      "translation": "学校关闭影响了全球超过15亿学生，教育系统争相实施远程学习。教师们在准备不足的情况下迅速适应视频会议平台和数字工具。这一突然转变暴露了在技术和互联网连接方面的巨大不平等。",
+      "vocab": [
+        {
+          "word": "scrambled",
+          "phonetic": "/ˈskræmbld/",
+          "pos": "v.",
+          "definition": "Made hurried efforts to do something. 争先恐后，仓促行动。",
+          "audio": "data/audio/vocab/scrambled.mp3"
+        },
+        {
+          "word": "adapted",
+          "phonetic": "/əˈdæptɪd/",
+          "pos": "v.",
+          "definition": "Adjusted to new conditions. 适应。",
+          "audio": "data/audio/vocab/adapted.mp3"
+        },
+        {
+          "word": "inequalities",
+          "phonetic": "/ˌɪnɪˈkwɒlətiz/",
+          "pos": "n.",
+          "definition": "Differences in opportunity or treatment. 不平等。",
+          "audio": "data/audio/vocab/inequalities.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "The digital divide became starkly apparent as students from low-income families struggled without computers or reliable internet. Rural communities faced particular challenges with limited broadband infrastructure. Governments and nonprofits launched initiatives to distribute devices and expand connectivity to underserved populations.",
+      "translation": "数字鸿沟变得非常明显，来自低收入家庭的学生在没有电脑或可靠互联网的情况下苦苦挣扎。农村社区面临着宽带基础设施有限的特殊挑战。政府和非营利组织发起倡议，向服务不足的人群分发设备并扩大连接。",
+      "vocab": [
+        {
+          "word": "starkly",
+          "phonetic": "/ˈstɑːkli/",
+          "pos": "adv.",
+          "definition": "In a way that is clearly evident. 明显地，鲜明地。",
+          "audio": "data/audio/vocab/starkly.mp3"
+        },
+        {
+          "word": "broadband",
+          "phonetic": "/ˈbrɔːdbænd/",
+          "pos": "n.",
+          "definition": "High-speed internet connection. 宽带。",
+          "audio": "data/audio/vocab/broadband.mp3"
+        },
+        {
+          "word": "underserved",
+          "phonetic": "/ˌʌndəˈsɜːvd/",
+          "pos": "adj.",
+          "definition": "Not receiving adequate services. 服务不足的。",
+          "audio": "data/audio/vocab/underserved.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Parents suddenly became homeschool teachers while managing their own remote work responsibilities. The burden fell disproportionately on mothers, exacerbating gender inequalities in the workforce. Educators worried about learning loss and the long-term academic and social impacts on an entire generation of students.",
+      "translation": "父母突然变成了家庭教师，同时还要管理自己的远程工作职责。这一负担不成比例地落在母亲身上，加剧了劳动力中的性别不平等。教育工作者担心学习损失以及对整整一代学生的长期学业和社会影响。",
+      "vocab": [
+        {
+          "word": "disproportionately",
+          "phonetic": "/ˌdɪsprəˈpɔːʃənətli/",
+          "pos": "adv.",
+          "definition": "To an extent not in proportion. 不成比例地。",
+          "audio": "data/audio/vocab/disproportionately.mp3"
+        },
+        {
+          "word": "exacerbating",
+          "phonetic": "/ɪɡˈzæsəbeɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Making a problem worse. 加剧，恶化。",
+          "audio": "data/audio/vocab/exacerbating.mp3"
+        },
+        {
+          "word": "generation",
+          "phonetic": "/ˌdʒenəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "All people born around the same time. 一代人。",
+          "audio": "data/audio/vocab/generation.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2020_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2020_edu_03_full.mp3"
+}

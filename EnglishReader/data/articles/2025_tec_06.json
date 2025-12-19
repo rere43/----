@@ -1,0 +1,95 @@
+{
+  "id": "2025_tec_06",
+  "year": "2025",
+  "category": "Technology",
+  "title": "Autonomous Vehicles Enter Mainstream Adoption",
+  "title_zh": "自动驾驶汽车进入主流应用",
+  "source": "IEEE Spectrum",
+  "audio": "data/audio/articles/2025_tec_06_full.mp3",
+  "chunks": [
+    {
+      "text": "Self-driving vehicles have finally achieved widespread commercial deployment in 2025, fundamentally altering urban transportation landscapes. Major cities across North America, Europe, and Asia now feature autonomous taxi fleets operating alongside traditional vehicles. The technology has matured significantly, with accident rates for autonomous vehicles now substantially lower than those involving human drivers.",
+      "translation": "2025年，自动驾驶汽车终于实现了广泛的商业部署，从根本上改变了城市交通格局。北美、欧洲和亚洲的主要城市现在都有自动驾驶出租车车队与传统车辆一起运营。该技术已显著成熟，自动驾驶汽车的事故率现在大大低于涉及人类驾驶员的事故率。",
+      "audio": "data/audio/articles/2025_tec_06_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "autonomous",
+          "phonetic": "/ɔːˈtɒnəməs/",
+          "pos": "adj.",
+          "definition": "Acting independently or having the freedom to do so. 自主的，自动的。",
+          "audio": "data/audio/vocab/autonomous.mp3"
+        },
+        {
+          "word": "deployment",
+          "phonetic": "/dɪˈplɔɪmənt/",
+          "pos": "n.",
+          "definition": "The movement of resources into position for action. 部署，配置。",
+          "audio": "data/audio/vocab/deployment.mp3"
+        },
+        {
+          "word": "substantially",
+          "phonetic": "/səbˈstænʃəli/",
+          "pos": "adv.",
+          "definition": "To a great or significant extent. 大大地，实质上。",
+          "audio": "data/audio/vocab/substantially.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The economic implications of autonomous transportation are profound. Traditional taxi and trucking industries face existential challenges as automated alternatives prove more cost-effective. Simultaneously, new employment opportunities have emerged in vehicle monitoring, fleet management, and maintenance of autonomous systems.",
+      "translation": "自动驾驶交通的经济影响是深远的。传统的出租车和卡车运输行业面临生存挑战，因为自动化替代方案被证明更具成本效益。与此同时，车辆监控、车队管理和自动驾驶系统维护方面出现了新的就业机会。",
+      "audio": "data/audio/articles/2025_tec_06_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "existential",
+          "phonetic": "/ˌeɡzɪˈstenʃl/",
+          "pos": "adj.",
+          "definition": "Relating to existence; threatening the very existence of something. 存在的，生存的。",
+          "audio": "data/audio/vocab/existential.mp3"
+        },
+        {
+          "word": "cost-effective",
+          "phonetic": "/kɒst ɪˈfektɪv/",
+          "pos": "adj.",
+          "definition": "Effective or productive in relation to its cost. 具有成本效益的。",
+          "audio": "data/audio/vocab/costeffective.mp3"
+        },
+        {
+          "word": "fleet",
+          "phonetic": "/fliːt/",
+          "pos": "n.",
+          "definition": "A group of vehicles operating together. 车队，船队。",
+          "audio": "data/audio/vocab/fleet.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Regulatory frameworks continue to evolve as governments balance innovation with safety concerns. Liability questions in accidents involving autonomous vehicles remain contentious, with ongoing debates about responsibility distribution among manufacturers, software developers, and vehicle owners. Insurance models are being restructured to accommodate this new transportation paradigm.",
+      "translation": "随着政府在创新与安全问题之间寻求平衡，监管框架继续演变。涉及自动驾驶汽车事故的责任问题仍然存在争议，关于制造商、软件开发商和车主之间责任分配的争论仍在继续。保险模式正在重组以适应这种新的交通范式。",
+      "audio": "data/audio/articles/2025_tec_06_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "liability",
+          "phonetic": "/ˌlaɪəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The state of being legally responsible for something. 责任，义务。",
+          "audio": "data/audio/vocab/liability.mp3"
+        },
+        {
+          "word": "contentious",
+          "phonetic": "/kənˈtenʃəs/",
+          "pos": "adj.",
+          "definition": "Causing or likely to cause disagreement. 有争议的。",
+          "audio": "data/audio/vocab/contentious.mp3"
+        },
+        {
+          "word": "paradigm",
+          "phonetic": "/ˈpærədaɪm/",
+          "pos": "n.",
+          "definition": "A typical example or pattern of something. 范式，模式。",
+          "audio": "data/audio/vocab/paradigm.mp3"
+        }
+      ]
+    }
+  ]
+}

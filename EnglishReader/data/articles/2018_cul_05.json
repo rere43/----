@@ -1,0 +1,95 @@
+{
+  "id": "2018_cul_05",
+  "year": "2018",
+  "category": "Culture",
+  "title": "MeToo Movement Transforms Workplace Culture",
+  "title_zh": "MeToo运动改变职场文化",
+  "source": "Time Magazine",
+  "chunks": [
+    {
+      "text": "The MeToo movement continued reshaping industries as more women came forward with allegations of sexual harassment and assault. High-profile figures in entertainment, media, and politics faced consequences for misconduct. The movement expanded globally, with women in countries from India to France sharing their experiences.",
+      "translation": "随着更多女性站出来指控性骚扰和性侵犯，MeToo运动继续重塑各行业。娱乐、媒体和政界的知名人物因不当行为而面临后果。这场运动在全球扩展，从印度到法国的女性都在分享她们的经历。",
+      "vocab": [
+        {
+          "word": "allegations",
+          "phonetic": "/ˌæləˈɡeɪʃnz/",
+          "pos": "n.",
+          "definition": "Claims that someone has done something wrong. 指控。",
+          "audio": "data/audio/vocab/allegations.mp3"
+        },
+        {
+          "word": "misconduct",
+          "phonetic": "/ˌmɪsˈkɒndʌkt/",
+          "pos": "n.",
+          "definition": "Unacceptable or improper behavior. 不当行为。",
+          "audio": "data/audio/vocab/misconduct.mp3"
+        },
+        {
+          "word": "consequences",
+          "phonetic": "/ˈkɒnsɪkwənsɪz/",
+          "pos": "n.",
+          "definition": "Results or effects of actions. 后果。",
+          "audio": "data/audio/vocab/consequences.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Companies implemented new policies and training programs to address workplace harassment. Human resources departments faced increased scrutiny of how they handled complaints. Some critics worried about due process while supporters argued that accountability was long overdue for behavior that had been tolerated for decades.",
+      "translation": "公司实施了新的政策和培训计划来解决职场骚扰问题。人力资源部门在处理投诉方面面临更严格的审查。一些批评者担心正当程序问题，而支持者则认为，对于几十年来一直被容忍的行为，问责早就应该进行了。",
+      "vocab": [
+        {
+          "word": "implemented",
+          "phonetic": "/ˈɪmplɪmentɪd/",
+          "pos": "v.",
+          "definition": "Put into effect. 实施。",
+          "audio": "data/audio/vocab/implemented.mp3"
+        },
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtɪni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "overdue",
+          "phonetic": "/ˌəʊvəˈdjuː/",
+          "pos": "adj.",
+          "definition": "Not having happened when expected. 早该发生的，迟到的。",
+          "audio": "data/audio/vocab/overdue.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "The cultural shift prompted broader conversations about power dynamics and gender equality in professional settings. Women increasingly demanded representation in leadership positions and equal pay. The movement demonstrated how social media could amplify voices and create pressure for institutional change.",
+      "translation": "这种文化转变引发了关于职业环境中权力动态和性别平等的更广泛讨论。女性越来越多地要求在领导职位上获得代表权和同工同酬。这场运动展示了社交媒体如何能够放大声音并为制度变革创造压力。",
+      "vocab": [
+        {
+          "word": "dynamics",
+          "phonetic": "/daɪˈnæmɪks/",
+          "pos": "n.",
+          "definition": "Forces that produce change or movement. 动态，动力。",
+          "audio": "data/audio/vocab/dynamics.mp3"
+        },
+        {
+          "word": "representation",
+          "phonetic": "/ˌreprɪzenˈteɪʃn/",
+          "pos": "n.",
+          "definition": "The presence of someone in a particular role. 代表，代表权。",
+          "audio": "data/audio/vocab/representation.mp3"
+        },
+        {
+          "word": "amplify",
+          "phonetic": "/ˈæmplɪfaɪ/",
+          "pos": "v.",
+          "definition": "Increase the strength or effect of. 放大，扩大。",
+          "audio": "data/audio/vocab/amplify.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_cul_05_full.mp3"
+}

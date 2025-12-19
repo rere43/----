@@ -1,0 +1,95 @@
+{
+  "id": "2024_cul_05",
+  "year": "2024",
+  "category": "Culture",
+  "title": "Social Media Platforms Face Reckoning",
+  "title_zh": "社交媒体平台面临清算",
+  "source": "The Atlantic",
+  "audio": "data/audio/articles/2024_cul_05_full.mp3",
+  "chunks": [
+    {
+      "text": "Major social media platforms faced unprecedented scrutiny in 2024 as concerns about their societal impact reached a critical mass. Governments worldwide implemented stricter regulations addressing misinformation, algorithmic transparency, and the protection of young users. These regulatory efforts reflected growing public awareness of how platform design choices influence behavior and mental health.",
+      "translation": "2024年，主要社交媒体平台面临前所未有的审查，因为对其社会影响的担忧达到了临界点。世界各国政府实施了更严格的法规，解决虚假信息、算法透明度和保护年轻用户的问题。这些监管努力反映了公众对平台设计选择如何影响行为和心理健康的日益认识。",
+      "audio": "data/audio/articles/2024_cul_05_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtəni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查，仔细检查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "misinformation",
+          "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "False or inaccurate information. 虚假信息，错误信息。",
+          "audio": "data/audio/vocab/misinformation.mp3"
+        },
+        {
+          "word": "algorithmic",
+          "phonetic": "/ˌælɡəˈrɪðmɪk/",
+          "pos": "adj.",
+          "definition": "Relating to algorithms or computational procedures. 算法的。",
+          "audio": "data/audio/vocab/algorithmic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Research documenting the negative effects of social media on adolescent mental health prompted legislative action in numerous countries. New laws restricted certain features for users under eighteen and required platforms to provide parents with greater oversight tools. The technology industry responded with a mixture of compliance and legal challenges to these restrictions.",
+      "translation": "记录社交媒体对青少年心理健康负面影响的研究促使许多国家采取立法行动。新法律限制了18岁以下用户的某些功能，并要求平台为家长提供更多监督工具。科技行业以合规和法律挑战的混合方式回应这些限制。",
+      "audio": "data/audio/articles/2024_cul_05_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "adolescent",
+          "phonetic": "/ˌædəˈlesnt/",
+          "pos": "adj.",
+          "definition": "Relating to the period of development between childhood and adulthood. 青少年的。",
+          "audio": "data/audio/vocab/adolescent.mp3"
+        },
+        {
+          "word": "oversight",
+          "phonetic": "/ˈəʊvəsaɪt/",
+          "pos": "n.",
+          "definition": "Watchful and responsible care; supervision. 监督，监管。",
+          "audio": "data/audio/vocab/oversight.mp3"
+        },
+        {
+          "word": "compliance",
+          "phonetic": "/kəmˈplaɪəns/",
+          "pos": "n.",
+          "definition": "The action of complying with a command or rule. 合规，遵从。",
+          "audio": "data/audio/vocab/compliance.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Alternative platforms emphasizing user privacy and chronological content feeds gained significant market share. This shift suggested that consumers were increasingly willing to abandon established networks in favor of services aligned with their values. The social media landscape appeared to be entering a new phase characterized by greater diversity and user empowerment.",
+      "translation": "强调用户隐私和按时间顺序排列内容的替代平台获得了显著的市场份额。这一转变表明，消费者越来越愿意放弃已建立的网络，转而使用与其价值观一致的服务。社交媒体格局似乎正在进入一个以更大多样性和用户赋权为特征的新阶段。",
+      "audio": "data/audio/articles/2024_cul_05_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "chronological",
+          "phonetic": "/ˌkrɒnəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Arranged in order of time of occurrence. 按时间顺序的。",
+          "audio": "data/audio/vocab/chronological.mp3"
+        },
+        {
+          "word": "empowerment",
+          "phonetic": "/ɪmˈpaʊəmənt/",
+          "pos": "n.",
+          "definition": "The process of becoming stronger and more confident. 赋权，授权。",
+          "audio": "data/audio/vocab/empowerment.mp3"
+        },
+        {
+          "word": "diversity",
+          "phonetic": "/daɪˈvɜːsəti/",
+          "pos": "n.",
+          "definition": "The state of being diverse; variety. 多样性。",
+          "audio": "data/audio/vocab/diversity.mp3"
+        }
+      ]
+    }
+  ]
+}

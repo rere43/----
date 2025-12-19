@@ -1,0 +1,95 @@
+{
+  "id": "2024_edu_03",
+  "year": "2024",
+  "category": "Education",
+  "title": "Hybrid Learning Becomes the New Normal",
+  "title_zh": "混合学习成为新常态",
+  "source": "Chronicle of Higher Education",
+  "audio": "data/audio/articles/2024_edu_03_full.mp3",
+  "chunks": [
+    {
+      "text": "Educational institutions worldwide have embraced hybrid learning models that combine in-person and online instruction. This approach, accelerated by the pandemic years, has proven to offer flexibility that benefits diverse student populations. Universities report that hybrid formats accommodate working professionals, international students, and those with caregiving responsibilities more effectively than traditional models.",
+      "translation": "全球教育机构已经接受了结合面对面和在线教学的混合学习模式。这种因疫情年份而加速的方法已被证明能够提供有利于多样化学生群体的灵活性。大学报告称，混合形式比传统模式更有效地适应在职专业人士、国际学生和有照顾责任的人。",
+      "audio": "data/audio/articles/2024_edu_03_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "hybrid",
+          "phonetic": "/ˈhaɪbrɪd/",
+          "pos": "adj.",
+          "definition": "Combining two different elements. 混合的，杂交的。",
+          "audio": "data/audio/vocab/hybrid.mp3"
+        },
+        {
+          "word": "accommodate",
+          "phonetic": "/əˈkɒmədeɪt/",
+          "pos": "v.",
+          "definition": "Provide lodging or sufficient space for; fit in with. 容纳，适应。",
+          "audio": "data/audio/vocab/accommodate.mp3"
+        },
+        {
+          "word": "caregiving",
+          "phonetic": "/ˈkeəɡɪvɪŋ/",
+          "pos": "n.",
+          "definition": "The activity of looking after someone who needs help. 照顾，护理。",
+          "audio": "data/audio/vocab/caregiving.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, concerns about educational quality and student engagement persist. Research indicates that certain subjects and skill-based learning require hands-on interaction that virtual environments cannot fully replicate. Educators are developing innovative pedagogical approaches to maximize the benefits of both modalities while minimizing their respective limitations.",
+      "translation": "然而，对教育质量和学生参与度的担忧仍然存在。研究表明，某些学科和基于技能的学习需要虚拟环境无法完全复制的实践互动。教育工作者正在开发创新的教学方法，以最大化两种模式的优势，同时最小化各自的局限性。",
+      "audio": "data/audio/articles/2024_edu_03_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "engagement",
+          "phonetic": "/ɪnˈɡeɪdʒmənt/",
+          "pos": "n.",
+          "definition": "The state of being involved or committed. 参与，投入。",
+          "audio": "data/audio/vocab/engagement.mp3"
+        },
+        {
+          "word": "pedagogical",
+          "phonetic": "/ˌpedəˈɡɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching methods. 教学法的，教育学的。",
+          "audio": "data/audio/vocab/pedagogical.mp3"
+        },
+        {
+          "word": "modalities",
+          "phonetic": "/məʊˈdælətiz/",
+          "pos": "n.",
+          "definition": "Particular modes or forms of something. 模式，形式。",
+          "audio": "data/audio/vocab/modalities.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The shift to hybrid learning has also prompted significant investment in educational technology infrastructure. Institutions are upgrading their digital platforms, training faculty in online instruction techniques, and redesigning physical spaces to support seamless transitions between virtual and in-person learning. These investments are reshaping the fundamental architecture of educational delivery.",
+      "translation": "向混合学习的转变也促使了对教育技术基础设施的大量投资。机构正在升级其数字平台，培训教师在线教学技术，并重新设计物理空间以支持虚拟和面对面学习之间的无缝过渡。这些投资正在重塑教育提供的基本架构。",
+      "audio": "data/audio/articles/2024_edu_03_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə/",
+          "pos": "n.",
+          "definition": "The basic physical and organizational structures needed for operation. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        },
+        {
+          "word": "seamless",
+          "phonetic": "/ˈsiːmləs/",
+          "pos": "adj.",
+          "definition": "Smooth and continuous, with no apparent gaps. 无缝的，流畅的。",
+          "audio": "data/audio/vocab/seamless.mp3"
+        },
+        {
+          "word": "architecture",
+          "phonetic": "/ˈɑːkɪtektʃə/",
+          "pos": "n.",
+          "definition": "The complex structure of something. 架构，结构。",
+          "audio": "data/audio/vocab/architecture.mp3"
+        }
+      ]
+    }
+  ]
+}

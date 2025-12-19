@@ -1,0 +1,95 @@
+{
+  "id": "2023_env_04",
+  "year": "2023",
+  "category": "Environment",
+  "title": "Record Heat Waves Sweep the Globe",
+  "title_zh": "创纪录热浪席卷全球",
+  "source": "Nature",
+  "audio": "data/audio/articles/2023_env_04_full.mp3",
+  "chunks": [
+    {
+      "text": "The summer of 2023 shattered temperature records across multiple continents, with scientists confirming it as the hottest period in recorded human history. Extreme heat events caused thousands of deaths, particularly among elderly and vulnerable populations. Wildfires fueled by drought conditions devastated forests in Canada, Greece, and Hawaii.",
+      "translation": "2023年夏天打破了多个大陆的温度记录，科学家确认这是有记录的人类历史上最热的时期。极端高温事件导致数千人死亡，尤其是老年人和弱势群体。干旱条件助长的野火摧毁了加拿大、希腊和夏威夷的森林。",
+      "audio": "data/audio/articles/2023_env_04_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "shattered",
+          "phonetic": "/ˈʃætəd/",
+          "pos": "v.",
+          "definition": "Broke into pieces; destroyed completely. 打破，粉碎。",
+          "audio": "data/audio/vocab/shattered.mp3"
+        },
+        {
+          "word": "vulnerable",
+          "phonetic": "/ˈvʌlnərəbl/",
+          "pos": "adj.",
+          "definition": "Susceptible to physical or emotional harm. 脆弱的，易受伤害的。",
+          "audio": "data/audio/vocab/vulnerable.mp3"
+        },
+        {
+          "word": "drought",
+          "phonetic": "/draʊt/",
+          "pos": "n.",
+          "definition": "A prolonged period of abnormally low rainfall. 干旱。",
+          "audio": "data/audio/vocab/drought.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Ocean temperatures reached unprecedented levels, contributing to coral bleaching events and marine ecosystem disruption. Scientists warned that warming seas threaten fisheries that billions of people depend upon for food security. The acceleration of ice sheet melting in Greenland and Antarctica raised concerns about accelerating sea level rise.",
+      "translation": "海洋温度达到前所未有的水平，导致珊瑚白化事件和海洋生态系统破坏。科学家警告说，海洋变暖威胁着数十亿人赖以维持粮食安全的渔业。格陵兰和南极洲冰盖融化的加速引发了对海平面加速上升的担忧。",
+      "audio": "data/audio/articles/2023_env_04_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "bleaching",
+          "phonetic": "/ˈbliːtʃɪŋ/",
+          "pos": "n.",
+          "definition": "The process of becoming white or pale. 白化，漂白。",
+          "audio": "data/audio/vocab/bleaching.mp3"
+        },
+        {
+          "word": "ecosystem",
+          "phonetic": "/ˈiːkəʊsɪstəm/",
+          "pos": "n.",
+          "definition": "A biological community of interacting organisms. 生态系统。",
+          "audio": "data/audio/vocab/ecosystem.mp3"
+        },
+        {
+          "word": "acceleration",
+          "phonetic": "/əkˌseləˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Increase in the rate or speed of something. 加速。",
+          "audio": "data/audio/vocab/acceleration.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The extreme weather events strengthened calls for more ambitious climate action. Renewable energy deployment continued to accelerate, with solar and wind power reaching record installation levels. However, experts emphasized that current efforts remain insufficient to limit warming to the targets established in the Paris Agreement.",
+      "translation": "极端天气事件加强了对更雄心勃勃的气候行动的呼吁。可再生能源部署继续加速，太阳能和风能达到创纪录的安装水平。然而，专家强调，目前的努力仍不足以将升温限制在《巴黎协定》确定的目标范围内。",
+      "audio": "data/audio/articles/2023_env_04_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "ambitious",
+          "phonetic": "/æmˈbɪʃəs/",
+          "pos": "adj.",
+          "definition": "Having a strong desire for success or achievement. 雄心勃勃的，有抱负的。",
+          "audio": "data/audio/vocab/ambitious.mp3"
+        },
+        {
+          "word": "deployment",
+          "phonetic": "/dɪˈplɔɪmənt/",
+          "pos": "n.",
+          "definition": "The action of bringing into effective use. 部署，配置。",
+          "audio": "data/audio/vocab/deployment.mp3"
+        },
+        {
+          "word": "insufficient",
+          "phonetic": "/ˌɪnsəˈfɪʃnt/",
+          "pos": "adj.",
+          "definition": "Not enough; inadequate. 不足的，不够的。",
+          "audio": "data/audio/vocab/insufficient.mp3"
+        }
+      ]
+    }
+  ]
+}

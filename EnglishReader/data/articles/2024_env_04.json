@@ -1,0 +1,95 @@
+{
+  "id": "2024_env_04",
+  "year": "2024",
+  "category": "Environment",
+  "title": "Extreme Weather Events Intensify Globally",
+  "title_zh": "极端天气事件在全球加剧",
+  "source": "Scientific American",
+  "audio": "data/audio/articles/2024_env_04_full.mp3",
+  "chunks": [
+    {
+      "text": "The year 2024 brought unprecedented extreme weather events across every continent, reinforcing scientific warnings about accelerating climate change. Record-breaking heatwaves devastated agricultural regions, while catastrophic flooding displaced millions in vulnerable coastal areas. These disasters underscored the urgent need for both mitigation efforts and adaptation strategies.",
+      "translation": "2024年在各大洲带来了前所未有的极端天气事件，强化了关于气候变化加速的科学警告。破纪录的热浪摧毁了农业地区，而灾难性的洪水使脆弱沿海地区的数百万人流离失所。这些灾难凸显了减缓努力和适应策略的迫切需要。",
+      "audio": "data/audio/articles/2024_env_04_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "devastated",
+          "phonetic": "/ˈdevəsteɪtɪd/",
+          "pos": "v.",
+          "definition": "Destroyed or ruined completely. 摧毁，毁坏。",
+          "audio": "data/audio/vocab/devastated.mp3"
+        },
+        {
+          "word": "displaced",
+          "phonetic": "/dɪsˈpleɪst/",
+          "pos": "v.",
+          "definition": "Forced to leave one's home. 使流离失所。",
+          "audio": "data/audio/vocab/displaced.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Insurance companies reported record payouts for climate-related damages, prompting some to withdraw coverage from high-risk regions entirely. This retreat of private insurance has created significant challenges for homeowners and businesses in affected areas, forcing governments to consider expanded public insurance programs or managed retreat from vulnerable locations.",
+      "translation": "保险公司报告了气候相关损害的创纪录赔付，促使一些公司完全撤出高风险地区的保险覆盖。私人保险的撤退给受影响地区的房主和企业带来了重大挑战，迫使政府考虑扩大公共保险计划或从脆弱地区有管理地撤退。",
+      "audio": "data/audio/articles/2024_env_04_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "payouts",
+          "phonetic": "/ˈpeɪaʊts/",
+          "pos": "n.",
+          "definition": "Large amounts of money paid to someone. 赔付，支出。",
+          "audio": "data/audio/vocab/payouts.mp3"
+        },
+        {
+          "word": "retreat",
+          "phonetic": "/rɪˈtriːt/",
+          "pos": "n.",
+          "definition": "The act of moving back or withdrawing. 撤退，退出。",
+          "audio": "data/audio/vocab/retreat.mp3"
+        },
+        {
+          "word": "vulnerable",
+          "phonetic": "/ˈvʌlnərəbl/",
+          "pos": "adj.",
+          "definition": "Susceptible to physical or emotional harm. 脆弱的，易受伤害的。",
+          "audio": "data/audio/vocab/vulnerable.mp3"
+        }
+      ]
+    },
+    {
+      "text": "International climate negotiations gained renewed urgency as the tangible impacts of global warming became impossible to ignore. Developing nations demanded increased financial support from wealthy countries to address climate impacts they did little to cause. The principle of climate justice emerged as a central theme in diplomatic discussions about equitable burden-sharing.",
+      "translation": "随着全球变暖的切实影响变得无法忽视，国际气候谈判获得了新的紧迫性。发展中国家要求富裕国家增加财政支持，以应对他们几乎没有造成的气候影响。气候正义原则成为关于公平分担负担的外交讨论的核心主题。",
+      "audio": "data/audio/articles/2024_env_04_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "tangible",
+          "phonetic": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "definition": "Clear and definite; real. 切实的，有形的。",
+          "audio": "data/audio/vocab/tangible.mp3"
+        },
+        {
+          "word": "diplomatic",
+          "phonetic": "/ˌdɪpləˈmætɪk/",
+          "pos": "adj.",
+          "definition": "Relating to diplomacy or international relations. 外交的。",
+          "audio": "data/audio/vocab/diplomatic.mp3"
+        },
+        {
+          "word": "equitable",
+          "phonetic": "/ˈekwɪtəbl/",
+          "pos": "adj.",
+          "definition": "Fair and impartial. 公平的，公正的。",
+          "audio": "data/audio/vocab/equitable.mp3"
+        }
+      ]
+    }
+  ]
+}

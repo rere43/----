@@ -1,0 +1,95 @@
+{
+  "id": "2021_env_04",
+  "year": "2021",
+  "category": "Environment",
+  "title": "COP26 Sets New Climate Ambitions",
+  "title_zh": "COP26设定新的气候目标",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "The COP26 climate summit in Glasgow brought together world leaders to strengthen commitments under the Paris Agreement. Nations pledged to phase down coal use and end deforestation by 2030. The conference produced the Glasgow Climate Pact, which for the first time explicitly addressed fossil fuel reduction.",
+      "translation": "在格拉斯哥举行的COP26气候峰会汇集了世界各国领导人，以加强《巴黎协定》下的承诺。各国承诺逐步减少煤炭使用并在2030年前结束森林砍伐。会议产生了《格拉斯哥气候公约》，首次明确提出了减少化石燃料的问题。",
+      "vocab": [
+        {
+          "word": "pledged",
+          "phonetic": "/pledʒd/",
+          "pos": "v.",
+          "definition": "Made a formal promise or commitment. 承诺，保证。",
+          "audio": "data/audio/vocab/pledged.mp3"
+        },
+        {
+          "word": "deforestation",
+          "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+          "pos": "n.",
+          "definition": "The clearing of forests. 森林砍伐。",
+          "audio": "data/audio/vocab/deforestation.mp3"
+        },
+        {
+          "word": "explicitly",
+          "phonetic": "/ɪkˈsplɪsɪtli/",
+          "pos": "adv.",
+          "definition": "In a clear and detailed manner. 明确地。",
+          "audio": "data/audio/vocab/explicitly.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "Extreme weather events throughout 2021 underscored the urgency of climate action. Devastating floods struck Germany and China, while unprecedented heat waves scorched North America. Scientists attributed these disasters to climate change with increasing confidence, warning that such events would become more frequent.",
+      "translation": "2021年全年的极端天气事件凸显了气候行动的紧迫性。毁灭性的洪水袭击了德国和中国，而前所未有的热浪炙烤着北美。科学家们越来越有信心地将这些灾难归因于气候变化，并警告此类事件将变得更加频繁。",
+      "vocab": [
+        {
+          "word": "underscored",
+          "phonetic": "/ˌʌndəˈskɔːd/",
+          "pos": "v.",
+          "definition": "Emphasized or highlighted. 强调，凸显。",
+          "audio": "data/audio/vocab/underscored.mp3"
+        },
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "attributed",
+          "phonetic": "/əˈtrɪbjuːtɪd/",
+          "pos": "v.",
+          "definition": "Regarded as caused by. 归因于。",
+          "audio": "data/audio/vocab/attributed.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Private sector climate commitments multiplied as corporations faced pressure from investors and consumers. Major companies announced net-zero targets and sustainable supply chain initiatives. However, critics warned that many pledges lacked concrete implementation plans and accountability mechanisms.",
+      "translation": "随着企业面临来自投资者和消费者的压力，私营部门的气候承诺成倍增加。大型公司宣布了净零目标和可持续供应链倡议。然而，批评者警告说，许多承诺缺乏具体的实施计划和问责机制。",
+      "vocab": [
+        {
+          "word": "multiplied",
+          "phonetic": "/ˈmʌltɪplaɪd/",
+          "pos": "v.",
+          "definition": "Increased greatly in number. 成倍增加。",
+          "audio": "data/audio/vocab/multiplied.mp3"
+        },
+        {
+          "word": "sustainable",
+          "phonetic": "/səˈsteɪnəbl/",
+          "pos": "adj.",
+          "definition": "Able to be maintained without depleting resources. 可持续的。",
+          "audio": "data/audio/vocab/sustainable.mp3"
+        },
+        {
+          "word": "accountability",
+          "phonetic": "/əˌkaʊntəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The obligation to accept responsibility. 问责制，责任。",
+          "audio": "data/audio/vocab/accountability.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_env_04_full.mp3"
+}

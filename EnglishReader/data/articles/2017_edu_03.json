@@ -1,0 +1,95 @@
+{
+  "id": "2017_edu_03",
+  "year": "2017",
+  "category": "Education",
+  "title": "Student Debt Crisis Deepens",
+  "title_zh": "学生债务危机加深",
+  "source": "Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "Student loan debt in the United States surpassed $1.4 trillion, becoming the second-largest category of consumer debt after mortgages. Graduates struggled to repay loans while facing stagnant wages and limited job prospects in their fields. The burden delayed major life decisions including home purchases, marriage, and starting families.",
+      "translation": "美国学生贷款债务超过1.4万亿美元，成为仅次于抵押贷款的第二大消费债务类别。毕业生在面临工资停滞和所在领域就业前景有限的情况下努力偿还贷款。这一负担推迟了包括购房、结婚和组建家庭在内的重大人生决定。",
+      "vocab": [
+        {
+          "word": "surpassed",
+          "phonetic": "/səˈpɑːst/",
+          "pos": "v.",
+          "definition": "Exceeded or went beyond. 超过。",
+          "audio": "data/audio/vocab/surpassed.mp3"
+        },
+        {
+          "word": "stagnant",
+          "phonetic": "/ˈstæɡnənt/",
+          "pos": "adj.",
+          "definition": "Not growing or developing. 停滞的。",
+          "audio": "data/audio/vocab/stagnant.mp3"
+        },
+        {
+          "word": "prospects",
+          "phonetic": "/ˈprɒspekts/",
+          "pos": "n.",
+          "definition": "Chances or possibilities for success. 前景。",
+          "audio": "data/audio/vocab/prospects.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "For-profit colleges faced increased scrutiny after investigations revealed predatory recruiting practices and poor student outcomes. Several large chains closed or faced legal action, leaving students with debt but no degrees. Regulators debated how to protect students while preserving access to higher education.",
+      "translation": "在调查揭露了掠夺性招生做法和糟糕的学生成果后，营利性大学面临更严格的审查。几家大型连锁学校关闭或面临法律诉讼，使学生背负债务却没有学位。监管机构讨论如何在保护学生的同时保持高等教育的可及性。",
+      "vocab": [
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtɪni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "predatory",
+          "phonetic": "/ˈpredətəri/",
+          "pos": "adj.",
+          "definition": "Exploiting others for personal gain. 掠夺性的。",
+          "audio": "data/audio/vocab/predatory.mp3"
+        },
+        {
+          "word": "preserving",
+          "phonetic": "/prɪˈzɜːvɪŋ/",
+          "pos": "v.",
+          "definition": "Maintaining or keeping intact. 保持，维护。",
+          "audio": "data/audio/vocab/preserving.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Alternative credentials and online learning platforms gained popularity as students sought more affordable paths to employment. Coding bootcamps and professional certifications offered faster routes to in-demand skills. Universities began experimenting with competency-based programs and income-share agreements to address affordability concerns.",
+      "translation": "随着学生寻求更实惠的就业途径，替代证书和在线学习平台越来越受欢迎。编程训练营和专业认证提供了获得热门技能的更快途径。大学开始尝试基于能力的项目和收入分成协议，以解决负担能力问题。",
+      "vocab": [
+        {
+          "word": "credentials",
+          "phonetic": "/krɪˈdenʃlz/",
+          "pos": "n.",
+          "definition": "Qualifications or achievements. 证书，资质。",
+          "audio": "data/audio/vocab/credentials.mp3"
+        },
+        {
+          "word": "competency-based",
+          "phonetic": "/ˈkɒmpɪtənsi beɪst/",
+          "pos": "adj.",
+          "definition": "Based on demonstrated skills rather than time. 基于能力的。",
+          "audio": "data/audio/vocab/competencybased.mp3"
+        },
+        {
+          "word": "affordability",
+          "phonetic": "/əˌfɔːdəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The state of being reasonably priced. 负担能力。",
+          "audio": "data/audio/vocab/affordability.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2017_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2017_edu_03_full.mp3"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2018_eco_01",
+  "year": "2018",
+  "category": "Economy",
+  "title": "Trade Tensions Reshape Global Commerce",
+  "title_zh": "贸易紧张局势重塑全球商业",
+  "source": "Financial Times",
+  "chunks": [
+    {
+      "text": "The United States initiated a trade war by imposing tariffs on steel, aluminum, and Chinese goods worth hundreds of billions of dollars. Trading partners retaliated with their own tariffs on American products. The escalating conflict disrupted supply chains and created uncertainty for businesses planning long-term investments.",
+      "translation": "美国通过对钢铁、铝和价值数千亿美元的中国商品征收关税发起了贸易战。贸易伙伴以对美国产品征收关税作为报复。不断升级的冲突扰乱了供应链，并为计划长期投资的企业带来了不确定性。",
+      "vocab": [
+        {
+          "word": "initiated",
+          "phonetic": "/ɪˈnɪʃieɪtɪd/",
+          "pos": "v.",
+          "definition": "Started or began. 发起，开始。",
+          "audio": "data/audio/vocab/initiated.mp3"
+        },
+        {
+          "word": "retaliated",
+          "phonetic": "/rɪˈtælieɪtɪd/",
+          "pos": "v.",
+          "definition": "Made an attack in return. 报复。",
+          "audio": "data/audio/vocab/retaliated.mp3"
+        },
+        {
+          "word": "uncertainty",
+          "phonetic": "/ʌnˈsɜːtnti/",
+          "pos": "n.",
+          "definition": "The state of being unsure. 不确定性。",
+          "audio": "data/audio/vocab/uncertainty.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "Emerging markets experienced significant currency depreciation as investors fled to safer assets. Argentina and Turkey faced economic crises requiring emergency measures. Rising interest rates in the United States attracted capital flows away from developing economies, exposing vulnerabilities in countries with high dollar-denominated debt.",
+      "translation": "随着投资者逃向更安全的资产，新兴市场经历了显著的货币贬值。阿根廷和土耳其面临需要紧急措施的经济危机。美国利率上升吸引资本从发展中经济体流出，暴露了高美元计价债务国家的脆弱性。",
+      "vocab": [
+        {
+          "word": "depreciation",
+          "phonetic": "/dɪˌpriːʃiˈeɪʃn/",
+          "pos": "n.",
+          "definition": "A decrease in value. 贬值。",
+          "audio": "data/audio/vocab/depreciation.mp3"
+        },
+        {
+          "word": "vulnerabilities",
+          "phonetic": "/ˌvʌlnərəˈbɪlətiz/",
+          "pos": "n.",
+          "definition": "Weaknesses that can be exploited. 脆弱性。",
+          "audio": "data/audio/vocab/vulnerabilities.mp3"
+        },
+        {
+          "word": "denominated",
+          "phonetic": "/dɪˈnɒmɪneɪtɪd/",
+          "pos": "adj.",
+          "definition": "Expressed in a particular currency. 以...计价的。",
+          "audio": "data/audio/vocab/denominated.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "Despite trade tensions, the global economy continued expanding, though at a slower pace than previous years. Technology companies drove stock market gains, with several reaching trillion-dollar valuations. Economists warned that the long expansion might be approaching its end as central banks began normalizing monetary policy.",
+      "translation": "尽管存在贸易紧张局势，全球经济继续扩张，尽管速度比前几年慢。科技公司推动了股市上涨，其中几家达到了万亿美元的估值。经济学家警告说，随着央行开始正常化货币政策，长期扩张可能即将结束。",
+      "vocab": [
+        {
+          "word": "valuations",
+          "phonetic": "/ˌvæljuˈeɪʃnz/",
+          "pos": "n.",
+          "definition": "Assessments of worth or value. 估值。",
+          "audio": "data/audio/vocab/valuations.mp3"
+        },
+        {
+          "word": "expansion",
+          "phonetic": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "definition": "The action of becoming larger or more extensive. 扩张。",
+          "audio": "data/audio/vocab/expansion.mp3"
+        },
+        {
+          "word": "normalizing",
+          "phonetic": "/ˈnɔːməlaɪzɪŋ/",
+          "pos": "v.",
+          "definition": "Returning to a normal state. 正常化。",
+          "audio": "data/audio/vocab/normalizing.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_eco_01_full.mp3"
+}

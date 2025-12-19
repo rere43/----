@@ -1,0 +1,95 @@
+{
+  "id": "2023_tec_06",
+  "year": "2023",
+  "category": "Technology",
+  "title": "Electric Vehicle Adoption Accelerates",
+  "title_zh": "电动汽车普及加速",
+  "source": "The Verge",
+  "audio": "data/audio/articles/2023_tec_06_full.mp3",
+  "chunks": [
+    {
+      "text": "Electric vehicle sales reached new milestones in 2023 as automakers expanded their offerings and charging infrastructure improved. Battery technology advances reduced costs while increasing range, making EVs more practical for mainstream consumers. Government incentives and stricter emissions regulations further accelerated the transition away from internal combustion engines.",
+      "translation": "2023年，随着汽车制造商扩大产品线和充电基础设施的改善，电动汽车销量达到了新的里程碑。电池技术的进步降低了成本同时增加了续航里程，使电动汽车对主流消费者更加实用。政府激励措施和更严格的排放法规进一步加速了从内燃机的转型。",
+      "audio": "data/audio/articles/2023_tec_06_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "milestones",
+          "phonetic": "/ˈmaɪlstəʊnz/",
+          "pos": "n.",
+          "definition": "Significant stages or events in development. 里程碑，重要事件。",
+          "audio": "data/audio/vocab/milestones.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə/",
+          "pos": "n.",
+          "definition": "Basic physical structures needed for operation. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        },
+        {
+          "word": "combustion",
+          "phonetic": "/kəmˈbʌstʃən/",
+          "pos": "n.",
+          "definition": "The process of burning something. 燃烧。",
+          "audio": "data/audio/vocab/combustion.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Competition in the EV market intensified as traditional automakers challenged Tesla's dominance. Chinese manufacturers emerged as formidable competitors, offering feature-rich vehicles at competitive prices. This increased competition benefited consumers through lower prices and accelerated innovation across the industry.",
+      "translation": "随着传统汽车制造商挑战特斯拉的主导地位，电动汽车市场的竞争加剧。中国制造商成为强大的竞争对手，以有竞争力的价格提供功能丰富的车辆。这种竞争加剧通过降低价格和加速整个行业的创新使消费者受益。",
+      "audio": "data/audio/articles/2023_tec_06_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "dominance",
+          "phonetic": "/ˈdɒmɪnəns/",
+          "pos": "n.",
+          "definition": "Power and influence over others. 主导地位，支配。",
+          "audio": "data/audio/vocab/dominance.mp3"
+        },
+        {
+          "word": "formidable",
+          "phonetic": "/ˈfɔːmɪdəbl/",
+          "pos": "adj.",
+          "definition": "Inspiring fear or respect through being powerful. 强大的，令人敬畏的。",
+          "audio": "data/audio/vocab/formidable.mp3"
+        },
+        {
+          "word": "innovation",
+          "phonetic": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "definition": "The introduction of new ideas or methods. 创新。",
+          "audio": "data/audio/vocab/innovation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Concerns about supply chain vulnerabilities for critical battery materials prompted efforts to diversify sourcing and develop alternative chemistries. Lithium, cobalt, and rare earth elements remained essential components, with their extraction concentrated in a limited number of countries. Recycling programs and research into solid-state batteries offered potential solutions to these resource constraints.",
+      "translation": "对关键电池材料供应链脆弱性的担忧促使人们努力实现采购多元化和开发替代化学成分。锂、钴和稀土元素仍然是必不可少的组件，其开采集中在少数几个国家。回收计划和固态电池研究为这些资源限制提供了潜在的解决方案。",
+      "audio": "data/audio/articles/2023_tec_06_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "vulnerabilities",
+          "phonetic": "/ˌvʌlnərəˈbɪlətiz/",
+          "pos": "n.",
+          "definition": "Weaknesses that can be exploited. 脆弱性，漏洞。",
+          "audio": "data/audio/vocab/vulnerabilities.mp3"
+        },
+        {
+          "word": "diversify",
+          "phonetic": "/daɪˈvɜːsɪfaɪ/",
+          "pos": "v.",
+          "definition": "Make or become more varied. 多样化，分散。",
+          "audio": "data/audio/vocab/diversify.mp3"
+        },
+        {
+          "word": "constraints",
+          "phonetic": "/kənˈstreɪnts/",
+          "pos": "n.",
+          "definition": "Limitations or restrictions. 限制，约束。",
+          "audio": "data/audio/vocab/constraints.mp3"
+        }
+      ]
+    }
+  ]
+}

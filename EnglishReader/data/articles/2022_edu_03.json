@@ -1,0 +1,95 @@
+{
+  "id": "2022_edu_03",
+  "year": "2022",
+  "category": "Education",
+  "title": "Schools Return to Normal After Pandemic",
+  "title_zh": "学校在疫情后恢复正常",
+  "source": "Education Week",
+  "audio": "data/audio/articles/2022_edu_03_full.mp3",
+  "chunks": [
+    {
+      "text": "Schools worldwide largely returned to in-person instruction in 2022 after two years of pandemic disruptions. Students and teachers adapted to classroom environments again, though the transition revealed significant learning gaps that had accumulated during remote schooling. Educators faced the challenge of addressing these deficits while maintaining normal curriculum progression.",
+      "translation": "2022年，经过两年的疫情干扰后，世界各地的学校基本恢复了面对面教学。学生和教师再次适应课堂环境，尽管这一过渡揭示了远程教学期间累积的显著学习差距。教育工作者面临着在保持正常课程进度的同时解决这些不足的挑战。",
+      "audio": "data/audio/articles/2022_edu_03_chunk_0.mp3",
+      "vocab": [
+        {
+          "word": "instruction",
+          "phonetic": "/ɪnˈstrʌkʃn/",
+          "pos": "n.",
+          "definition": "The action of teaching. 教学，指导。",
+          "audio": "data/audio/vocab/instruction.mp3"
+        },
+        {
+          "word": "accumulated",
+          "phonetic": "/əˈkjuːmjəleɪtɪd/",
+          "pos": "v.",
+          "definition": "Gathered or acquired over time. 累积，积累。",
+          "audio": "data/audio/vocab/accumulated.mp3"
+        },
+        {
+          "word": "deficits",
+          "phonetic": "/ˈdefɪsɪts/",
+          "pos": "n.",
+          "definition": "Amounts by which something falls short. 不足，缺陷。",
+          "audio": "data/audio/vocab/deficits.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Mental health concerns among students emerged as a critical issue requiring immediate attention. Rates of anxiety, depression, and behavioral problems increased substantially compared to pre-pandemic levels. Schools expanded counseling services and implemented social-emotional learning programs to support student wellbeing alongside academic recovery.",
+      "translation": "学生心理健康问题成为需要立即关注的关键问题。与疫情前水平相比，焦虑、抑郁和行为问题的发生率大幅增加。学校扩大了咨询服务并实施了社会情感学习计划，以在学业恢复的同时支持学生的身心健康。",
+      "audio": "data/audio/articles/2022_edu_03_chunk_1.mp3",
+      "vocab": [
+        {
+          "word": "anxiety",
+          "phonetic": "/æŋˈzaɪəti/",
+          "pos": "n.",
+          "definition": "A feeling of worry or unease. 焦虑，忧虑。",
+          "audio": "data/audio/vocab/anxiety.mp3"
+        },
+        {
+          "word": "substantially",
+          "phonetic": "/səbˈstænʃəli/",
+          "pos": "adv.",
+          "definition": "To a great extent; considerably. 大幅地，相当地。",
+          "audio": "data/audio/vocab/substantially.mp3"
+        },
+        {
+          "word": "wellbeing",
+          "phonetic": "/ˌwelˈbiːɪŋ/",
+          "pos": "n.",
+          "definition": "The state of being comfortable and healthy. 身心健康，幸福。",
+          "audio": "data/audio/vocab/wellbeing.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The pandemic experience accelerated adoption of educational technology that persisted even after returning to classrooms. Digital tools for assignment submission, communication, and supplementary learning became standard features of instruction. However, debates continued about appropriate screen time and the role of technology in childhood development.",
+      "translation": "疫情经历加速了教育技术的采用，即使在返回课堂后仍然持续。用于作业提交、沟通和补充学习的数字工具成为教学的标准功能。然而，关于适当的屏幕时间和技术在儿童发展中的作用的辩论仍在继续。",
+      "audio": "data/audio/articles/2022_edu_03_chunk_2.mp3",
+      "vocab": [
+        {
+          "word": "accelerated",
+          "phonetic": "/əkˈseləreɪtɪd/",
+          "pos": "v.",
+          "definition": "Increased in rate or speed. 加速，加快。",
+          "audio": "data/audio/vocab/accelerated.mp3"
+        },
+        {
+          "word": "supplementary",
+          "phonetic": "/ˌsʌplɪˈmentri/",
+          "pos": "adj.",
+          "definition": "Completing or enhancing something. 补充的，附加的。",
+          "audio": "data/audio/vocab/supplementary.mp3"
+        },
+        {
+          "word": "appropriate",
+          "phonetic": "/əˈprəʊpriət/",
+          "pos": "adj.",
+          "definition": "Suitable or proper in the circumstances. 适当的，合适的。",
+          "audio": "data/audio/vocab/appropriate.mp3"
+        }
+      ]
+    }
+  ]
+}

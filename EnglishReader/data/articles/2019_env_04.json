@@ -1,0 +1,95 @@
+{
+  "id": "2019_env_04",
+  "year": "2019",
+  "category": "Environment",
+  "title": "Amazon Fires Alarm the World",
+  "title_zh": "亚马逊大火震惊世界",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "Record-breaking fires swept through the Amazon rainforest in 2019, destroying vast areas of the world's largest tropical forest. Satellite data revealed an alarming increase in deforestation driven by agricultural expansion and weakened environmental enforcement. The fires released massive amounts of carbon dioxide and threatened biodiversity.",
+      "translation": "2019年，创纪录的大火席卷亚马逊雨林，摧毁了世界上最大热带森林的大片区域。卫星数据显示，由于农业扩张和环境执法减弱，森林砍伐令人担忧地增加。大火释放了大量二氧化碳并威胁着生物多样性。",
+      "vocab": [
+        {
+          "word": "alarming",
+          "phonetic": "/əˈlɑːmɪŋ/",
+          "pos": "adj.",
+          "definition": "Causing worry or fear. 令人担忧的。",
+          "audio": "data/audio/vocab/alarming.mp3"
+        },
+        {
+          "word": "enforcement",
+          "phonetic": "/ɪnˈfɔːsmənt/",
+          "pos": "n.",
+          "definition": "The act of compelling compliance with law. 执法。",
+          "audio": "data/audio/vocab/enforcement.mp3"
+        },
+        {
+          "word": "biodiversity",
+          "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "pos": "n.",
+          "definition": "The variety of life in an ecosystem. 生物多样性。",
+          "audio": "data/audio/vocab/biodiversity.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "International pressure mounted on Brazil's government to protect the rainforest. European leaders threatened to block a trade agreement unless deforestation was addressed. Indigenous communities, who serve as effective forest guardians, faced increasing violence and encroachment on their territories.",
+      "translation": "国际社会对巴西政府保护雨林的压力越来越大。欧洲领导人威胁说，除非解决森林砍伐问题，否则将阻止贸易协议。作为有效森林守护者的原住民社区面临着越来越多的暴力和领土侵占。",
+      "vocab": [
+        {
+          "word": "mounted",
+          "phonetic": "/ˈmaʊntɪd/",
+          "pos": "v.",
+          "definition": "Increased in intensity or amount. 增加，上升。",
+          "audio": "data/audio/vocab/mounted.mp3"
+        },
+        {
+          "word": "indigenous",
+          "phonetic": "/ɪnˈdɪdʒənəs/",
+          "pos": "adj.",
+          "definition": "Originating naturally in a place. 原住民的，土著的。",
+          "audio": "data/audio/vocab/indigenous.mp3"
+        },
+        {
+          "word": "encroachment",
+          "phonetic": "/ɪnˈkrəʊtʃmənt/",
+          "pos": "n.",
+          "definition": "Gradual intrusion on territory or rights. 侵占，侵犯。",
+          "audio": "data/audio/vocab/encroachment.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Scientists warned that continued destruction could push the Amazon past a tipping point, transforming it from carbon sink to carbon source. The rainforest plays a crucial role in regulating global climate and rainfall patterns. Environmental activists called for consumer boycotts of products linked to Amazon deforestation.",
+      "translation": "科学家警告说，持续的破坏可能会将亚马逊推向临界点，使其从碳汇转变为碳源。雨林在调节全球气候和降雨模式方面发挥着至关重要的作用。环保活动人士呼吁消费者抵制与亚马逊森林砍伐相关的产品。",
+      "vocab": [
+        {
+          "word": "tipping point",
+          "phonetic": "/ˈtɪpɪŋ pɔɪnt/",
+          "pos": "n.",
+          "definition": "The critical point leading to irreversible change. 临界点。",
+          "audio": "data/audio/vocab/tippingpoint.mp3"
+        },
+        {
+          "word": "regulating",
+          "phonetic": "/ˈreɡjuleɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Controlling or maintaining. 调节，调控。",
+          "audio": "data/audio/vocab/regulating.mp3"
+        },
+        {
+          "word": "boycotts",
+          "phonetic": "/ˈbɔɪkɒts/",
+          "pos": "n.",
+          "definition": "Refusals to buy or participate as protest. 抵制。",
+          "audio": "data/audio/vocab/boycotts.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2019_env_04_full.mp3"
+}

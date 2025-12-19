@@ -1,0 +1,95 @@
+{
+  "id": "2021_tec_06",
+  "year": "2021",
+  "category": "Technology",
+  "title": "Global Chip Shortage Disrupts Industries",
+  "title_zh": "全球芯片短缺扰乱各行业",
+  "source": "MIT Technology Review",
+  "chunks": [
+    {
+      "text": "A severe semiconductor shortage rippled through the global economy, forcing automakers to halt production lines and delaying consumer electronics shipments. The crisis exposed the fragility of concentrated chip manufacturing, with most advanced production located in Taiwan and South Korea.",
+      "translation": "严重的半导体短缺波及全球经济，迫使汽车制造商停止生产线，并延迟消费电子产品的发货。这场危机暴露了集中式芯片制造的脆弱性，大多数先进生产都位于台湾和韩国。",
+      "vocab": [
+        {
+          "word": "semiconductor",
+          "phonetic": "/ˌsemikənˈdʌktə/",
+          "pos": "n.",
+          "definition": "A material used in electronic chips. 半导体。",
+          "audio": "data/audio/vocab/semiconductor.mp3"
+        },
+        {
+          "word": "rippled",
+          "phonetic": "/ˈrɪpld/",
+          "pos": "v.",
+          "definition": "Spread through in waves. 波及，扩散。",
+          "audio": "data/audio/vocab/rippled.mp3"
+        },
+        {
+          "word": "fragility",
+          "phonetic": "/frəˈdʒɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being easily broken. 脆弱性。",
+          "audio": "data/audio/vocab/fragility.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "Governments recognized semiconductors as strategically vital and announced massive investments in domestic production. The United States, European Union, and China each committed tens of billions to build new fabrication facilities. These initiatives aimed to reduce dependence on Asian suppliers and secure supply chains.",
+      "translation": "各国政府认识到半导体具有战略重要性，并宣布对国内生产进行大规模投资。美国、欧盟和中国各自承诺投入数百亿美元建设新的制造设施。这些举措旨在减少对亚洲供应商的依赖并确保供应链安全。",
+      "vocab": [
+        {
+          "word": "strategically",
+          "phonetic": "/strəˈtiːdʒɪkli/",
+          "pos": "adv.",
+          "definition": "In a way relating to long-term planning. 战略性地。",
+          "audio": "data/audio/vocab/strategically.mp3"
+        },
+        {
+          "word": "fabrication",
+          "phonetic": "/ˌfæbrɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of manufacturing. 制造，加工。",
+          "audio": "data/audio/vocab/fabrication.mp3"
+        },
+        {
+          "word": "initiatives",
+          "phonetic": "/ɪˈnɪʃətɪvz/",
+          "pos": "n.",
+          "definition": "New plans or actions to solve problems. 倡议，举措。",
+          "audio": "data/audio/vocab/initiatives.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "The shortage accelerated innovation in chip design and manufacturing processes. Companies explored alternative architectures and more efficient production methods. Industry analysts predicted the crisis would reshape global technology supply chains for decades, with geopolitical considerations increasingly influencing business decisions.",
+      "translation": "短缺加速了芯片设计和制造工艺的创新。公司探索替代架构和更高效的生产方法。行业分析师预测，这场危机将在未来几十年重塑全球技术供应链，地缘政治考量将越来越多地影响商业决策。",
+      "vocab": [
+        {
+          "word": "architectures",
+          "phonetic": "/ˈɑːkɪtektʃəz/",
+          "pos": "n.",
+          "definition": "The design structures of systems. 架构，体系结构。",
+          "audio": "data/audio/vocab/architectures.mp3"
+        },
+        {
+          "word": "analysts",
+          "phonetic": "/ˈænəlɪsts/",
+          "pos": "n.",
+          "definition": "People who study and interpret data. 分析师。",
+          "audio": "data/audio/vocab/analysts.mp3"
+        },
+        {
+          "word": "geopolitical",
+          "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to politics among nations. 地缘政治的。",
+          "audio": "data/audio/vocab/geopolitical.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2021_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2021_tec_06_full.mp3"
+}

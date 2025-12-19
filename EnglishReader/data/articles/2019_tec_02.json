@@ -1,0 +1,95 @@
+{
+  "id": "2019_tec_02",
+  "year": "2019",
+  "category": "Technology",
+  "title": "Artificial Intelligence Advances Accelerate",
+  "title_zh": "人工智能进步加速",
+  "source": "MIT Technology Review",
+  "chunks": [
+    {
+      "text": "Artificial intelligence achieved remarkable milestones in 2019, with systems demonstrating superhuman performance in complex games and language tasks. OpenAI's GPT-2 language model generated coherent text that raised concerns about potential misuse for disinformation. DeepMind's AlphaStar defeated professional players in the strategy game StarCraft II.",
+      "translation": "人工智能在2019年取得了显著的里程碑，系统在复杂游戏和语言任务中展示了超人的表现。OpenAI的GPT-2语言模型生成了连贯的文本，引发了对虚假信息潜在滥用的担忧。DeepMind的AlphaStar在策略游戏《星际争霸II》中击败了职业选手。",
+      "vocab": [
+        {
+          "word": "milestones",
+          "phonetic": "/ˈmaɪlstəʊnz/",
+          "pos": "n.",
+          "definition": "Significant stages or events in development. 里程碑。",
+          "audio": "data/audio/vocab/milestones.mp3"
+        },
+        {
+          "word": "coherent",
+          "phonetic": "/kəʊˈhɪərənt/",
+          "pos": "adj.",
+          "definition": "Logical and consistent. 连贯的，一致的。",
+          "audio": "data/audio/vocab/coherent.mp3"
+        },
+        {
+          "word": "disinformation",
+          "phonetic": "/dɪsˌɪnfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "False information spread deliberately. 虚假信息。",
+          "audio": "data/audio/vocab/disinformation.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Companies deployed AI systems for hiring, lending, and criminal justice decisions, prompting debates about algorithmic bias and accountability. Studies revealed that facial recognition systems performed poorly on women and people with darker skin tones. Regulators began considering frameworks to ensure AI systems operated fairly and transparently.",
+      "translation": "公司将AI系统用于招聘、贷款和刑事司法决策，引发了关于算法偏见和问责制的辩论。研究表明，面部识别系统在女性和肤色较深的人群中表现不佳。监管机构开始考虑制定框架，以确保AI系统公平透明地运行。",
+      "vocab": [
+        {
+          "word": "algorithmic",
+          "phonetic": "/ˌælɡəˈrɪðmɪk/",
+          "pos": "adj.",
+          "definition": "Relating to computer algorithms. 算法的。",
+          "audio": "data/audio/vocab/algorithmic.mp3"
+        },
+        {
+          "word": "bias",
+          "phonetic": "/ˈbaɪəs/",
+          "pos": "n.",
+          "definition": "Prejudice or unfair treatment. 偏见，偏差。",
+          "audio": "data/audio/vocab/bias.mp3"
+        },
+        {
+          "word": "transparently",
+          "phonetic": "/trænsˈpærəntli/",
+          "pos": "adv.",
+          "definition": "In an open and honest manner. 透明地。",
+          "audio": "data/audio/vocab/transparently.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "The race to develop AI capabilities intensified among nations and corporations. China announced ambitious plans to become the world leader in artificial intelligence by 2030. Concerns grew about the technology's potential impact on employment, with automation threatening to displace workers across numerous industries.",
+      "translation": "各国和企业之间开发AI能力的竞赛加剧。中国宣布了到2030年成为人工智能世界领导者的雄心勃勃的计划。人们对该技术对就业的潜在影响越来越担忧，自动化威胁着众多行业的工人被取代。",
+      "vocab": [
+        {
+          "word": "ambitious",
+          "phonetic": "/æmˈbɪʃəs/",
+          "pos": "adj.",
+          "definition": "Having strong desire for success. 雄心勃勃的。",
+          "audio": "data/audio/vocab/ambitious.mp3"
+        },
+        {
+          "word": "automation",
+          "phonetic": "/ˌɔːtəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "Use of machines to do work automatically. 自动化。",
+          "audio": "data/audio/vocab/automation.mp3"
+        },
+        {
+          "word": "displace",
+          "phonetic": "/dɪsˈpleɪs/",
+          "pos": "v.",
+          "definition": "Force something or someone from its position. 取代，置换。",
+          "audio": "data/audio/vocab/displace.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2019_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2019_tec_02_full.mp3"
+}

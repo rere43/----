@@ -1,0 +1,95 @@
+{
+  "id": "2018_tec_02",
+  "year": "2018",
+  "category": "Technology",
+  "title": "Data Privacy Becomes Global Concern",
+  "title_zh": "数据隐私成为全球关注焦点",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "The Cambridge Analytica scandal revealed how Facebook user data had been harvested without consent for political advertising. The revelation sparked global outrage and congressional hearings where Mark Zuckerberg faced intense questioning. Users began reconsidering their relationship with social media platforms and the personal information they shared.",
+      "translation": "剑桥分析丑闻揭示了Facebook用户数据如何在未经同意的情况下被收集用于政治广告。这一揭露引发了全球愤怒和国会听证会，马克·扎克伯格在会上面临激烈质询。用户开始重新考虑他们与社交媒体平台的关系以及他们分享的个人信息。",
+      "vocab": [
+        {
+          "word": "harvested",
+          "phonetic": "/ˈhɑːvɪstɪd/",
+          "pos": "v.",
+          "definition": "Collected or gathered in large quantities. 收集，采集。",
+          "audio": "data/audio/vocab/harvested.mp3"
+        },
+        {
+          "word": "outrage",
+          "phonetic": "/ˈaʊtreɪdʒ/",
+          "pos": "n.",
+          "definition": "An extremely strong reaction of anger. 愤怒，义愤。",
+          "audio": "data/audio/vocab/outrage.mp3"
+        },
+        {
+          "word": "congressional",
+          "phonetic": "/kənˈɡreʃənl/",
+          "pos": "adj.",
+          "definition": "Relating to a congress or legislature. 国会的。",
+          "audio": "data/audio/vocab/congressional.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "The European Union implemented the General Data Protection Regulation, establishing strict rules for how companies collect and use personal data. GDPR gave individuals greater control over their information and imposed heavy fines for violations. Companies worldwide scrambled to update their privacy policies and data handling practices.",
+      "translation": "欧盟实施了《通用数据保护条例》，为公司如何收集和使用个人数据制定了严格规则。GDPR赋予个人对其信息更大的控制权，并对违规行为处以重罚。全球各地的公司争相更新其隐私政策和数据处理做法。",
+      "vocab": [
+        {
+          "word": "implemented",
+          "phonetic": "/ˈɪmplɪmentɪd/",
+          "pos": "v.",
+          "definition": "Put into effect or action. 实施，执行。",
+          "audio": "data/audio/vocab/implemented.mp3"
+        },
+        {
+          "word": "imposed",
+          "phonetic": "/ɪmˈpəʊzd/",
+          "pos": "v.",
+          "definition": "Forced something to be accepted. 强加，征收。",
+          "audio": "data/audio/vocab/imposed.mp3"
+        },
+        {
+          "word": "handling",
+          "phonetic": "/ˈhændlɪŋ/",
+          "pos": "n.",
+          "definition": "The way something is dealt with. 处理。",
+          "audio": "data/audio/vocab/handling.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "Technology companies faced growing pressure to address the societal impacts of their platforms. Concerns about election interference, hate speech, and addiction prompted calls for regulation. The industry began investing in content moderation and developing tools to give users more control over their digital experiences.",
+      "translation": "科技公司面临着越来越大的压力，需要解决其平台的社会影响。对选举干预、仇恨言论和成瘾的担忧促使人们呼吁监管。该行业开始投资内容审核，并开发工具让用户更好地控制其数字体验。",
+      "vocab": [
+        {
+          "word": "interference",
+          "phonetic": "/ˌɪntəˈfɪərəns/",
+          "pos": "n.",
+          "definition": "The act of interfering or meddling. 干预，干涉。",
+          "audio": "data/audio/vocab/interference.mp3"
+        },
+        {
+          "word": "moderation",
+          "phonetic": "/ˌmɒdəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "The process of reviewing and managing content. 审核，管理。",
+          "audio": "data/audio/vocab/moderation.mp3"
+        },
+        {
+          "word": "addiction",
+          "phonetic": "/əˈdɪkʃn/",
+          "pos": "n.",
+          "definition": "The state of being dependent on something. 成瘾，上瘾。",
+          "audio": "data/audio/vocab/addiction.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2018_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2018_tec_02_full.mp3"
+}
