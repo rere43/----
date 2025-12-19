@@ -1,0 +1,92 @@
+{
+  "id": "2003_tec_02",
+  "year": "2003",
+  "category": "Technology",
+  "title": "The Human Genome Project Reaches Completion",
+  "title_zh": "人类基因组计划完成",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "Scientists announced the successful completion of the Human Genome Project in April 2003, marking a monumental achievement in biological research. The thirteen-year international collaboration had mapped approximately three billion base pairs comprising human DNA. Researchers anticipated revolutionary advances in personalized medicine and disease prevention based on genetic understanding.",
+      "translation": "2003年4月，科学家们宣布人类基因组计划成功完成，这标志着生物研究的一项重大成就。这项为期十三年的国际合作绘制了构成人类DNA的约三十亿个碱基对。研究人员预期，基于遗传学理解，个性化医疗和疾病预防将取得革命性进展。",
+      "vocab": [
+        {
+          "word": "monumental",
+          "phonetic": "/ˌmɒnjuˈmentl/",
+          "pos": "adj.",
+          "definition": "Great in importance or scale. 重大的；纪念碑式的。",
+          "audio": "data/audio/vocab/monumental.mp3"
+        },
+        {
+          "word": "collaboration",
+          "phonetic": "/kəˌlæbəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Working together on a project. 合作；协作。",
+          "audio": "data/audio/vocab/collaboration.mp3"
+        },
+        {
+          "word": "comprise",
+          "phonetic": "/kəmˈpraɪz/",
+          "pos": "v.",
+          "definition": "To consist of; be made up of. 包含；由…组成。",
+          "audio": "data/audio/vocab/comprise.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The decoded genome revealed surprising insights about human biology, including that humans possessed fewer genes than previously estimated. Scientists discovered that genetic complexity arose not merely from gene count but from intricate regulatory mechanisms controlling gene expression. This knowledge transformed understanding of hereditary diseases and evolutionary relationships.",
+      "translation": "解码的基因组揭示了关于人类生物学的令人惊讶的见解，包括人类拥有的基因比之前估计的要少。科学家发现，遗传复杂性不仅来自基因数量，还来自控制基因表达的复杂调控机制。这一知识改变了对遗传性疾病和进化关系的理解。",
+      "vocab": [
+        {
+          "word": "intricate",
+          "phonetic": "/ˈɪntrɪkət/",
+          "pos": "adj.",
+          "definition": "Very complicated or detailed. 复杂的；错综的。",
+          "audio": "data/audio/vocab/intricate.mp3"
+        },
+        {
+          "word": "regulatory",
+          "phonetic": "/ˈreɡjələtəri/",
+          "pos": "adj.",
+          "definition": "Relating to control or supervision. 调节的；监管的。",
+          "audio": "data/audio/vocab/regulatory.mp3"
+        },
+        {
+          "word": "hereditary",
+          "phonetic": "/həˈredɪtəri/",
+          "pos": "adj.",
+          "definition": "Passed from parent to offspring. 遗传的；世袭的。",
+          "audio": "data/audio/vocab/hereditary.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Ethical debates intensified regarding the implications of genetic information accessibility. Privacy advocates expressed concerns about potential discrimination by employers and insurers based on genetic predispositions. Policymakers grappled with establishing appropriate frameworks to balance scientific progress against individual protections in the emerging genomic era.",
+      "translation": "关于基因信息可及性影响的伦理争论加剧。隐私倡导者对雇主和保险公司可能基于遗传易感性进行歧视表示担忧。政策制定者努力建立适当的框架，以在新兴的基因组时代平衡科学进步与个人保护。",
+      "vocab": [
+        {
+          "word": "intensify",
+          "phonetic": "/ɪnˈtensɪfaɪ/",
+          "pos": "v.",
+          "definition": "To become or make more intense. 加剧；增强。",
+          "audio": "data/audio/vocab/intensify.mp3"
+        },
+        {
+          "word": "predisposition",
+          "phonetic": "/ˌpriːdɪspəˈzɪʃn/",
+          "pos": "n.",
+          "definition": "A tendency toward a condition. 易感性；倾向。",
+          "audio": "data/audio/vocab/predisposition.mp3"
+        },
+        {
+          "word": "grapple",
+          "phonetic": "/ˈɡræpl/",
+          "pos": "v.",
+          "definition": "To struggle to deal with something. 努力解决；搏斗。",
+          "audio": "data/audio/vocab/grapple.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_tec_02_full.mp3"
+}

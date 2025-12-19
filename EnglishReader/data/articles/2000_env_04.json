@@ -1,0 +1,92 @@
+{
+  "id": "2000_env_04",
+  "year": "2000",
+  "category": "Environment",
+  "title": "Climate Change Negotiations at the Turn of the Century",
+  "title_zh": "世纪之交的气候变化谈判",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "As the new century began, international climate negotiations reached a critical juncture with mounting scientific evidence of anthropogenic global warming. The Intergovernmental Panel on Climate Change issued alarming reports detailing projected temperature increases and their catastrophic implications. Diplomats gathered to forge binding agreements on emissions reductions.",
+      "translation": "新世纪伊始，随着人为全球变暖的科学证据不断增加，国际气候谈判达到了一个关键时刻。政府间气候变化专门委员会发布了令人担忧的报告，详细说明了预计的温度上升及其灾难性影响。外交官们聚集在一起，就减排问题达成具有约束力的协议。",
+      "vocab": [
+        {
+          "word": "juncture",
+          "phonetic": "/ˈdʒʌŋktʃər/",
+          "pos": "n.",
+          "definition": "A particular point in time or development. 关键时刻；紧要关头。",
+          "audio": "data/audio/vocab/juncture.mp3"
+        },
+        {
+          "word": "anthropogenic",
+          "phonetic": "/ˌænθrəpəˈdʒenɪk/",
+          "pos": "adj.",
+          "definition": "Originating from human activity. 人为的；人类活动引起的。",
+          "audio": "data/audio/vocab/anthropogenic.mp3"
+        },
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Involving or causing sudden great damage. 灾难性的；极其严重的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Developing nations argued that industrialized countries bore historical responsibility for accumulated greenhouse gas emissions. They demanded financial assistance and technology transfer to pursue sustainable development pathways. This tension between economic growth aspirations and environmental imperatives dominated the discourse.",
+      "translation": "发展中国家认为，工业化国家对累积的温室气体排放负有历史责任。他们要求获得财政援助和技术转让，以追求可持续的发展道路。经济增长愿望与环境命令之间的这种紧张关系主导了讨论。",
+      "vocab": [
+        {
+          "word": "accumulated",
+          "phonetic": "/əˈkjuːmjuleɪtɪd/",
+          "pos": "adj.",
+          "definition": "Gathered or acquired over time. 累积的；积累的。",
+          "audio": "data/audio/vocab/accumulated.mp3"
+        },
+        {
+          "word": "imperative",
+          "phonetic": "/ɪmˈperətɪv/",
+          "pos": "n.",
+          "definition": "An essential or urgent thing. 必要的事；紧迫的事。",
+          "audio": "data/audio/vocab/imperative.mp3"
+        },
+        {
+          "word": "discourse",
+          "phonetic": "/ˈdɪskɔːs/",
+          "pos": "n.",
+          "definition": "Written or spoken communication or debate. 话语；论述。",
+          "audio": "data/audio/vocab/discourse.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Environmental advocates urged immediate action, warning that delays would prove irreversible. Skeptics questioned the economic feasibility of rapid decarbonization and disputed the severity of predicted consequences. The ensuing deadlock foreshadowed decades of contentious negotiations that would continue well into the twenty-first century.",
+      "translation": "环保倡导者敦促立即采取行动，警告说延误将被证明是不可逆转的。怀疑论者质疑快速脱碳的经济可行性，并对预测后果的严重性提出异议。随之而来的僵局预示着将持续到二十一世纪的数十年争议性谈判。",
+      "vocab": [
+        {
+          "word": "irreversible",
+          "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be undone or altered. 不可逆转的；不能改变的。",
+          "audio": "data/audio/vocab/irreversible.mp3"
+        },
+        {
+          "word": "decarbonization",
+          "phonetic": "/diːˌkɑːbənaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The reduction of carbon emissions. 脱碳；减少碳排放。",
+          "audio": "data/audio/vocab/decarbonization.mp3"
+        },
+        {
+          "word": "contentious",
+          "phonetic": "/kənˈtenʃəs/",
+          "pos": "adj.",
+          "definition": "Causing or likely to cause disagreement. 有争议的；引起争论的。",
+          "audio": "data/audio/vocab/contentious.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_env_04_full.mp3"
+}

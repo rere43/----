@@ -1,0 +1,92 @@
+{
+  "id": "2001_eco_06",
+  "year": "2001",
+  "category": "Economy",
+  "title": "China Joins the World Trade Organization",
+  "title_zh": "中国加入世界贸易组织",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "After fifteen years of arduous negotiations, China formally acceded to the World Trade Organization in December 2001. This historic milestone integrated the world's most populous nation into the rules-based international trading system. Economists predicted that membership would accelerate China's remarkable economic transformation and reshape global commerce patterns.",
+      "translation": "经过十五年的艰苦谈判，中国于2001年12月正式加入世界贸易组织。这一历史性里程碑将世界上人口最多的国家纳入了基于规则的国际贸易体系。经济学家预测，成员国身份将加速中国显著的经济转型并重塑全球商业格局。",
+      "vocab": [
+        {
+          "word": "arduous",
+          "phonetic": "/ˈɑːdjuəs/",
+          "pos": "adj.",
+          "definition": "Involving strenuous effort; difficult. 艰苦的；费力的。",
+          "audio": "data/audio/vocab/arduous.mp3"
+        },
+        {
+          "word": "accede",
+          "phonetic": "/əkˈsiːd/",
+          "pos": "v.",
+          "definition": "To become a member of an organization. 加入；正式成为成员。",
+          "audio": "data/audio/vocab/accede.mp3"
+        },
+        {
+          "word": "populous",
+          "phonetic": "/ˈpɒpjələs/",
+          "pos": "adj.",
+          "definition": "Having a large population. 人口众多的。",
+          "audio": "data/audio/vocab/populous.mp3"
+        }
+      ]
+    },
+    {
+      "text": "WTO membership required China to implement substantial reforms including tariff reductions and intellectual property protections. Foreign corporations gained unprecedented access to Chinese markets, while Chinese exporters obtained more favorable treatment abroad. The arrangement created both opportunities and competitive pressures for industries worldwide.",
+      "translation": "世贸组织成员资格要求中国实施重大改革，包括降低关税和加强知识产权保护。外国企业获得了前所未有的进入中国市场的机会，而中国出口商在海外也获得了更优惠的待遇。这一安排为全球各行业创造了机遇，同时也带来了竞争压力。",
+      "vocab": [
+        {
+          "word": "tariff",
+          "phonetic": "/ˈtærɪf/",
+          "pos": "n.",
+          "definition": "A tax on imported or exported goods. 关税；税则。",
+          "audio": "data/audio/vocab/tariff.mp3"
+        },
+        {
+          "word": "intellectual property",
+          "phonetic": "/ˌɪntəˈlektʃuəl ˈprɒpəti/",
+          "pos": "n.",
+          "definition": "Intangible creations of the mind with legal rights. 知识产权。",
+          "audio": "data/audio/vocab/intellectualproperty.mp3"
+        },
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的；史无前例的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Labor advocates expressed concern that intensified competition would suppress wages and working conditions globally. Manufacturing sectors in developed economies faced relocation pressures as companies sought lower production costs. The long-term consequences of integrating such a massive economy into global trade networks would unfold over subsequent decades.",
+      "translation": "劳工权益倡导者担心，竞争加剧会压低全球工资水平和工作条件。发达经济体的制造业部门面临着搬迁压力，因为企业寻求更低的生产成本。将如此庞大的经济体纳入全球贸易网络的长期后果将在随后几十年逐渐显现。",
+      "vocab": [
+        {
+          "word": "suppress",
+          "phonetic": "/səˈpres/",
+          "pos": "v.",
+          "definition": "To forcibly put an end to; restrain. 压制；抑制。",
+          "audio": "data/audio/vocab/suppress.mp3"
+        },
+        {
+          "word": "relocation",
+          "phonetic": "/ˌriːləʊˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of moving to a new place. 搬迁；重新安置。",
+          "audio": "data/audio/vocab/relocation.mp3"
+        },
+        {
+          "word": "unfold",
+          "phonetic": "/ʌnˈfəʊld/",
+          "pos": "v.",
+          "definition": "To develop or be revealed over time. 展开；逐渐显现。",
+          "audio": "data/audio/vocab/unfold.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_eco_06_full.mp3"
+}

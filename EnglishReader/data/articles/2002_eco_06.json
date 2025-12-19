@@ -1,0 +1,92 @@
+{
+  "id": "2002_eco_06",
+  "year": "2002",
+  "category": "Economy",
+  "title": "Corporate Scandals Shake Investor Confidence",
+  "title_zh": "公司丑闻动摇投资者信心",
+  "source": "The Wall Street Journal",
+  "chunks": [
+    {
+      "text": "A series of major corporate accounting scandals erupted in 2002, devastating investor confidence and exposing widespread fraud in American business. The collapse of Enron and WorldCom revealed systematic manipulation of financial statements to conceal massive debts and inflate reported earnings. Thousands of employees lost retirement savings invested in company stock.",
+      "translation": "2002年爆发了一系列重大公司会计丑闻，摧毁了投资者信心，暴露了美国商业中普遍存在的欺诈行为。安然和世通的倒塌揭示了系统性操纵财务报表以隐藏巨额债务和虚增报告收益的行为。数千名员工失去了投资于公司股票的退休储蓄。",
+      "vocab": [
+        {
+          "word": "scandal",
+          "phonetic": "/ˈskændl/",
+          "pos": "n.",
+          "definition": "An action causing public outrage. 丑闻；令人震惊的事。",
+          "audio": "data/audio/vocab/scandal.mp3"
+        },
+        {
+          "word": "manipulation",
+          "phonetic": "/məˌnɪpjuˈleɪʃn/",
+          "pos": "n.",
+          "definition": "Controlling something in a skillful but unfair way. 操纵；操控。",
+          "audio": "data/audio/vocab/manipulation.mp3"
+        },
+        {
+          "word": "inflate",
+          "phonetic": "/ɪnˈfleɪt/",
+          "pos": "v.",
+          "definition": "To increase artificially. 夸大；使膨胀。",
+          "audio": "data/audio/vocab/inflate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Legislators responded with the Sarbanes-Oxley Act, imposing stringent new requirements on corporate financial reporting and executive accountability. Companies faced enhanced disclosure obligations and severe penalties for fraudulent statements. Critics argued that compliance costs would burden legitimate businesses, while supporters maintained that restoring trust required rigorous oversight.",
+      "translation": "立法者以《萨班斯-奥克斯利法案》作为回应，对公司财务报告和高管问责制提出了严格的新要求。公司面临更高的披露义务，虚假陈述将受到严厉处罚。批评者认为，合规成本会给合法企业带来负担，而支持者则坚持认为，恢复信任需要严格的监督。",
+      "vocab": [
+        {
+          "word": "stringent",
+          "phonetic": "/ˈstrɪndʒənt/",
+          "pos": "adj.",
+          "definition": "Strict and demanding. 严格的；严厉的。",
+          "audio": "data/audio/vocab/stringent.mp3"
+        },
+        {
+          "word": "disclosure",
+          "phonetic": "/dɪsˈkləʊʒər/",
+          "pos": "n.",
+          "definition": "The act of making information known. 披露；公开。",
+          "audio": "data/audio/vocab/disclosure.mp3"
+        },
+        {
+          "word": "fraudulent",
+          "phonetic": "/ˈfrɔːdjələnt/",
+          "pos": "adj.",
+          "definition": "Obtained through deception. 欺诈性的；欺骗的。",
+          "audio": "data/audio/vocab/fraudulent.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The scandals prompted broader examination of corporate governance structures and executive compensation practices. Boards of directors faced pressure to exercise more independent oversight of management decisions. The episode demonstrated how regulatory failures and conflicts of interest could enable systematic deception with devastating economic consequences.",
+      "translation": "这些丑闻促使人们更广泛地审视公司治理结构和高管薪酬做法。董事会面临着对管理层决策实施更独立监督的压力。这一事件表明，监管失败和利益冲突如何能够使系统性欺骗得以实施，并造成毁灭性的经济后果。",
+      "vocab": [
+        {
+          "word": "governance",
+          "phonetic": "/ˈɡʌvənəns/",
+          "pos": "n.",
+          "definition": "The way an organization is managed. 治理；管理。",
+          "audio": "data/audio/vocab/governance.mp3"
+        },
+        {
+          "word": "compensation",
+          "phonetic": "/ˌkɒmpenˈseɪʃn/",
+          "pos": "n.",
+          "definition": "Money paid to employees for work. 报酬；薪酬。",
+          "audio": "data/audio/vocab/compensation.mp3"
+        },
+        {
+          "word": "devastating",
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Highly destructive or damaging. 毁灭性的；破坏性的。",
+          "audio": "data/audio/vocab/devastating.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_eco_06_full.mp3"
+}

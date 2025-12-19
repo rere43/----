@@ -1,0 +1,92 @@
+{
+  "id": "2004_eco_06",
+  "year": "2004",
+  "category": "Economy",
+  "title": "Housing Market Boom Raises Bubble Concerns",
+  "title_zh": "房地产市场繁荣引发泡沫担忧",
+  "source": "The Wall Street Journal",
+  "chunks": [
+    {
+      "text": "Residential property prices continued their steep ascent throughout 2004, prompting economists to debate whether housing markets had entered bubble territory. Low interest rates encouraged borrowing, while speculative investors purchased properties expecting continued appreciation. Some analysts warned that price increases had detached from underlying economic fundamentals.",
+      "translation": "2004年全年住宅房地产价格继续大幅上涨，促使经济学家争论房地产市场是否已进入泡沫区域。低利率鼓励借贷，而投机投资者购买房产期望持续升值。一些分析师警告说，价格上涨已经脱离了潜在的经济基本面。",
+      "vocab": [
+        {
+          "word": "ascent",
+          "phonetic": "/əˈsent/",
+          "pos": "n.",
+          "definition": "The act of rising or going up. 上升；攀升。",
+          "audio": "data/audio/vocab/ascent.mp3"
+        },
+        {
+          "word": "speculative",
+          "phonetic": "/ˈspekjələtɪv/",
+          "pos": "adj.",
+          "definition": "Involving financial risk. 投机性的；推测的。",
+          "audio": "data/audio/vocab/speculative.mp3"
+        },
+        {
+          "word": "appreciation",
+          "phonetic": "/əˌpriːʃiˈeɪʃn/",
+          "pos": "n.",
+          "definition": "An increase in value. 升值；增值。",
+          "audio": "data/audio/vocab/appreciation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Financial institutions expanded mortgage lending through innovative products that enabled borrowers with limited creditworthiness to purchase homes. These subprime loans featured adjustable rates that would increase substantially after initial teaser periods. Critics questioned whether adequate disclosure informed borrowers about potential future payment obligations.",
+      "translation": "金融机构通过创新产品扩大了抵押贷款，使信用度有限的借款人能够购买住房。这些次级贷款具有可调整利率，在最初的优惠期后将大幅上升。批评者质疑是否有充分的披露告知借款人潜在的未来还款义务。",
+      "vocab": [
+        {
+          "word": "creditworthiness",
+          "phonetic": "/ˈkredɪtwɜːðinəs/",
+          "pos": "n.",
+          "definition": "The extent to which one is suitable for credit. 信用度；信用价值。",
+          "audio": "data/audio/vocab/creditworthiness.mp3"
+        },
+        {
+          "word": "adjustable",
+          "phonetic": "/əˈdʒʌstəbl/",
+          "pos": "adj.",
+          "definition": "Able to be altered or changed. 可调整的；可调节的。",
+          "audio": "data/audio/vocab/adjustable.mp3"
+        },
+        {
+          "word": "obligation",
+          "phonetic": "/ˌɒblɪˈɡeɪʃn/",
+          "pos": "n.",
+          "definition": "A duty or commitment. 义务；责任。",
+          "audio": "data/audio/vocab/obligation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Homeowners extracted equity through refinancing, using their properties as sources of consumer spending. This wealth effect stimulated economic growth but created dangerous leverage levels throughout the financial system. The interconnection between housing finance and broader capital markets would eventually produce consequences far exceeding initial expectations.",
+      "translation": "房主通过再融资提取房屋净值，将其房产作为消费支出的来源。这种财富效应刺激了经济增长，但在整个金融系统中创造了危险的杠杆水平。住房金融与更广泛资本市场之间的相互联系最终将产生远远超出最初预期的后果。",
+      "vocab": [
+        {
+          "word": "equity",
+          "phonetic": "/ˈekwɪti/",
+          "pos": "n.",
+          "definition": "The value of ownership in property. 净值；产权。",
+          "audio": "data/audio/vocab/equity.mp3"
+        },
+        {
+          "word": "refinancing",
+          "phonetic": "/ˌriːfaɪˈnænsɪŋ/",
+          "pos": "n.",
+          "definition": "Replacing existing debt with new debt. 再融资；债务重组。",
+          "audio": "data/audio/vocab/refinancing.mp3"
+        },
+        {
+          "word": "leverage",
+          "phonetic": "/ˈliːvərɪdʒ/",
+          "pos": "n.",
+          "definition": "The use of borrowed capital. 杠杆；借贷。",
+          "audio": "data/audio/vocab/leverage.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_eco_06_full.mp3"
+}

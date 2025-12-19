@@ -1,0 +1,92 @@
+{
+  "id": "2002_edu_03",
+  "year": "2002",
+  "category": "Education",
+  "title": "The Standardized Testing Debate Intensifies",
+  "title_zh": "标准化考试争论加剧",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "The implementation of mandatory standardized testing under educational reform legislation sparked fierce debate among educators in 2002. Proponents argued that uniform assessments provided objective measures of student achievement and school effectiveness. Critics contended that excessive testing narrowed curricula and encouraged superficial learning strategies focused on examination performance.",
+      "translation": "2002年，在教育改革立法下实施强制性标准化考试在教育工作者中引发了激烈的争论。支持者认为，统一评估为学生成绩和学校效能提供了客观衡量标准。批评者则认为，过度考试缩小了课程范围，并鼓励了专注于考试表现的肤浅学习策略。",
+      "vocab": [
+        {
+          "word": "implementation",
+          "phonetic": "/ˌɪmplɪmenˈteɪʃn/",
+          "pos": "n.",
+          "definition": "The process of putting a plan into effect. 实施；执行。",
+          "audio": "data/audio/vocab/implementation.mp3"
+        },
+        {
+          "word": "proponent",
+          "phonetic": "/prəˈpəʊnənt/",
+          "pos": "n.",
+          "definition": "A person who advocates for something. 支持者；倡导者。",
+          "audio": "data/audio/vocab/proponent.mp3"
+        },
+        {
+          "word": "superficial",
+          "phonetic": "/ˌsuːpəˈfɪʃl/",
+          "pos": "adj.",
+          "definition": "Not thorough or deep; shallow. 肤浅的；表面的。",
+          "audio": "data/audio/vocab/superficial.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Teachers reported increasing pressure to dedicate instructional time to test preparation rather than deeper conceptual exploration. Schools serving disadvantaged populations faced particular challenges, as students often lacked resources available to their affluent counterparts. The achievement gap between socioeconomic groups remained stubbornly persistent despite reform efforts.",
+      "translation": "教师们报告说，将教学时间用于备考而非更深层次的概念探索的压力越来越大。服务于弱势群体的学校面临着特别的挑战，因为学生往往缺乏其富裕同龄人所拥有的资源。尽管进行了改革努力，但社会经济群体之间的成绩差距仍然顽固地存在。",
+      "vocab": [
+        {
+          "word": "instructional",
+          "phonetic": "/ɪnˈstrʌkʃənl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching or education. 教学的；指导性的。",
+          "audio": "data/audio/vocab/instructional.mp3"
+        },
+        {
+          "word": "counterpart",
+          "phonetic": "/ˈkaʊntəpɑːt/",
+          "pos": "n.",
+          "definition": "A person or thing corresponding to another. 对应的人；对等物。",
+          "audio": "data/audio/vocab/counterpart.mp3"
+        },
+        {
+          "word": "stubbornly",
+          "phonetic": "/ˈstʌbənli/",
+          "pos": "adv.",
+          "definition": "In a determined and unyielding manner. 顽固地；固执地。",
+          "audio": "data/audio/vocab/stubbornly.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Psychologists warned that high-stakes testing created excessive anxiety among students, potentially undermining genuine learning motivation. Alternative assessment advocates promoted portfolio-based evaluation and project-oriented demonstrations of competency. The tension between accountability demands and pedagogical best practices continued to shape educational policy discussions.",
+      "translation": "心理学家警告说，高风险考试给学生造成了过度焦虑，可能会破坏真正的学习动机。替代评估的倡导者提倡基于作品集的评估和以项目为导向的能力展示。问责要求与教学最佳实践之间的紧张关系继续影响着教育政策讨论。",
+      "vocab": [
+        {
+          "word": "undermine",
+          "phonetic": "/ˌʌndəˈmaɪn/",
+          "pos": "v.",
+          "definition": "To weaken or damage gradually. 逐渐削弱；破坏。",
+          "audio": "data/audio/vocab/undermine.mp3"
+        },
+        {
+          "word": "portfolio",
+          "phonetic": "/pɔːtˈfəʊliəʊ/",
+          "pos": "n.",
+          "definition": "A collection of work samples. 作品集；档案夹。",
+          "audio": "data/audio/vocab/portfolio.mp3"
+        },
+        {
+          "word": "pedagogical",
+          "phonetic": "/ˌpedəˈɡɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching methods. 教学法的；教育学的。",
+          "audio": "data/audio/vocab/pedagogical.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_edu_03_full.mp3"
+}

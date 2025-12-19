@@ -1,0 +1,92 @@
+{
+  "id": "2007_eco_06",
+  "year": "2007",
+  "category": "Economy",
+  "title": "Rising Food Prices Spark Global Concern",
+  "title_zh": "食品价格上涨引发全球关注",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "In 2007, a sharp increase in global food prices began to cause alarm among economists and policymakers. The cost of staple crops such as wheat, corn, and rice surged due to a combination of factors, including rising energy costs, adverse weather conditions, and increased demand from emerging economies. This trend threatened food security for the world's most vulnerable populations.",
+      "translation": "2007年，全球食品价格的急剧上涨开始引起经济学家和决策者的警惕。由于能源成本上升、不利天气条件以及新兴经济体需求增加等多种因素，小麦、玉米和大米等主粮作物的成本飙升。这一趋势威胁到世界上最脆弱人群的粮食安全。",
+      "vocab": [
+        {
+          "word": "staple",
+          "phonetic": "/ˈsteɪpl/",
+          "pos": "adj.",
+          "definition": "Main or important, especially in terms of consumption. 主要的，基本的。",
+          "audio": "data/audio/vocab/staple.mp3"
+        },
+        {
+          "word": "adverse",
+          "phonetic": "/ˈædvɜːs/",
+          "pos": "adj.",
+          "definition": "Preventing success or development; harmful; unfavorable. 不利的，有害的。",
+          "audio": "data/audio/vocab/adverse.mp3"
+        },
+        {
+          "word": "vulnerable",
+          "phonetic": "/ˈvʌlnərəbl/",
+          "pos": "adj.",
+          "definition": "Susceptible to physical or emotional attack or harm. 脆弱的，易受伤害的。",
+          "audio": "data/audio/vocab/vulnerable.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The price spikes led to protests and riots in several developing nations, highlighting the political volatility associated with basic necessities. Governments responded by implementing export restrictions and price controls, which, in some cases, exacerbated the shortage in the international market. The crisis underscored the fragility of the global food supply chain.",
+      "translation": "价格飙升导致几个发展中国家发生抗议和骚乱，突显了与基本必需品相关的政治波动性。各国政府采取实施出口限制和价格管制的应对措施，在某些情况下，这加剧了国际市场的短缺。这场危机强调了全球食品供应链的脆弱性。",
+      "vocab": [
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "Liable to change rapidly and unpredictably, especially for the worse. 波动性，不稳定性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        },
+        {
+          "word": "exacerbated",
+          "phonetic": "/ɪgˈzæsəbeɪtɪd/",
+          "pos": "v.",
+          "definition": "Make (a problem, bad situation, or negative feeling) worse. 加剧，恶化。",
+          "audio": "data/audio/vocab/exacerbated.mp3"
+        },
+        {
+          "word": "fragility",
+          "phonetic": "/frəˈdʒɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being easily broken or damaged. 脆弱，虚弱。",
+          "audio": "data/audio/vocab/fragility.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Furthermore, the debate over biofuels intensified as land traditionally used for food production was diverted to grow crops for ethanol. Critics argued that this policy contributed to the scarcity, forcing a re-evaluation of energy strategies. The events of 2007 served as a precursor to the more severe food crisis that would unfold in the following year.",
+      "translation": "此外，随着传统上用于粮食生产的土地被转用于种植乙醇作物，关于生物燃料的争论加剧了。批评者认为，这一政策导致了短缺，迫使人们重新评估能源战略。2007年的事件成为了随后一年将发生的更严重粮食危机的前兆。",
+      "vocab": [
+        {
+          "word": "diverted",
+          "phonetic": "/daɪˈvɜːtɪd/",
+          "pos": "v.",
+          "definition": "Cause (someone or something) to change course or turn from one direction to another. 转移，改道。",
+          "audio": "data/audio/vocab/diverted.mp3"
+        },
+        {
+          "word": "scarcity",
+          "phonetic": "/ˈskeəsəti/",
+          "pos": "n.",
+          "definition": "The state of being scarce or in short supply; shortage. 缺乏，短缺。",
+          "audio": "data/audio/vocab/scarcity.mp3"
+        },
+        {
+          "word": "precursor",
+          "phonetic": "/priːˈkɜːsər/",
+          "pos": "n.",
+          "definition": "A person or thing that comes before another of the same kind; a forerunner. 先驱，前兆。",
+          "audio": "data/audio/vocab/precursor.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2007_eco_06_full.mp3"
+}

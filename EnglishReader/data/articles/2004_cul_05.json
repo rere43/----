@@ -1,0 +1,92 @@
+{
+  "id": "2004_cul_05",
+  "year": "2004",
+  "category": "Culture",
+  "title": "Athens Olympics Revive Ancient Traditions",
+  "title_zh": "雅典奥运会复兴古老传统",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "The 2004 Summer Olympics returned to Athens, birthplace of the ancient Games, in a celebration combining athletic excellence with historical significance. Greece invested heavily in infrastructure development, constructing modern venues while incorporating classical architectural elements. The symbolic homecoming attracted global attention and stirred national pride among Greek citizens.",
+      "translation": "2004年夏季奥运会回到古代奥运会的诞生地雅典，这是一场将体育卓越与历史意义相结合的庆典。希腊在基础设施建设上投入巨资，在融入古典建筑元素的同时建造现代场馆。这一具有象征意义的回归吸引了全球的关注，并激发了希腊公民的民族自豪感。",
+      "vocab": [
+        {
+          "word": "excellence",
+          "phonetic": "/ˈeksələns/",
+          "pos": "n.",
+          "definition": "The quality of being outstanding. 卓越；杰出。",
+          "audio": "data/audio/vocab/excellence.mp3"
+        },
+        {
+          "word": "venue",
+          "phonetic": "/ˈvenjuː/",
+          "pos": "n.",
+          "definition": "The place where an event is held. 场馆；场地。",
+          "audio": "data/audio/vocab/venue.mp3"
+        },
+        {
+          "word": "homecoming",
+          "phonetic": "/ˈhəʊmkʌmɪŋ/",
+          "pos": "n.",
+          "definition": "A return to one's home or origin. 回归；返乡。",
+          "audio": "data/audio/vocab/homecoming.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Security concerns following recent terrorist attacks necessitated unprecedented protective measures that transformed the Olympic atmosphere. Armed personnel and surveillance systems created a visible security presence throughout the host city. Athletes and spectators navigated extensive screening procedures that balanced safety requirements against the traditional spirit of international fellowship.",
+      "translation": "近期恐怖袭击后的安全担忧使得前所未有的保护措施成为必要，这改变了奥运会的氛围。武装人员和监控系统在主办城市各处创造了明显的安全存在。运动员和观众通过广泛的安检程序，在安全要求与传统的国际友谊精神之间取得平衡。",
+      "vocab": [
+        {
+          "word": "necessitate",
+          "phonetic": "/nəˈsesɪteɪt/",
+          "pos": "v.",
+          "definition": "To make necessary. 使成为必要；需要。",
+          "audio": "data/audio/vocab/necessitate.mp3"
+        },
+        {
+          "word": "surveillance",
+          "phonetic": "/sɜːˈveɪləns/",
+          "pos": "n.",
+          "definition": "Close observation for monitoring. 监视；监控。",
+          "audio": "data/audio/vocab/surveillance.mp3"
+        },
+        {
+          "word": "fellowship",
+          "phonetic": "/ˈfeləʊʃɪp/",
+          "pos": "n.",
+          "definition": "Friendly association with others. 友谊；伙伴关系。",
+          "audio": "data/audio/vocab/fellowship.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Cultural programming showcased Greek heritage through elaborate opening and closing ceremonies featuring mythological themes. The events demonstrated how ancient civilizations continue influencing contemporary global culture and international sporting traditions. However, the massive costs associated with hosting sparked debates about the long-term economic sustainability of Olympic events.",
+      "translation": "文化节目通过以神话主题为特色的精心制作的开幕式和闭幕式展示了希腊遗产。这些活动展示了古代文明如何继续影响当代全球文化和国际体育传统。然而，与举办相关的巨额成本引发了关于奥运会活动长期经济可持续性的争论。",
+      "vocab": [
+        {
+          "word": "elaborate",
+          "phonetic": "/ɪˈlæbərət/",
+          "pos": "adj.",
+          "definition": "Detailed and complicated in design. 精心制作的；复杂的。",
+          "audio": "data/audio/vocab/elaborate.mp3"
+        },
+        {
+          "word": "mythological",
+          "phonetic": "/ˌmɪθəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to myths or mythology. 神话的；神话学的。",
+          "audio": "data/audio/vocab/mythological.mp3"
+        },
+        {
+          "word": "sustainability",
+          "phonetic": "/səˌsteɪnəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to be maintained. 可持续性；持续性。",
+          "audio": "data/audio/vocab/sustainability.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_cul_05_full.mp3"
+}

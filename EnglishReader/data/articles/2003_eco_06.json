@@ -1,0 +1,92 @@
+{
+  "id": "2003_eco_06",
+  "year": "2003",
+  "category": "Economy",
+  "title": "Offshore Outsourcing Transforms Global Labor Markets",
+  "title_zh": "离岸外包改变全球劳动力市场",
+  "source": "The Wall Street Journal",
+  "chunks": [
+    {
+      "text": "The acceleration of offshore outsourcing in 2003 fundamentally restructured employment patterns in developed economies. Corporations increasingly transferred white-collar functions including software development, customer service, and financial analysis to lower-cost locations abroad. India emerged as a premier destination for outsourced services, leveraging its English-speaking educated workforce.",
+      "translation": "2003年离岸外包的加速从根本上重构了发达经济体的就业模式。企业越来越多地将包括软件开发、客户服务和财务分析在内的白领职能转移到海外成本较低的地区。印度凭借其说英语的受过教育的劳动力，成为外包服务的首选目的地。",
+      "vocab": [
+        {
+          "word": "restructure",
+          "phonetic": "/ˌriːˈstrʌktʃər/",
+          "pos": "v.",
+          "definition": "To organize differently. 重组；调整结构。",
+          "audio": "data/audio/vocab/restructure.mp3"
+        },
+        {
+          "word": "leverage",
+          "phonetic": "/ˈliːvərɪdʒ/",
+          "pos": "v.",
+          "definition": "To use something to maximum advantage. 利用；发挥优势。",
+          "audio": "data/audio/vocab/leverage.mp3"
+        },
+        {
+          "word": "premier",
+          "phonetic": "/ˈpremiər/",
+          "pos": "adj.",
+          "definition": "First in importance or position. 首要的；最重要的。",
+          "audio": "data/audio/vocab/premier.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Workers in traditional service sectors faced displacement as positions migrated overseas. Labor unions warned that unchecked outsourcing would hollow out middle-class employment opportunities in wealthy nations. Technology enabled seamless coordination across time zones, making geographical location increasingly irrelevant for information-based work.",
+      "translation": "随着职位向海外转移，传统服务业的工人面临着失业。工会警告说，不受约束的外包将掏空富裕国家的中产阶级就业机会。技术使跨时区的无缝协调成为可能，使地理位置对于基于信息的工作变得越来越不重要。",
+      "vocab": [
+        {
+          "word": "displacement",
+          "phonetic": "/dɪsˈpleɪsmənt/",
+          "pos": "n.",
+          "definition": "The moving of something from its place. 取代；移位。",
+          "audio": "data/audio/vocab/displacement.mp3"
+        },
+        {
+          "word": "hollow",
+          "phonetic": "/ˈhɒləʊ/",
+          "pos": "v.",
+          "definition": "To make empty inside. 掏空；使空洞化。",
+          "audio": "data/audio/vocab/hollow.mp3"
+        },
+        {
+          "word": "seamless",
+          "phonetic": "/ˈsiːmləs/",
+          "pos": "adj.",
+          "definition": "Smooth and without interruption. 无缝的；顺畅的。",
+          "audio": "data/audio/vocab/seamless.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Economists debated whether outsourcing represented beneficial specialization or detrimental deindustrialization of developed economies. Advocates argued that comparative advantage dictated efficient allocation of labor across national boundaries. Critics contended that wage arbitrage exploited workers in both source and destination countries while primarily benefiting corporate shareholders.",
+      "translation": "经济学家们争论外包是代表有益的专业化还是发达经济体有害的去工业化。支持者认为，比较优势决定了跨国界劳动力的有效配置。批评者则认为，工资套利剥削了来源国和目的地国的工人，而主要受益者是公司股东。",
+      "vocab": [
+        {
+          "word": "specialization",
+          "phonetic": "/ˌspeʃəlaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "Concentration on a specific area. 专业化；专门化。",
+          "audio": "data/audio/vocab/specialization.mp3"
+        },
+        {
+          "word": "deindustrialization",
+          "phonetic": "/ˌdiːɪnˌdʌstriəlaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "Reduction of industrial activity. 去工业化。",
+          "audio": "data/audio/vocab/deindustrialization.mp3"
+        },
+        {
+          "word": "arbitrage",
+          "phonetic": "/ˈɑːbɪtrɑːʒ/",
+          "pos": "n.",
+          "definition": "Exploiting price differences in markets. 套利；套汇。",
+          "audio": "data/audio/vocab/arbitrage.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_eco_06_full.mp3"
+}

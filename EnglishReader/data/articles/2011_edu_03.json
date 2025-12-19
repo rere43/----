@@ -1,0 +1,95 @@
+{
+  "id": "2011_edu_03",
+  "year": "2011",
+  "category": "Education",
+  "title": "The Democratization of Elite Knowledge",
+  "title_zh": "精英知识的大众化",
+  "source": "The Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "In 2011, the landscape of higher education underwent a radical transformation with the rise of Massive Open Online Courses (MOOCs). Stanford University's decision to offer a free online artificial intelligence course attracted over 160,000 students from around the globe. This unprecedented scale challenged the traditional exclusivity of elite academic institutions and demonstrated a massive hunger for quality learning.",
+      "translation": "2011年，随着大规模在线开放课程（MOOCs）的兴起，高等教育格局经历了彻底的变革。斯坦福大学决定提供免费的在线人工智能课程，吸引了全球超过16万名学生。这种前所未有的规模挑战了精英学术机构传统的排他性，并展示了大众对高质量学习的巨大渴望。",
+      "vocab": [
+        {
+          "word": "transformation",
+          "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "A thorough or dramatic change in form or appearance. 变革，转化。",
+          "audio": "data/audio/vocab/transformation.mp3"
+        },
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "exclusivity",
+          "phonetic": "/ˌekskluːˈsɪvəti/",
+          "pos": "n.",
+          "definition": "The practice of excluding people from participation. 排他性。",
+          "audio": "data/audio/vocab/exclusivity.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "The movement was fueled by the vision of providing universal access to world-class education, regardless of geographical or financial barriers. Platforms like Coursera and Udacity were established to host content from prestigious universities, offering certificates to those who completed rigorous assessments. However, critics pointed out that low completion rates remained a significant hurdle for the long-term effectiveness of online learning.",
+      "translation": "这一运动的动力来自于提供全球顶尖教育通用机会的愿景，无论地理或财务障碍如何。Coursera和Udacity等平台的建立是为了承载名牌大学的内容，并向完成严谨评估的人提供证书。然而，批评者指出，低完成率仍然是由于在线学习长期有效性的一个重大障碍。",
+      "vocab": [
+        {
+          "word": "barriers",
+          "phonetic": "/ˈbæriərz/",
+          "pos": "n.",
+          "definition": "Obstacles that prevent movement or access. 障碍。",
+          "audio": "data/audio/vocab/barriers.mp3"
+        },
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪgərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough, exhaustive, or accurate. 严密的，严谨的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        },
+        {
+          "word": "hurdle",
+          "phonetic": "/ˈhɜːdl/",
+          "pos": "n.",
+          "definition": "A problem or difficulty that must be overcome. 障碍，困难。",
+          "audio": "data/audio/vocab/hurdle.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Despite these challenges, the MOOC revolution forced traditional universities to re-evaluate their pedagogical methods and business models. It initiated a broader conversation about the value of a degree versus actual competency in the modern workforce. By the end of 2011, it was evident that digital platforms had become indispensable tools for lifelong learning in a rapidly evolving world.",
+      "translation": "尽管面临这些挑战，MOOC革命仍迫使传统大学重新评估其教学方法和商业模式。它引发了关于在现代劳动力市场中，学位价值与实际能力之间关系的更广泛讨论。到2011年底，显然数字平台已成为在这个快速演变的世界中进行终身学习不可或缺的工具。",
+      "vocab": [
+        {
+          "word": "pedagogical",
+          "phonetic": "/ˌpedəˈgɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching. 教学法的。",
+          "audio": "data/audio/vocab/pedagogical.mp3"
+        },
+        {
+          "word": "competency",
+          "phonetic": "/ˈkɒmpɪtənsi/",
+          "pos": "n.",
+          "definition": "The ability to do something successfully or efficiently. 能力，胜任力。",
+          "audio": "data/audio/vocab/competency.mp3"
+        },
+        {
+          "word": "indispensable",
+          "phonetic": "/ˌɪndɪˈspensəbl/",
+          "pos": "adj.",
+          "definition": "Absolutely necessary. 不可或缺的。",
+          "audio": "data/audio/vocab/indispensable.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_edu_03_full.mp3"
+}

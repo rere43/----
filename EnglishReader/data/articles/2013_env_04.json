@@ -1,0 +1,95 @@
+{
+  "id": "2013_env_04",
+  "year": "2013",
+  "category": "Environment",
+  "title": "Typhoon Haiyan and Global Climate Action",
+  "title_zh": "台风“海燕”与全球气候行动",
+  "source": "National Geographic",
+  "chunks": [
+    {
+      "text": "In November 2013, Typhoon Haiyan, one of the most powerful storms ever recorded, devastated the central Philippines, resulting in thousands of casualties and catastrophic property damage. The immense scale of the disaster highlighted the acute vulnerability of developing nations to climate-induced extreme weather events. It served as a stark warning to the international community about the urgent need for enhanced disaster preparedness.",
+      "translation": "2013年11月，有史以来记录的最强风暴之一——台风“海燕”摧毁了菲律宾中部，造成数千人伤亡和灾难性的财产损失。这场灾难的巨大规模突显了发展中国家在气候引发的极端天气事件面前的极度脆弱。它对国际社会提出了严厉警告，要求迫切加强防灾准备。",
+      "vocab": [
+        {
+          "word": "casualties",
+          "phonetic": "/ˈkæʒuəltiz/",
+          "pos": "n.",
+          "definition": "People killed or injured in a war or accident. 伤亡人员。",
+          "audio": "data/audio/vocab/casualties.mp3"
+        },
+        {
+          "word": "acute",
+          "phonetic": "/əˈkjuːt/",
+          "pos": "adj.",
+          "definition": "Severe or intense degree. 严重的，剧烈的。",
+          "audio": "data/audio/vocab/acute.mp3"
+        },
+        {
+          "word": "preparedness",
+          "phonetic": "/prɪˈpeədnəs/",
+          "pos": "n.",
+          "definition": "A state of readiness, especially for a disaster. 准备状态。",
+          "audio": "data/audio/vocab/preparedness.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "The tragedy occurred during the UN Climate Change Conference in Warsaw, where delegates faced intense pressure to accelerate negotiations on a new global agreement. Developing nations urged for the establishment of a 'loss and damage' mechanism to provide financial assistance to countries disproportionately affected by climate impacts. This debate emphasized the ethical dimensions of climate justice and the responsibility of industrialized nations to support vulnerable regions.",
+      "translation": "这场悲剧发生在华沙举行的联合国气候变化大会期间，代表们面临着加速关于新全球协议谈判的巨大压力。发展中国家敦促建立“损失与损害”机制，为受气候影响程度不成比例的国家提供财政援助。这一辩论强调了气候正义的伦理维度以及工业化国家支持脆弱地区的责任。",
+      "vocab": [
+        {
+          "word": "disproportionately",
+          "phonetic": "/ˌdɪsprəˈpɔːrʃənətli/",
+          "pos": "adv.",
+          "definition": "In a way that is out of proportion. 不成比例地。",
+          "audio": "data/audio/vocab/disproportionately.mp3"
+        },
+        {
+          "word": "dimensions",
+          "phonetic": "/daɪˈmenʃnz/",
+          "pos": "n.",
+          "definition": "Aspects or features of a situation. 维度，方面。",
+          "audio": "data/audio/vocab/dimensions.mp3"
+        },
+        {
+          "word": "justice",
+          "phonetic": "/ˈdʒʌstɪs/",
+          "pos": "n.",
+          "definition": "Fairness in the way people are treated. 正义，公平。",
+          "audio": "data/audio/vocab/justice.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "While immediate relief efforts were mobilized globally, the long-term recovery of the affected communities required significant investments in resilient infrastructure and community-based adaptation. The legacy of Typhoon Haiyan underscored the link between atmospheric warming and the intensity of tropical cyclones. It galvanized environmental activists and policymakers to prioritize climate resiliency as a fundamental component of national security and sustainable development.",
+      "translation": "虽然全球范围内动员了紧急救援工作，但受影响社区的长期恢复需要对恢复力强的基础设施和基于社区的适应进行大量投资。台风“海燕”的遗产强调了大气变暖与热带气旋强度之间的联系。它激励了环保人士和政策制定者将气候恢复力作为国家安全和可持续发展的基本组成部分。",
+      "vocab": [
+        {
+          "word": "galvanized",
+          "phonetic": "/ˈgælvənaɪzd/",
+          "pos": "v.",
+          "definition": "Shocked or excited someone into taking action. 激励，使振奋。",
+          "audio": "data/audio/vocab/galvanized.mp3"
+        },
+        {
+          "word": "cyclones",
+          "phonetic": "/ˈsaɪkləʊnz/",
+          "pos": "n.",
+          "definition": "Systems of winds rotating inward to an area of low atmospheric pressure. 气旋，飓风。",
+          "audio": "data/audio/vocab/cyclones.mp3"
+        },
+        {
+          "word": "resiliency",
+          "phonetic": "/rɪˈzɪliənsi/",
+          "pos": "n.",
+          "definition": "The capacity to recover quickly from difficulties. 恢复力。",
+          "audio": "data/audio/vocab/resiliency.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_env_04_full.mp3"
+}

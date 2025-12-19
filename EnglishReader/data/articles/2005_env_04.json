@@ -1,0 +1,92 @@
+{
+  "id": "2005_env_04",
+  "year": "2005",
+  "category": "Environment",
+  "title": "Hurricane Katrina Exposes Infrastructure Vulnerabilities",
+  "title_zh": "卡特里娜飓风暴露基础设施脆弱性",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "Hurricane Katrina devastated the American Gulf Coast in August 2005, becoming one of the costliest natural disasters in United States history. New Orleans suffered catastrophic flooding when protective levees failed under storm surge pressure. The disaster displaced over one million residents and caused property damage exceeding one hundred billion dollars.",
+      "translation": "2005年8月，卡特里娜飓风摧毁了美国墨西哥湾沿岸，成为美国历史上代价最高的自然灾害之一。当防护堤在风暴潮压力下溃堤时，新奥尔良遭受了灾难性的洪水。这场灾难使一百多万居民流离失所，造成的财产损失超过一千亿美元。",
+      "vocab": [
+        {
+          "word": "devastate",
+          "phonetic": "/ˈdevəsteɪt/",
+          "pos": "v.",
+          "definition": "To destroy or cause great damage. 摧毁；使荒废。",
+          "audio": "data/audio/vocab/devastate.mp3"
+        },
+        {
+          "word": "levee",
+          "phonetic": "/ˈlevi/",
+          "pos": "n.",
+          "definition": "An embankment to prevent flooding. 堤坝；防洪堤。",
+          "audio": "data/audio/vocab/levee.mp3"
+        },
+        {
+          "word": "displace",
+          "phonetic": "/dɪsˈpleɪs/",
+          "pos": "v.",
+          "definition": "To force to leave home. 使流离失所；取代。",
+          "audio": "data/audio/vocab/displace.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Government response drew widespread criticism for perceived inadequacy and coordination failures at federal, state, and local levels. Emergency management systems proved unprepared for disasters of such magnitude, particularly regarding evacuation of vulnerable populations. The aftermath revealed stark socioeconomic disparities in disaster impact and recovery capacity.",
+      "translation": "政府的响应因被认为在联邦、州和地方各级存在不足和协调失败而遭到广泛批评。应急管理系统被证明没有为如此规模的灾害做好准备，特别是在脆弱人群的疏散方面。灾后显示出灾害影响和恢复能力方面明显的社会经济差距。",
+      "vocab": [
+        {
+          "word": "inadequacy",
+          "phonetic": "/ɪnˈædɪkwəsi/",
+          "pos": "n.",
+          "definition": "The state of being insufficient. 不足；不充分。",
+          "audio": "data/audio/vocab/inadequacy.mp3"
+        },
+        {
+          "word": "magnitude",
+          "phonetic": "/ˈmæɡnɪtjuːd/",
+          "pos": "n.",
+          "definition": "The great size or extent. 规模；巨大。",
+          "audio": "data/audio/vocab/magnitude.mp3"
+        },
+        {
+          "word": "disparity",
+          "phonetic": "/dɪˈspærəti/",
+          "pos": "n.",
+          "definition": "A great difference. 差距；不平等。",
+          "audio": "data/audio/vocab/disparity.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Climate scientists connected the disaster to broader patterns of intensifying tropical storms potentially linked to ocean warming. Coastal engineers advocated comprehensive infrastructure modernization to protect vulnerable shoreline communities. The catastrophe prompted national discussion about disaster preparedness, climate adaptation, and equitable resource allocation for resilience building.",
+      "translation": "气候科学家将这场灾难与可能与海洋变暖有关的热带风暴加剧的更广泛模式联系起来。海岸工程师倡导全面的基础设施现代化，以保护脆弱的海岸线社区。这场灾难引发了关于灾害防备、气候适应以及为增强抗灾能力进行公平资源分配的全国讨论。",
+      "vocab": [
+        {
+          "word": "intensify",
+          "phonetic": "/ɪnˈtensɪfaɪ/",
+          "pos": "v.",
+          "definition": "To become or make more intense. 加剧；增强。",
+          "audio": "data/audio/vocab/intensify.mp3"
+        },
+        {
+          "word": "resilience",
+          "phonetic": "/rɪˈzɪliəns/",
+          "pos": "n.",
+          "definition": "The ability to recover quickly. 恢复力；韧性。",
+          "audio": "data/audio/vocab/resilience.mp3"
+        },
+        {
+          "word": "equitable",
+          "phonetic": "/ˈekwɪtəbl/",
+          "pos": "adj.",
+          "definition": "Fair and impartial. 公平的；公正的。",
+          "audio": "data/audio/vocab/equitable.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2005_env_04_full.mp3"
+}

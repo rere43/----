@@ -1,0 +1,92 @@
+{
+  "id": "2006_env_04",
+  "year": "2006",
+  "category": "Environment",
+  "title": "Arctic Warming Spurs Policy Debate",
+  "title_zh": "北极变暖引发政策争论",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "Reports in 2006 highlighted rapid Arctic warming, with sea-ice loss and glacier retreat serving as visible indicators. Scientists said the acceleration of melt trends demanded closer monitoring of permafrost regions.",
+      "translation": "2006年的报告强调北极快速变暖，海冰减少和冰川退缩成为明显指标。科学家表示融化趋势的加速需要对永久冻土地区进行更严密的监测。",
+      "vocab": [
+        {
+          "word": "glacier",
+          "phonetic": "/ˈɡlæsiər/",
+          "pos": "n.",
+          "definition": "A large mass of moving ice. 冰川。",
+          "audio": "data/audio/vocab/glacier.mp3"
+        },
+        {
+          "word": "acceleration",
+          "phonetic": "/əkˌseləˈreɪʃn/",
+          "pos": "n.",
+          "definition": "An increase in speed or rate. 加速；加快。",
+          "audio": "data/audio/vocab/acceleration.mp3"
+        },
+        {
+          "word": "permafrost",
+          "phonetic": "/ˈpɜːməfrɒst/",
+          "pos": "n.",
+          "definition": "Permanently frozen ground. 永久冻土。",
+          "audio": "data/audio/vocab/permafrost.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The European carbon market faced price swings after initial allowance allocation proved generous, yet companies still had to plan for future compliance costs. Policymakers argued that clearer targets would encourage investment in abatement technologies.",
+      "translation": "欧洲碳市场在最初的配额分配被证明较为宽松之后出现价格波动，但企业仍需为未来的合规成本做规划。政策制定者认为，更清晰的目标将鼓励对减排技术的投资。",
+      "vocab": [
+        {
+          "word": "allocation",
+          "phonetic": "/ˌæləkˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of distributing resources. 分配。",
+          "audio": "data/audio/vocab/allocation.mp3"
+        },
+        {
+          "word": "compliance",
+          "phonetic": "/kəmˈplaɪəns/",
+          "pos": "n.",
+          "definition": "The act of obeying rules. 合规。",
+          "audio": "data/audio/vocab/compliance.mp3"
+        },
+        {
+          "word": "abatement",
+          "phonetic": "/əˈbeɪtmənt/",
+          "pos": "n.",
+          "definition": "Reduction or lessening. 减排；减少。",
+          "audio": "data/audio/vocab/abatement.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Public concern grew as storms and floods damaged infrastructure, pushing governments to discuss adaptation alongside mitigation. While scientific consensus strengthened, many communities still debated how quickly to shift their energy mix.",
+      "translation": "随着风暴和洪水破坏基础设施，公众担忧上升，促使政府在减缓之外讨论适应措施。尽管科学共识增强，许多社区仍在争论能源结构应多快转变。",
+      "vocab": [
+        {
+          "word": "adaptation",
+          "phonetic": "/ˌædæpˈteɪʃn/",
+          "pos": "n.",
+          "definition": "Adjustment to new conditions. 适应。",
+          "audio": "data/audio/vocab/adaptation.mp3"
+        },
+        {
+          "word": "mitigation",
+          "phonetic": "/ˌmɪtɪˈɡeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of making something less severe. 缓解；减缓。",
+          "audio": "data/audio/vocab/mitigation.mp3"
+        },
+        {
+          "word": "consensus",
+          "phonetic": "/kənˈsensəs/",
+          "pos": "n.",
+          "definition": "General agreement. 共识。",
+          "audio": "data/audio/vocab/consensus.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_env_04_full.mp3"
+}

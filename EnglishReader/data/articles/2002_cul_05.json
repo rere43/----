@@ -1,0 +1,92 @@
+{
+  "id": "2002_cul_05",
+  "year": "2002",
+  "category": "Culture",
+  "title": "The Reality Television Phenomenon Expands",
+  "title_zh": "真人秀电视现象扩展",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "Reality television consolidated its dominance of popular entertainment in 2002, with competition and elimination formats attracting unprecedented viewership. Programs featuring ordinary individuals competing for prizes or romantic partners captivated audiences seeking unscripted drama. Networks discovered that reality programming delivered impressive ratings at substantially lower production costs than scripted series.",
+      "translation": "2002年，真人秀电视巩固了其在大众娱乐领域的主导地位，竞赛和淘汰形式吸引了前所未有的收视率。以普通人竞争奖品或浪漫伴侣为特色的节目吸引了寻求无剧本戏剧的观众。电视网络发现，真人秀节目以比剧本剧集低得多的制作成本带来了令人印象深刻的收视率。",
+      "vocab": [
+        {
+          "word": "consolidate",
+          "phonetic": "/kənˈsɒlɪdeɪt/",
+          "pos": "v.",
+          "definition": "To strengthen or make more secure. 巩固；加强。",
+          "audio": "data/audio/vocab/consolidate.mp3"
+        },
+        {
+          "word": "elimination",
+          "phonetic": "/ɪˌlɪmɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The process of removing or excluding. 淘汰；消除。",
+          "audio": "data/audio/vocab/elimination.mp3"
+        },
+        {
+          "word": "captivate",
+          "phonetic": "/ˈkæptɪveɪt/",
+          "pos": "v.",
+          "definition": "To attract and hold attention. 吸引；迷住。",
+          "audio": "data/audio/vocab/captivate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Cultural critics debated whether these programs reflected authentic human behavior or manufactured controversy for entertainment purposes. Participants willingly exposed intimate aspects of their lives to public scrutiny in pursuit of fame and financial rewards. The genre raised ethical questions about exploitation and the boundaries of acceptable entertainment.",
+      "translation": "文化评论家争论这些节目是反映了真实的人类行为，还是为了娱乐目的而制造争议。参与者为了追求名声和经济回报，自愿将生活的私密方面暴露在公众的审视之下。这种类型引发了关于剥削和可接受娱乐界限的伦理问题。",
+      "vocab": [
+        {
+          "word": "authentic",
+          "phonetic": "/ɔːˈθentɪk/",
+          "pos": "adj.",
+          "definition": "Genuine and real. 真实的；可信的。",
+          "audio": "data/audio/vocab/authentic.mp3"
+        },
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtəni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审视；仔细检查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "exploitation",
+          "phonetic": "/ˌeksplɔɪˈteɪʃn/",
+          "pos": "n.",
+          "definition": "The act of treating someone unfairly. 剥削；利用。",
+          "audio": "data/audio/vocab/exploitation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The phenomenon influenced broader social attitudes toward privacy and celebrity. Aspiring entertainers increasingly viewed reality shows as viable pathways to recognition, bypassing traditional talent development routes. Sociologists observed that the genre reflected and reinforced cultural values emphasizing competition, individualism, and immediate gratification.",
+      "translation": "这一现象影响了更广泛的社会对隐私和名人的态度。有抱负的艺人越来越多地将真人秀视为获得认可的可行途径，绕过了传统的人才培养路线。社会学家观察到，这种类型反映并强化了强调竞争、个人主义和即时满足的文化价值观。",
+      "vocab": [
+        {
+          "word": "aspiring",
+          "phonetic": "/əˈspaɪərɪŋ/",
+          "pos": "adj.",
+          "definition": "Directing hopes toward becoming. 有抱负的；渴望成为的。",
+          "audio": "data/audio/vocab/aspiring.mp3"
+        },
+        {
+          "word": "bypass",
+          "phonetic": "/ˈbaɪpɑːs/",
+          "pos": "v.",
+          "definition": "To go around or avoid. 绕过；避开。",
+          "audio": "data/audio/vocab/bypass.mp3"
+        },
+        {
+          "word": "gratification",
+          "phonetic": "/ˌɡrætɪfɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "Pleasure or satisfaction. 满足；满意。",
+          "audio": "data/audio/vocab/gratification.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_cul_05_full.mp3"
+}

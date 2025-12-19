@@ -1,0 +1,92 @@
+{
+  "id": "2008_eco_06",
+  "year": "2008",
+  "category": "Economy",
+  "title": "Oil Price Volatility Shakes Markets",
+  "title_zh": "油价波动震动市场",
+  "source": "Bloomberg",
+  "chunks": [
+    {
+      "text": "In 2008, the price of crude oil experienced extreme volatility, reaching a historic peak of over $147 per barrel in July before crashing later in the year. This dramatic surge was driven by geopolitical tensions, a weak dollar, and speculation about peak oil production. The high energy costs placed a heavy burden on consumers and businesses globally.",
+      "translation": "2008年，原油价格经历了极度波动，7月份达到每桶超过147美元的历史峰值，随后在年底暴跌。这种急剧飙升是由地缘政治紧张局势、美元疲软以及对石油生产峰值的猜测推动的。高昂的能源成本给全球消费者和企业带来了沉重负担。",
+      "vocab": [
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "Liable to change rapidly and unpredictably, especially for the worse. 波动性，不稳定性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        },
+        {
+          "word": "geopolitical",
+          "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to politics, especially international relations, as influenced by geographical factors. 地缘政治的。",
+          "audio": "data/audio/vocab/geopolitical.mp3"
+        },
+        {
+          "word": "speculation",
+          "phonetic": "/ˌspekjʊˈleɪʃn/",
+          "pos": "n.",
+          "definition": "Investment in stocks, property, or other ventures in the hope of gain but with the risk of loss. 投机，推测。",
+          "audio": "data/audio/vocab/speculation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The subsequent crash was precipitated by the onset of the global financial crisis, which severely dampened demand. This boom-and-bust cycle underscored the world's dependence on fossil fuels and the economic vulnerability associated with energy price fluctuations. Airlines and transportation companies were particularly hit hard, with many facing bankruptcy.",
+      "translation": "随后的暴跌是由全球金融危机的爆发引发的，这场危机严重抑制了需求。这种繁荣与萧条的周期强调了世界对化石燃料的依赖以及与能源价格波动相关的经济脆弱性。航空公司和运输公司受到的打击尤为严重，许多面临破产。",
+      "vocab": [
+        {
+          "word": "dampened",
+          "phonetic": "/ˈdæmpənd/",
+          "pos": "v.",
+          "definition": "Make less strong or intense. 抑制，减弱。",
+          "audio": "data/audio/vocab/dampened.mp3"
+        },
+        {
+          "word": "fluctuations",
+          "phonetic": "/ˌflʌktʃʊˈeɪʃnz/",
+          "pos": "n.",
+          "definition": "An irregular rising and falling in number or amount; a variation. 波动，起伏。",
+          "audio": "data/audio/vocab/fluctuations.mp3"
+        },
+        {
+          "word": "bankruptcy",
+          "phonetic": "/ˈbæŋkrʌptsi/",
+          "pos": "n.",
+          "definition": "The state of being completely lacking in a particular quality or value; financial ruin. 破产，倒闭。",
+          "audio": "data/audio/vocab/bankruptcy.mp3"
+        }
+      ]
+    },
+    {
+      "text": "These events accelerated interest in alternative energy sources and energy efficiency measures. Policymakers began to prioritize energy security, seeking to diversify supply chains and reduce reliance on imported oil. The oil shock of 2008 served as a stark reminder of the intricate link between energy markets and the broader global economy.",
+      "translation": "这些事件加速了人们对替代能源和能源效率措施的兴趣。决策者开始优先考虑能源安全，寻求多样化供应链并减少对进口石油的依赖。2008年的石油冲击严厉提醒人们能源市场与更广泛的全球经济之间错综复杂的联系。",
+      "vocab": [
+        {
+          "word": "diversify",
+          "phonetic": "/daɪˈvɜːsɪfaɪ/",
+          "pos": "v.",
+          "definition": "Make or become more diverse or varied. 多样化，多元化。",
+          "audio": "data/audio/vocab/diversify.mp3"
+        },
+        {
+          "word": "reliance",
+          "phonetic": "/rɪˈlaɪəns/",
+          "pos": "n.",
+          "definition": "Dependence on or trust in someone or something. 依赖，信任。",
+          "audio": "data/audio/vocab/reliance.mp3"
+        },
+        {
+          "word": "intricate",
+          "phonetic": "/ˈɪntrɪkət/",
+          "pos": "adj.",
+          "definition": "Very complicated or detailed. 错综复杂的。",
+          "audio": "data/audio/vocab/intricate.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_eco_06_full.mp3"
+}

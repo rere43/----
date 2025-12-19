@@ -1,0 +1,95 @@
+{
+  "id": "2011_eco_06",
+  "year": "2011",
+  "category": "Economy",
+  "title": "The Global Gold Rush and Inflation Fears",
+  "title_zh": "全球淘金热与通胀担忧",
+  "source": "Bloomberg",
+  "chunks": [
+    {
+      "text": "In 2011, the price of gold surged to historic highs as global investors sought refuge from economic instability. Concerns over the European sovereign debt crisis and the slow recovery of the US economy led many to view gold as a reliable safe haven. This intense demand reflected a widespread lack of confidence in traditional paper currencies and government-backed securities.",
+      "translation": "2011年，随着全球投资者寻求避开经济不稳定的避难所，黄金价格飙升至历史高点。对欧洲主权债务危机和美国经济缓慢复苏的担忧，促使许多人将黄金视为可靠的避风港。这种强烈的需求反映了人们对传统纸币和政府担保证券普遍缺乏信心。",
+      "vocab": [
+        {
+          "word": "surged",
+          "phonetic": "/sɜːrdʒd/",
+          "pos": "v.",
+          "definition": "Moved suddenly and powerfully forward or upward. 飙升。",
+          "audio": "data/audio/vocab/surged.mp3"
+        },
+        {
+          "word": "refuge",
+          "phonetic": "/ˈrefjuːdʒ/",
+          "pos": "n.",
+          "definition": "A condition of being safe or sheltered from pursuit, danger, or trouble. 避难。",
+          "audio": "data/audio/vocab/refuge.mp3"
+        },
+        {
+          "word": "haven",
+          "phonetic": "/ˈheɪvn/",
+          "pos": "n.",
+          "definition": "A place of safety or refuge. 港湾，避难所。",
+          "audio": "data/audio/vocab/haven.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_06_chunk_0.mp3"
+    },
+    {
+      "text": "Economists debated whether this surge was a rational response to monetary expansion or a speculative bubble driven by fear. Central banks around the world, particularly in emerging economies, increased their gold reserves to diversify their assets and hedge against inflation. This trend highlighted the intricate connection between geopolitical tensions and commodity market volatility.",
+      "translation": "经济学家们争论这种飙升是对货币扩张的理性反应，还是由恐惧驱动的投机泡沫。世界各地的中央银行，特别是新兴经济体的中央银行，增加了黄金储备，以实现资产多样化并对冲通货膨胀。这一趋势突显了地缘政治紧张局势与大宗商品市场波动之间错综复杂的联系。",
+      "vocab": [
+        {
+          "word": "monetary",
+          "phonetic": "/ˈmʌnɪtri/",
+          "pos": "adj.",
+          "definition": "Relating to money or currency. 货币的。",
+          "audio": "data/audio/vocab/monetary.mp3"
+        },
+        {
+          "word": "hedge",
+          "phonetic": "/hedʒ/",
+          "pos": "v.",
+          "definition": "Protect oneself against loss on (a bet or investment). 对冲，规避。",
+          "audio": "data/audio/vocab/hedge.mp3"
+        },
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "Liability to change rapidly and unpredictably. 波动性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_06_chunk_1.mp3"
+    },
+    {
+      "text": "While the high price of gold benefited mining companies, it also placed pressure on industries that rely on the precious metal for manufacturing and jewelry. Furthermore, the volatility in gold prices served as a barometer for global economic sentiment, signaling a period of prolonged uncertainty. By year-end, the debate over the future of the gold standard and the stability of the global financial system remained unresolved.",
+      "translation": "虽然高昂的金价使矿业公司获益，但也给依赖贵金属进行制造和首饰加工的行业带来了压力。此外，金价的波动成为了全球经济情绪的晴雨表，标志着一个长期不确定的时期。到年底，关于金本位制的未来和全球金融体系稳定性的争论仍未解决。",
+      "vocab": [
+        {
+          "word": "barometer",
+          "phonetic": "/bəˈrɒmɪtər/",
+          "pos": "n.",
+          "definition": "Something that reflects changes in circumstances or opinions. 晴雨表。",
+          "audio": "data/audio/vocab/barometer.mp3"
+        },
+        {
+          "word": "sentiment",
+          "phonetic": "/ˈsentɪmənt/",
+          "pos": "n.",
+          "definition": "A view of or attitude toward a situation or event; an opinion. 情绪，观点。",
+          "audio": "data/audio/vocab/sentiment.mp3"
+        },
+        {
+          "word": "prolonged",
+          "phonetic": "/prəˈlɒŋd/",
+          "pos": "adj.",
+          "definition": "Continuing for a long time or longer than usual. 持续很久的。",
+          "audio": "data/audio/vocab/prolonged.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_eco_06_full.mp3"
+}

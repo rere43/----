@@ -1,0 +1,92 @@
+{
+  "id": "2002_eco_01",
+  "year": "2002",
+  "category": "Economy",
+  "title": "The Euro Becomes a Tangible Reality",
+  "title_zh": "欧元成为有形现实",
+  "source": "Financial Times",
+  "chunks": [
+    {
+      "text": "On January 1st, 2002, twelve European nations simultaneously introduced euro banknotes and coins, completing the most ambitious monetary transition in history. Citizens queued at banks and ATMs to obtain the new currency that would replace their familiar national denominations. This unprecedented logistical operation involved distributing billions of notes and coins within weeks.",
+      "translation": "2002年1月1日，十二个欧洲国家同时引入欧元纸币和硬币，完成了历史上最雄心勃勃的货币转型。公民们在银行和自动取款机前排队领取将取代他们熟悉的本国货币面额的新货币。这一史无前例的后勤行动涉及在数周内分发数十亿张纸币和硬币。",
+      "vocab": [
+        {
+          "word": "simultaneously",
+          "phonetic": "/ˌsɪmlˈteɪniəsli/",
+          "pos": "adv.",
+          "definition": "At the same time. 同时地；同步地。",
+          "audio": "data/audio/vocab/simultaneously.mp3"
+        },
+        {
+          "word": "denomination",
+          "phonetic": "/dɪˌnɒmɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The face value of a currency unit. 面额；面值。",
+          "audio": "data/audio/vocab/denomination.mp3"
+        },
+        {
+          "word": "logistical",
+          "phonetic": "/ləˈdʒɪstɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to organization and implementation. 后勤的；组织上的。",
+          "audio": "data/audio/vocab/logistical.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Economists debated whether the common currency would strengthen European economic integration or expose structural weaknesses among member states. Skeptics warned that surrendering monetary sovereignty would limit countries' ability to respond to regional economic shocks. Supporters countered that shared currency would eliminate exchange rate volatility and reduce transaction costs.",
+      "translation": "经济学家们争论共同货币是会加强欧洲经济一体化，还是会暴露成员国之间的结构性弱点。怀疑论者警告说，放弃货币主权将限制各国应对区域经济冲击的能力。支持者则反驳说，共同货币将消除汇率波动并降低交易成本。",
+      "vocab": [
+        {
+          "word": "sovereignty",
+          "phonetic": "/ˈsɒvrənti/",
+          "pos": "n.",
+          "definition": "Supreme power or authority. 主权；最高统治权。",
+          "audio": "data/audio/vocab/sovereignty.mp3"
+        },
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "Liability to change rapidly and unpredictably. 波动性；不稳定性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        },
+        {
+          "word": "transaction",
+          "phonetic": "/trænˈzækʃn/",
+          "pos": "n.",
+          "definition": "An instance of buying or selling. 交易；买卖。",
+          "audio": "data/audio/vocab/transaction.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The psychological impact of abandoning historic currencies like the Deutsche Mark and French Franc proved significant for many Europeans. National currencies had long symbolized cultural identity and economic prowess. Nevertheless, the practical benefits of traveling and conducting business across borders without currency exchange gradually won public acceptance.",
+      "translation": "对许多欧洲人来说，放弃德国马克和法国法郎等历史货币的心理影响是巨大的。国家货币长期以来象征着文化认同和经济实力。尽管如此，无需货币兑换即可跨境旅行和开展业务的实际好处逐渐赢得了公众的认可。",
+      "vocab": [
+        {
+          "word": "prowess",
+          "phonetic": "/ˈpraʊəs/",
+          "pos": "n.",
+          "definition": "Skill or expertise in a particular field. 实力；高超技艺。",
+          "audio": "data/audio/vocab/prowess.mp3"
+        },
+        {
+          "word": "symbolize",
+          "phonetic": "/ˈsɪmbəlaɪz/",
+          "pos": "v.",
+          "definition": "To represent or stand for something. 象征；代表。",
+          "audio": "data/audio/vocab/symbolize.mp3"
+        },
+        {
+          "word": "acceptance",
+          "phonetic": "/əkˈseptəns/",
+          "pos": "n.",
+          "definition": "The action of agreeing to receive something. 接受；认可。",
+          "audio": "data/audio/vocab/acceptance.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_eco_01_full.mp3"
+}

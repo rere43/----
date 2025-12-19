@@ -1,0 +1,92 @@
+{
+  "id": "2000_eco_01",
+  "year": "2000",
+  "category": "Economy",
+  "title": "The Rise of E-commerce in the New Millennium",
+  "title_zh": "新千年电子商务的崛起",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "As the world entered the new millennium, electronic commerce emerged as a transformative force in global trade. Traditional retailers faced unprecedented challenges from online competitors who offered convenience and competitive pricing. The dot-com boom attracted billions in venture capital, fundamentally reshaping consumer expectations.",
+      "translation": "随着世界步入新千年，电子商务作为一股变革力量在全球贸易中崭露头角。传统零售商面临着来自提供便利服务和具有竞争力价格的网络竞争对手的空前挑战。互联网繁荣吸引了数十亿美元的风险资本，从根本上重塑了消费者的期望。",
+      "vocab": [
+        {
+          "word": "millennium",
+          "phonetic": "/mɪˈleniəm/",
+          "pos": "n.",
+          "definition": "A period of one thousand years. 千年；千禧年。",
+          "audio": "data/audio/vocab/millennium.mp3"
+        },
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 前所未有的；史无前例的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "venture capital",
+          "phonetic": "/ˈventʃər ˈkæpɪtl/",
+          "pos": "n.",
+          "definition": "Money invested in new businesses with high growth potential. 风险资本；创业投资。",
+          "audio": "data/audio/vocab/venturecapital.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Major corporations scrambled to establish their digital presence, recognizing that the internet represented more than a passing trend. Amazon and eBay demonstrated that virtual marketplaces could rival physical stores in both scale and profitability. This paradigm shift prompted widespread restructuring across multiple industries.",
+      "translation": "各大企业争先恐后地建立其数字化存在，认识到互联网代表的不仅仅是一时的潮流。亚马逊和易贝证明了虚拟市场在规模和盈利能力上都可以与实体店相媲美。这一范式转变促使多个行业进行广泛的重组。",
+      "vocab": [
+        {
+          "word": "scramble",
+          "phonetic": "/ˈskræmbl/",
+          "pos": "v.",
+          "definition": "To compete or struggle eagerly with others for something. 争抢；仓促行动。",
+          "audio": "data/audio/vocab/scramble.mp3"
+        },
+        {
+          "word": "paradigm",
+          "phonetic": "/ˈpærədaɪm/",
+          "pos": "n.",
+          "definition": "A typical example or pattern of something. 范式；典范。",
+          "audio": "data/audio/vocab/paradigm.mp3"
+        },
+        {
+          "word": "profitability",
+          "phonetic": "/ˌprɒfɪtəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The degree to which a business yields profit. 盈利能力；收益性。",
+          "audio": "data/audio/vocab/profitability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, skeptics warned that inflated valuations could not be sustained indefinitely. Many dot-com enterprises lacked viable business models, relying instead on speculative investor enthusiasm. The subsequent market correction would validate these concerns, teaching valuable lessons about sustainable growth.",
+      "translation": "然而，怀疑论者警告说，过高的估值不可能无限期地维持下去。许多互联网企业缺乏可行的商业模式，而是依赖投机性的投资者热情。随后的市场调整将验证这些担忧，为可持续增长提供了宝贵的教训。",
+      "vocab": [
+        {
+          "word": "skeptic",
+          "phonetic": "/ˈskeptɪk/",
+          "pos": "n.",
+          "definition": "A person inclined to question accepted opinions. 怀疑论者；持怀疑态度的人。",
+          "audio": "data/audio/vocab/skeptic.mp3"
+        },
+        {
+          "word": "valuation",
+          "phonetic": "/ˌvæljuˈeɪʃn/",
+          "pos": "n.",
+          "definition": "An estimation of something's worth. 估值；评价。",
+          "audio": "data/audio/vocab/valuation.mp3"
+        },
+        {
+          "word": "speculative",
+          "phonetic": "/ˈspekjələtɪv/",
+          "pos": "adj.",
+          "definition": "Involving a high degree of risk based on conjecture. 投机的；推测性的。",
+          "audio": "data/audio/vocab/speculative.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_eco_01_full.mp3"
+}

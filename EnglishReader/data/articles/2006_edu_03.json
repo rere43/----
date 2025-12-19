@@ -1,0 +1,92 @@
+{
+  "id": "2006_edu_03",
+  "year": "2006",
+  "category": "Education",
+  "title": "Universities Deepen Global Collaboration",
+  "title_zh": "大学深化全球合作",
+  "source": "UNESCO",
+  "chunks": [
+    {
+      "text": "Universities in 2006 widened cross-border partnerships, and the push for mutual accreditation became more urgent. Student mobility rose rapidly as joint degrees and exchange programs promised a more global curriculum.",
+      "translation": "2006年，大学扩大了跨境合作伙伴关系，推动互认认证变得更加迫切。联合学位和交换项目承诺更全球化的课程体系，使学生流动性迅速上升。",
+      "vocab": [
+        {
+          "word": "accreditation",
+          "phonetic": "/əˌkredɪˈteɪʃn/",
+          "pos": "n.",
+          "definition": "Official recognition or approval. 认证；资格认可。",
+          "audio": "data/audio/vocab/accreditation.mp3"
+        },
+        {
+          "word": "mobility",
+          "phonetic": "/məʊˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to move or be mobile. 流动性。",
+          "audio": "data/audio/vocab/mobility.mp3"
+        },
+        {
+          "word": "curriculum",
+          "phonetic": "/kəˈrɪkjələm/",
+          "pos": "n.",
+          "definition": "A course of study. 课程体系。",
+          "audio": "data/audio/vocab/curriculum.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Campuses experimented with blended delivery, combining lectures with online discussion and streaming tutorials. Teachers debated whether new pedagogy and more synchronous tools truly improved accessibility for working adults.",
+      "translation": "校园试行混合式授课，将课堂讲授与在线讨论和流媒体辅导结合。教师们讨论新的教学法以及更同步的工具是否真正提升了在职成人的可达性。",
+      "vocab": [
+        {
+          "word": "pedagogy",
+          "phonetic": "/ˈpedəɡɒdʒi/",
+          "pos": "n.",
+          "definition": "The method of teaching. 教学法。",
+          "audio": "data/audio/vocab/pedagogy.mp3"
+        },
+        {
+          "word": "synchronous",
+          "phonetic": "/ˈsɪŋkrənəs/",
+          "pos": "adj.",
+          "definition": "Happening at the same time. 同步的。",
+          "audio": "data/audio/vocab/synchronous.mp3"
+        },
+        {
+          "word": "accessibility",
+          "phonetic": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being reachable or usable. 可达性；可访问性。",
+          "audio": "data/audio/vocab/accessibility.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments also demanded a common benchmark for learning outcomes and greater accountability from institutions receiving public funds. Critics warned that such pressure could undermine equity if schools focused only on test performance.",
+      "translation": "政府还要求学习成果有统一基准，并要求接受公共资金的机构承担更高问责。批评者警告，如果学校只关注考试成绩，这种压力可能损害公平性。",
+      "vocab": [
+        {
+          "word": "benchmark",
+          "phonetic": "/ˈbentʃmɑːk/",
+          "pos": "n.",
+          "definition": "A standard for comparison. 基准。",
+          "audio": "data/audio/vocab/benchmark.mp3"
+        },
+        {
+          "word": "accountability",
+          "phonetic": "/əˌkaʊntəˈbɪləti/",
+          "pos": "n.",
+          "definition": "Responsibility to account for actions. 问责；责任。",
+          "audio": "data/audio/vocab/accountability.mp3"
+        },
+        {
+          "word": "equity",
+          "phonetic": "/ˈekwəti/",
+          "pos": "n.",
+          "definition": "Fairness; impartiality. 公平；公正。",
+          "audio": "data/audio/vocab/equity.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_edu_03_full.mp3"
+}

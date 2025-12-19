@@ -1,0 +1,92 @@
+{
+  "id": "2009_tec_06",
+  "year": "2009",
+  "category": "Technology",
+  "title": "Twitter's Role in Real-Time News",
+  "title_zh": "Twitter在实时新闻中的作用",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "By 2009, Twitter had evolved from a microblogging curiosity into a potent tool for real-time information dissemination. Its 140-character limit forced conciseness, making it ideal for breaking news updates. Major events, such as the Hudson River plane landing, were reported on the platform by eyewitnesses moments before traditional media arrived.",
+      "translation": "到2009年，Twitter已从一个微博客的新奇事物演变成一个强大的实时信息传播工具。其140个字符的限制迫使内容简洁，使其成为突发新闻更新的理想选择。诸如哈德逊河飞机迫降等重大事件，在传统媒体到达之前的片刻，就已被目击者在该平台上报道。",
+      "vocab": [
+        {
+          "word": "dissemination",
+          "phonetic": "/dɪˌsemɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The act of spreading something, especially information, widely. 传播，散布。",
+          "audio": "data/audio/vocab/dissemination.mp3"
+        },
+        {
+          "word": "conciseness",
+          "phonetic": "/kənˈsaɪsnəs/",
+          "pos": "n.",
+          "definition": "The quality of being brief and comprehensive. 简洁，简明。",
+          "audio": "data/audio/vocab/conciseness.mp3"
+        },
+        {
+          "word": "eyewitnesses",
+          "phonetic": "/ˈaɪwɪtnəsɪz/",
+          "pos": "n.",
+          "definition": "A person who has personally seen something happen and so can give a first-hand description of it. 目击者。",
+          "audio": "data/audio/vocab/eyewitnesses.mp3"
+        }
+      ]
+    },
+    {
+      "text": "This capability transformed journalism, forcing news organizations to adapt to the speed of social media. Reporters began using the platform to source stories and engage with audiences directly. However, the lack of editorial oversight also led to the rapid spread of unverified rumors, challenging the accuracy and reliability of information.",
+      "translation": "这种能力改变了新闻业，迫使新闻机构适应社交媒体的速度。记者开始使用该平台寻找故事来源并直接与受众互动。然而，缺乏编辑监管也导致未经验证的谣言迅速传播，挑战了信息的准确性和可靠性。",
+      "vocab": [
+        {
+          "word": "journalism",
+          "phonetic": "/ˈdʒɜːnəlɪzəm/",
+          "pos": "n.",
+          "definition": "The activity or profession of writing for newspapers, magazines, or news websites or preparing news to be broadcast. 新闻业。",
+          "audio": "data/audio/vocab/journalism.mp3"
+        },
+        {
+          "word": "oversight",
+          "phonetic": "/ˈəʊvəsaɪt/",
+          "pos": "n.",
+          "definition": "The action of overseeing something. 监管，监督。",
+          "audio": "data/audio/vocab/oversight.mp3"
+        },
+        {
+          "word": "reliability",
+          "phonetic": "/rɪˌlaɪəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being trustworthy or of performing consistently well. 可靠性。",
+          "audio": "data/audio/vocab/reliability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Twitter also played a significant role in political activism, notably during the protests in Iran following the disputed presidential election. It allowed dissidents to organize and communicate with the outside world despite government censorship. This phenomenon was dubbed the 'Twitter Revolution,' highlighting technology's potential to facilitate social change.",
+      "translation": "Twitter在政治行动主义中也发挥了重要作用，特别是在备受争议的总统选举后伊朗的抗议活动中。尽管政府进行了审查，它仍允许持不同政见者组织起来并与外界沟通。这一现象被称为“Twitter革命”，突显了技术促进社会变革的潜力。",
+      "vocab": [
+        {
+          "word": "activism",
+          "phonetic": "/ˈæktɪvɪzəm/",
+          "pos": "n.",
+          "definition": "The policy or action of using vigorous campaigning to bring about political or social change. 行动主义，激进主义。",
+          "audio": "data/audio/vocab/activism.mp3"
+        },
+        {
+          "word": "dissidents",
+          "phonetic": "/ˈdɪsɪdənts/",
+          "pos": "n.",
+          "definition": "A person who opposes official policy, especially that of an authoritarian state. 持不同政见者，异议人士。",
+          "audio": "data/audio/vocab/dissidents.mp3"
+        },
+        {
+          "word": "censorship",
+          "phonetic": "/ˈsensəʃɪp/",
+          "pos": "n.",
+          "definition": "The suppression or prohibition of any parts of books, films, news, etc. that are considered obscene, politically unacceptable, or a threat to security. 审查制度。",
+          "audio": "data/audio/vocab/censorship.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_tec_06_full.mp3"
+}

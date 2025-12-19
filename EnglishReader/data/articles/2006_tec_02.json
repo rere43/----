@@ -1,0 +1,92 @@
+{
+  "id": "2006_tec_02",
+  "year": "2006",
+  "category": "Technology",
+  "title": "Web 2.0 Accelerates Social Platforms",
+  "title_zh": "Web 2.0加速社交平台发展",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "In 2006, Web 2.0 services expanded, encouraging a participatory culture in which users created and shared content rather than passively consuming it. Cleaner interface design and stronger community features helped small startups compete with established portals.",
+      "translation": "2006年，Web 2.0 服务迅速扩张，鼓励一种参与式文化，用户创造并分享内容，而不是被动消费。更简洁的界面设计和更强的社区功能帮助小型初创公司与成熟门户竞争。",
+      "vocab": [
+        {
+          "word": "participatory",
+          "phonetic": "/pɑːˈtɪsɪpətəri/",
+          "pos": "adj.",
+          "definition": "Involving active participation. 参与式的。",
+          "audio": "data/audio/vocab/participatory.mp3"
+        },
+        {
+          "word": "interface",
+          "phonetic": "/ˈɪntəfeɪs/",
+          "pos": "n.",
+          "definition": "A point of interaction between systems. 界面；交互界面。",
+          "audio": "data/audio/vocab/interface.mp3"
+        },
+        {
+          "word": "community",
+          "phonetic": "/kəˈmjuːnəti/",
+          "pos": "n.",
+          "definition": "A group of people with shared interests. 社区；群体。",
+          "audio": "data/audio/vocab/community.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Twitter introduced microblogging and showed that extreme brevity could still support lively public conversation. Rapid diffusion through mobile phones and RSS feeds made short updates a new media habit.",
+      "translation": "Twitter 推出了微博式微型博客，表明极度的简洁仍能支撑活跃的公共对话。通过手机和 RSS 订阅的快速扩散，使短更新成为新的媒体习惯。",
+      "vocab": [
+        {
+          "word": "microblogging",
+          "phonetic": "/ˈmaɪkrəʊˌblɒɡɪŋ/",
+          "pos": "n.",
+          "definition": "Posting very short blog updates. 微型博客。",
+          "audio": "data/audio/vocab/microblogging.mp3"
+        },
+        {
+          "word": "brevity",
+          "phonetic": "/ˈbrevəti/",
+          "pos": "n.",
+          "definition": "Shortness of time or expression. 简洁；简短。",
+          "audio": "data/audio/vocab/brevity.mp3"
+        },
+        {
+          "word": "diffusion",
+          "phonetic": "/dɪˈfjuːʒən/",
+          "pos": "n.",
+          "definition": "The spread of something. 扩散；传播。",
+          "audio": "data/audio/vocab/diffusion.mp3"
+        }
+      ]
+    },
+    {
+      "text": "As audiences surged, companies invested in backend scalability and new advertising formats aimed at gradual monetization. The rise of data analytics promised clearer insights into user behavior and product direction.",
+      "translation": "随着受众激增，企业投资后端可扩展性，并尝试面向渐进式变现的新广告形式。数据分析的兴起承诺提供更清晰的用户行为与产品方向洞察。",
+      "vocab": [
+        {
+          "word": "scalability",
+          "phonetic": "/ˌskeɪləˈbɪləti/",
+          "pos": "n.",
+          "definition": "Ability to grow without losing performance. 可扩展性。",
+          "audio": "data/audio/vocab/scalability.mp3"
+        },
+        {
+          "word": "monetization",
+          "phonetic": "/ˌmʌnɪtaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of making revenue. 变现；货币化。",
+          "audio": "data/audio/vocab/monetization.mp3"
+        },
+        {
+          "word": "analytics",
+          "phonetic": "/ˌænəˈlɪtɪks/",
+          "pos": "n.",
+          "definition": "Systematic data analysis. 分析；数据分析。",
+          "audio": "data/audio/vocab/analytics.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_tec_02_full.mp3"
+}

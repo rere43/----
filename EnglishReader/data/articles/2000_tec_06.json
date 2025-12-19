@@ -1,0 +1,92 @@
+{
+  "id": "2000_tec_06",
+  "year": "2000",
+  "category": "Technology",
+  "title": "The Human Genome Project Approaches Completion",
+  "title_zh": "人类基因组计划接近完成",
+  "source": "Science",
+  "chunks": [
+    {
+      "text": "The year 2000 marked a pivotal milestone in biological science as researchers announced a working draft of the human genome sequence. This unprecedented achievement represented over a decade of collaborative effort among laboratories worldwide. Scientists had successfully mapped approximately three billion base pairs that constitute human DNA.",
+      "translation": "2000年是生物科学的一个关键里程碑，研究人员宣布了人类基因组序列的工作草图。这一前所未有的成就代表了全世界实验室十多年的合作努力。科学家们成功地绘制了构成人类DNA的大约三十亿个碱基对。",
+      "vocab": [
+        {
+          "word": "pivotal",
+          "phonetic": "/ˈpɪvətl/",
+          "pos": "adj.",
+          "definition": "Of crucial importance. 关键的；核心的。",
+          "audio": "data/audio/vocab/pivotal.mp3"
+        },
+        {
+          "word": "milestone",
+          "phonetic": "/ˈmaɪlstəʊn/",
+          "pos": "n.",
+          "definition": "A significant stage or event. 里程碑；重要事件。",
+          "audio": "data/audio/vocab/milestone.mp3"
+        },
+        {
+          "word": "constitute",
+          "phonetic": "/ˈkɒnstɪtjuːt/",
+          "pos": "v.",
+          "definition": "To be the parts that form something. 构成；组成。",
+          "audio": "data/audio/vocab/constitute.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Medical researchers anticipated revolutionary applications in disease diagnosis and personalized treatment. Genetic testing promised to identify hereditary predispositions, enabling preventive interventions before symptoms manifested. Pharmaceutical companies envisioned developing targeted therapies tailored to individual genetic profiles.",
+      "translation": "医学研究人员预期在疾病诊断和个性化治疗方面将出现革命性的应用。基因检测有望识别遗传易感性，从而在症状出现之前进行预防性干预。制药公司设想开发针对个人基因特征量身定制的靶向疗法。",
+      "vocab": [
+        {
+          "word": "hereditary",
+          "phonetic": "/həˈredɪtəri/",
+          "pos": "adj.",
+          "definition": "Passed from parent to offspring through genes. 遗传的；世袭的。",
+          "audio": "data/audio/vocab/hereditary.mp3"
+        },
+        {
+          "word": "predisposition",
+          "phonetic": "/ˌpriːdɪspəˈzɪʃn/",
+          "pos": "n.",
+          "definition": "A tendency to a condition or behavior. 倾向；易感性。",
+          "audio": "data/audio/vocab/predisposition.mp3"
+        },
+        {
+          "word": "pharmaceutical",
+          "phonetic": "/ˌfɑːməˈsuːtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to medicinal drugs. 制药的；药学的。",
+          "audio": "data/audio/vocab/pharmaceutical.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Ethical considerations accompanied the scientific breakthrough, sparking debates about genetic privacy and discrimination. Critics expressed concerns about potential misuse of genetic information by employers and insurers. Legislators scrambled to establish regulatory frameworks protecting individuals from genetic discrimination while permitting beneficial research.",
+      "translation": "伴随着科学突破的是伦理方面的考量，引发了关于基因隐私和歧视的辩论。批评人士对雇主和保险公司可能滥用基因信息表示担忧。立法者争相建立监管框架，在允许有益研究的同时保护个人免受基因歧视。",
+      "vocab": [
+        {
+          "word": "breakthrough",
+          "phonetic": "/ˈbreɪkθruː/",
+          "pos": "n.",
+          "definition": "A major discovery or achievement. 突破；重大进展。",
+          "audio": "data/audio/vocab/breakthrough.mp3"
+        },
+        {
+          "word": "discrimination",
+          "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "Unjust treatment based on category. 歧视；区别对待。",
+          "audio": "data/audio/vocab/discrimination.mp3"
+        },
+        {
+          "word": "regulatory",
+          "phonetic": "/ˈreɡjələtəri/",
+          "pos": "adj.",
+          "definition": "Relating to rules and supervision. 监管的；管理的。",
+          "audio": "data/audio/vocab/regulatory.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_tec_06_full.mp3"
+}

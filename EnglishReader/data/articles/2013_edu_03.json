@@ -1,0 +1,95 @@
+{
+  "id": "2013_edu_03",
+  "year": "2013",
+  "category": "Education",
+  "title": "The Evolution of Personalized Learning",
+  "title_zh": "个性化学习的演进",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "In 2013, the educational sector increasingly embraced personalized learning models that utilize adaptive technology to tailor instruction to the individual needs of each student. By leveraging data analytics, schools aimed to identify learning gaps in real-time and provide customized pathways for student progress. This approach challenged the traditional 'one-size-fits-all' classroom model and emphasized student agency.",
+      "translation": "2013年，教育领域越来越多地采用个性化学习模式，利用自适应技术根据每个学生的个人需求定制教学。通过利用数据分析，学校旨在实时识别学习差距，并为学生的进步提供定制化路径。这种方法挑战了传统的“一刀切”课堂模式，并强调了学生的自主性。",
+      "vocab": [
+        {
+          "word": "adaptive",
+          "phonetic": "/əˈdæptɪv/",
+          "pos": "adj.",
+          "definition": "Able to adjust to new conditions. 自适应的。",
+          "audio": "data/audio/vocab/adaptive.mp3"
+        },
+        {
+          "word": "customized",
+          "phonetic": "/ˈkʌstəmaɪzd/",
+          "pos": "v.",
+          "definition": "Modify something to suit a particular individual or task. 定制的。",
+          "audio": "data/audio/vocab/customized.mp3"
+        },
+        {
+          "word": "agency",
+          "phonetic": "/ˈeɪdʒənsi/",
+          "pos": "n.",
+          "definition": "The capacity of an individual to act independently and make choices. 自主性。",
+          "audio": "data/audio/vocab/agency.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "While proponents highlighted the potential for higher engagement and academic success, critics raised concerns about the over-reliance on screens and the potential loss of social interaction. They argued that technology should supplement, not replace, the critical role of human educators in fostering emotional and social intelligence. The implementation of these systems also faced challenges related to data privacy and equitable access to high-speed internet.",
+      "translation": "虽然支持者强调了提高参与度和学业成功的潜力，但批评者对过度依赖屏幕以及可能丧失社交互动表示担忧。他们认为技术应该补充而非取代人类教育者在培养情感和社交智能方面的关键作用。这些系统的实施还面临着与数据隐私和高速互联网公平获取相关的挑战。",
+      "vocab": [
+        {
+          "word": "intelligence",
+          "phonetic": "/ɪnˈtelɪdʒəns/",
+          "pos": "n.",
+          "definition": "The ability to acquire and apply knowledge and skills. 智力，情报。",
+          "audio": "data/audio/vocab/intelligence.mp3"
+        },
+        {
+          "word": "equitable",
+          "phonetic": "/ˈekwɪtəbl/",
+          "pos": "adj.",
+          "definition": "Fair and impartial. 公平的，公正的。",
+          "audio": "data/audio/vocab/equitable.mp3"
+        },
+        {
+          "word": "supplement",
+          "phonetic": "/ˈsʌplɪment/",
+          "pos": "v.",
+          "definition": "Add an extra element to enhance or complete. 补充。",
+          "audio": "data/audio/vocab/supplement.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Despite these controversies, the trend towards digital-led personalized learning appeared irreversible as more districts invested in tablet initiatives and specialized software. The era signaled a transition from passive consumption of information to active participation in the learning process. By the end of 2013, the focus shifted towards evaluating the pedagogical impact of these tools rather than just their technological novelty.",
+      "translation": "尽管存在这些争议，随着更多学区投资于平板电脑计划和专门软件，向数字驱动的个性化学习转变的趋势似乎已不可逆转。这一时代标志着从被动消费信息向主动参与学习过程的转变。到2013年底，焦点已转向评估这些工具在教学上的影响，而非仅仅是其技术的新奇性。",
+      "vocab": [
+        {
+          "word": "irreversible",
+          "phonetic": "/ˌɪrɪˈvɜːrsəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be undone or altered. 不可逆转的。",
+          "audio": "data/audio/vocab/irreversible.mp3"
+        },
+        {
+          "word": "pedagogical",
+          "phonetic": "/ˌpedəˈgɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching. 教学法的。",
+          "audio": "data/audio/vocab/pedagogical.mp3"
+        },
+        {
+          "word": "novelty",
+          "phonetic": "/ˈnɒvlti/",
+          "pos": "n.",
+          "definition": "The quality of being new, original, or unusual. 新奇。",
+          "audio": "data/audio/vocab/novelty.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_edu_03_full.mp3"
+}

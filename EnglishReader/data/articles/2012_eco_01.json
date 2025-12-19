@@ -1,0 +1,95 @@
+{
+  "id": "2012_eco_01",
+  "year": "2012",
+  "category": "Economy",
+  "title": "Whatever It Takes to Save the Euro",
+  "title_zh": "不惜一切代价拯救欧元",
+  "source": "The Financial Times",
+  "chunks": [
+    {
+      "text": "The Eurozone faced its most critical moment in 2012 as the debt crisis threatened to disintegrate the common currency union. Financial markets were characterized by extreme anxiety, with borrowing costs for Spain and Italy reaching unsustainable levels. In July, Mario Draghi, the President of the European Central Bank, delivered a historic speech pledging to do 'whatever it takes' to preserve the euro.",
+      "translation": "欧元区在2012年面临其最关键的时刻，债务危机威胁要瓦解共同货币联盟。金融市场的特点是极度焦虑，西班牙和意大利的借贷成本达到了不可持续的水平。7月，欧洲央行行长马里奥·德拉吉发表了一场历史性的演讲，承诺将“不惜一切代价”维护欧元。",
+      "vocab": [
+        {
+          "word": "disintegrate",
+          "phonetic": "/dɪsˈɪntɪgreɪt/",
+          "pos": "v.",
+          "definition": "Break up into small parts as the result of impact or decay. 瓦解。",
+          "audio": "data/audio/vocab/disintegrate.mp3"
+        },
+        {
+          "word": "unsustainable",
+          "phonetic": "/ˌʌnsəˈsteɪnəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be maintained at the current rate or level. 不可持续的。",
+          "audio": "data/audio/vocab/unsustainable.mp3"
+        },
+        {
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːrv/",
+          "pos": "v.",
+          "definition": "Maintain (something) in its original or existing state. 维护，保存。",
+          "audio": "data/audio/vocab/preserve.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "This bold declaration acted as a decisive turning point, immediately calming volatile bond markets and restoring investor confidence. The introduction of the Outright Monetary Transactions program provided a safety net, although it came with strict conditions for structural reforms. Governments were forced to implement austerity measures to reduce budget deficits, which sparked widespread social unrest across Southern Europe.",
+      "translation": "这一大胆的宣言成为了一个决定性的转折点，立即平息了波动的债券市场并恢复了投资者信心。“直接货币交易”计划的推出提供了一个安全网，尽管它附带了结构性改革的严格条件。各国政府被迫实施紧缩措施以减少预算赤字，这在南欧各地引发了广泛的社会动荡。",
+      "vocab": [
+        {
+          "word": "decisive",
+          "phonetic": "/dɪˈsaɪsɪv/",
+          "pos": "adj.",
+          "definition": "Settling an issue; producing a definite result. 决定性的。",
+          "audio": "data/audio/vocab/decisive.mp3"
+        },
+        {
+          "word": "austerity",
+          "phonetic": "/ɔːˈsterəti/",
+          "pos": "n.",
+          "definition": "Difficult economic conditions created by government measures to reduce public expenditure. 紧缩。",
+          "audio": "data/audio/vocab/austerity.mp3"
+        },
+        {
+          "word": "deficits",
+          "phonetic": "/ˈdefɪsɪts/",
+          "pos": "n.",
+          "definition": "Amounts by which something, especially a sum of money, is too small. 赤字。",
+          "audio": "data/audio/vocab/deficits.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "While the immediate threat of a Eurozone breakup was averted, the crisis exposed deep structural flaws in the monetary union's architecture. It highlighted the challenges of maintaining a single currency without a unified fiscal policy. As 2012 came to an end, the debate shifted towards long-term integration and the necessity of closer political cooperation among European nations.",
+      "translation": "虽然欧元区解体的直接威胁得以避免，但这场危机暴露了货币联盟架构中深刻的结构性缺陷。它突显了在没有统一财政政策的情况下维持单一货币的挑战。随着2012年的结束，辩论转向了长期整合以及欧洲各国之间更紧密政治合作的必要性。",
+      "vocab": [
+        {
+          "word": "averted",
+          "phonetic": "/əˈvɜːrtɪd/",
+          "pos": "v.",
+          "definition": "Prevented or warded off (an undesirable occurrence). 避免。",
+          "audio": "data/audio/vocab/averted.mp3"
+        },
+        {
+          "word": "architecture",
+          "phonetic": "/ˈɑːrkɪtektʃər/",
+          "pos": "n.",
+          "definition": "The complex or carefully designed structure of something. 架构。",
+          "audio": "data/audio/vocab/architecture.mp3"
+        },
+        {
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈgreɪʃn/",
+          "pos": "n.",
+          "definition": "The action or process of integrating. 整合，一体化。",
+          "audio": "data/audio/vocab/integration.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_eco_01_full.mp3"
+}

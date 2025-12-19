@@ -1,0 +1,92 @@
+{
+  "id": "2001_env_04",
+  "year": "2001",
+  "category": "Environment",
+  "title": "The Kyoto Protocol Controversy Intensifies",
+  "title_zh": "《京都议定书》争议加剧",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "The withdrawal of the United States from the Kyoto Protocol in 2001 sent shockwaves through international environmental diplomacy. The Bush administration argued that mandatory emissions reductions would cripple the American economy without meaningfully addressing climate change. This decision undermined years of painstaking multilateral negotiations on greenhouse gas limitations.",
+      "translation": "2001年美国退出《京都议定书》在国际环境外交中引起了巨大震动。布什政府认为，强制性减排将削弱美国经济，而无法有效解决气候变化问题。这一决定破坏了多年来在温室气体限制方面艰苦的多边谈判。",
+      "vocab": [
+        {
+          "word": "withdrawal",
+          "phonetic": "/wɪðˈdrɔːəl/",
+          "pos": "n.",
+          "definition": "The act of removing or retreating. 退出；撤回。",
+          "audio": "data/audio/vocab/withdrawal.mp3"
+        },
+        {
+          "word": "cripple",
+          "phonetic": "/ˈkrɪpl/",
+          "pos": "v.",
+          "definition": "To severely damage or weaken. 严重削弱；使瘫痪。",
+          "audio": "data/audio/vocab/cripple.mp3"
+        },
+        {
+          "word": "painstaking",
+          "phonetic": "/ˈpeɪnzteɪkɪŋ/",
+          "pos": "adj.",
+          "definition": "Done with great care and thoroughness. 艰苦的；煞费苦心的。",
+          "audio": "data/audio/vocab/painstaking.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Environmental advocates condemned the rejection as shortsighted abdication of global leadership responsibility. Scientists warned that delays in reducing carbon emissions would accelerate irreversible ecological damage. European nations pledged to proceed with ratification despite American non-participation, though the protocol's effectiveness remained questionable without the world's largest emitter.",
+      "translation": "环保倡导者谴责这一拒绝是目光短浅地放弃全球领导责任。科学家警告说，延迟减少碳排放将加速不可逆转的生态破坏。尽管美国不参与，欧洲国家仍承诺继续批准该议定书，但在没有世界最大排放国参与的情况下，该议定书的有效性仍然存疑。",
+      "vocab": [
+        {
+          "word": "abdication",
+          "phonetic": "/ˌæbdɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of renouncing responsibility. 放弃；退位。",
+          "audio": "data/audio/vocab/abdication.mp3"
+        },
+        {
+          "word": "ratification",
+          "phonetic": "/ˌrætɪfɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "Formal approval of an agreement. 批准；认可。",
+          "audio": "data/audio/vocab/ratification.mp3"
+        },
+        {
+          "word": "emitter",
+          "phonetic": "/ɪˈmɪtər/",
+          "pos": "n.",
+          "definition": "Something that releases substances. 排放者；发射器。",
+          "audio": "data/audio/vocab/emitter.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The episode highlighted fundamental tensions between economic development priorities and environmental preservation imperatives. Developing nations criticized wealthy countries for imposing constraints while having historically contributed most to atmospheric pollution. Finding equitable mechanisms to distribute the burden of climate action remained an elusive but urgent goal.",
+      "translation": "这一事件凸显了经济发展优先事项与环境保护命令之间的根本矛盾。发展中国家批评富裕国家施加限制，而历史上对大气污染贡献最大的正是这些国家。找到公平分配气候行动负担的机制仍然是一个难以实现但紧迫的目标。",
+      "vocab": [
+        {
+          "word": "imperative",
+          "phonetic": "/ɪmˈperətɪv/",
+          "pos": "n.",
+          "definition": "An essential or urgent thing. 必要之事；迫切需要。",
+          "audio": "data/audio/vocab/imperative.mp3"
+        },
+        {
+          "word": "constraint",
+          "phonetic": "/kənˈstreɪnt/",
+          "pos": "n.",
+          "definition": "A limitation or restriction. 限制；约束。",
+          "audio": "data/audio/vocab/constraint.mp3"
+        },
+        {
+          "word": "elusive",
+          "phonetic": "/ɪˈluːsɪv/",
+          "pos": "adj.",
+          "definition": "Difficult to find, catch, or achieve. 难以捉摸的；难以实现的。",
+          "audio": "data/audio/vocab/elusive.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_env_04_full.mp3"
+}

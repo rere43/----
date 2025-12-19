@@ -1,0 +1,92 @@
+{
+  "id": "2007_edu_03",
+  "year": "2007",
+  "category": "Education",
+  "title": "Open Courseware Expands Access",
+  "title_zh": "开放课件扩大了教育机会",
+  "source": "The Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "In 2007, the movement to make university-level educational materials freely available online gained significant momentum. Leading institutions began to publish course syllabi, lecture notes, and videos on the internet, accessible to anyone with a connection. This initiative aimed to democratize knowledge and bridge the educational divide between developed and developing nations.",
+      "translation": "2007年，将大学水平的教育材料在网上免费提供的运动获得了巨大的动力。领先的机构开始在互联网上发布课程大纲、讲义和视频，任何有网络连接的人都可以访问。这一举措旨在使知识民主化，并弥合发达国家和发展中国家之间的教育鸿沟。",
+      "vocab": [
+        {
+          "word": "momentum",
+          "phonetic": "/məˈmentəm/",
+          "pos": "n.",
+          "definition": "The impetus gained by a moving object; strength or force gained by motion or by a series of events. 动力，势头。",
+          "audio": "data/audio/vocab/momentum.mp3"
+        },
+        {
+          "word": "syllabi",
+          "phonetic": "/ˈsɪləbaɪ/",
+          "pos": "n.",
+          "definition": "Plural form of syllabus; an outline of the subjects in a course of study or teaching. 课程大纲（复数）。",
+          "audio": "data/audio/vocab/syllabi.mp3"
+        },
+        {
+          "word": "democratize",
+          "phonetic": "/dɪˈmɒkrətaɪz/",
+          "pos": "v.",
+          "definition": "Introduce a democratic system or democratic principles to; make accessible to everyone. 使民主化，使大众化。",
+          "audio": "data/audio/vocab/democratize.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The open courseware project challenged the traditional exclusivity of elite higher education. By removing financial and geographical barriers, self-learners around the world could engage with high-quality academic content. While these resources did not offer degrees, they provided valuable opportunities for professional development and personal enrichment.",
+      "translation": "开放课件项目挑战了精英高等教育传统的排他性。通过消除经济和地理障碍，世界各地的自学者可以接触到高质量的学术内容。虽然这些资源不提供学位，但它们为职业发展和个人充实提供了宝贵的机会。",
+      "vocab": [
+        {
+          "word": "exclusivity",
+          "phonetic": "/ˌekskluːˈsɪvəti/",
+          "pos": "n.",
+          "definition": "The practice of excluding or not admitting other things; restriction to a particular group. 排他性，独占性。",
+          "audio": "data/audio/vocab/exclusivity.mp3"
+        },
+        {
+          "word": "barriers",
+          "phonetic": "/ˈbæriərz/",
+          "pos": "n.",
+          "definition": "A fence or other obstacle that prevents movement or access. 障碍，壁垒。",
+          "audio": "data/audio/vocab/barriers.mp3"
+        },
+        {
+          "word": "enrichment",
+          "phonetic": "/ɪnˈrɪtʃmənt/",
+          "pos": "n.",
+          "definition": "The action of improving or enhancing the quality or value of something. 充实，丰富。",
+          "audio": "data/audio/vocab/enrichment.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, the sustainability of such programs remained a topic of debate. Universities had to balance the altruistic goal of open education with the costs of production and maintenance. Despite these challenges, the success of early adopters inspired a wave of digital learning platforms that would eventually lead to the rise of massive open online courses (MOOCs).",
+      "translation": "然而，此类项目的可持续性仍然是一个争论的话题。大学必须在开放教育的利他目标与制作和维护成本之间取得平衡。尽管面临这些挑战，早期采用者的成功激发了一波数字学习平台的浪潮，最终导致了大规模开放在线课程（MOOCs）的兴起。",
+      "vocab": [
+        {
+          "word": "sustainability",
+          "phonetic": "/səˌsteɪnəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to be maintained at a certain rate or level. 可持续性。",
+          "audio": "data/audio/vocab/sustainability.mp3"
+        },
+        {
+          "word": "altruistic",
+          "phonetic": "/ˌæltrueˈɪstɪk/",
+          "pos": "adj.",
+          "definition": "Showing a disinterested and selfless concern for the well-being of others. 利他的，无私的。",
+          "audio": "data/audio/vocab/altruistic.mp3"
+        },
+        {
+          "word": "adopters",
+          "phonetic": "/əˈdɒptərz/",
+          "pos": "n.",
+          "definition": "A person or organization that uses or adopts a new product or service. 采用者。",
+          "audio": "data/audio/vocab/adopters.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2007_edu_03_full.mp3"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2005_cul_05",
+  "year": "2005",
+  "category": "Culture",
+  "title": "The Harry Potter Phenomenon Reaches New Heights",
+  "title_zh": "哈利波特现象达到新高度",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "The release of the sixth Harry Potter novel in 2005 shattered previous publishing records, demonstrating the series' extraordinary cultural impact. Bookstores hosted midnight release events attracting thousands of enthusiastic readers eager to continue the beloved narrative. The phenomenon illustrated how compelling storytelling could still command massive audiences in an increasingly digital entertainment landscape.",
+      "translation": "2005年第六部哈利波特小说的发行打破了之前的出版记录，展示了该系列非凡的文化影响力。书店举办了午夜发布活动，吸引了成千上万渴望继续阅读这个深受喜爱的故事的热情读者。这一现象说明，在日益数字化的娱乐环境中，引人入胜的故事讲述仍然可以吸引大量观众。",
+      "vocab": [
+        {
+          "word": "shatter",
+          "phonetic": "/ˈʃætər/",
+          "pos": "v.",
+          "definition": "To break into pieces; to destroy. 打破；粉碎。",
+          "audio": "data/audio/vocab/shatter.mp3"
+        },
+        {
+          "word": "enthusiastic",
+          "phonetic": "/ɪnˌθjuːziˈæstɪk/",
+          "pos": "adj.",
+          "definition": "Having intense enjoyment or interest. 热情的；热心的。",
+          "audio": "data/audio/vocab/enthusiastic.mp3"
+        },
+        {
+          "word": "compelling",
+          "phonetic": "/kəmˈpelɪŋ/",
+          "pos": "adj.",
+          "definition": "Evoking strong interest. 引人注目的；令人信服的。",
+          "audio": "data/audio/vocab/compelling.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Literary critics continued debating the series' artistic merit while acknowledging its undeniable influence on reading habits among younger generations. Educators noted that children who might otherwise avoid lengthy texts eagerly devoured the substantial volumes. The franchise expanded into films, merchandise, and theme park attractions generating billions in revenue.",
+      "translation": "文学评论家继续争论该系列的艺术价值，同时承认其对年轻一代阅读习惯的不可否认的影响。教育工作者注意到，那些可能会避开长篇文本的孩子们热切地吞噬这些厚重的书卷。该系列扩展到电影、商品和主题公园景点，创造了数十亿美元的收入。",
+      "vocab": [
+        {
+          "word": "merit",
+          "phonetic": "/ˈmerɪt/",
+          "pos": "n.",
+          "definition": "The quality of being good or worthy. 价值；优点。",
+          "audio": "data/audio/vocab/merit.mp3"
+        },
+        {
+          "word": "devour",
+          "phonetic": "/dɪˈvaʊər/",
+          "pos": "v.",
+          "definition": "To read eagerly and quickly. 贪婪地阅读；狼吞虎咽。",
+          "audio": "data/audio/vocab/devour.mp3"
+        },
+        {
+          "word": "franchise",
+          "phonetic": "/ˈfræntʃaɪz/",
+          "pos": "n.",
+          "definition": "A series of related products or works. 系列作品；特许经营权。",
+          "audio": "data/audio/vocab/franchise.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The series fostered global communities of devoted fans who created elaborate online discussions, fan fiction, and scholarly analysis. This participatory culture anticipated broader shifts toward interactive media engagement that would characterize subsequent entertainment trends. Publishers studied the phenomenon seeking replicable strategies for cultivating similar passionate readerships.",
+      "translation": "该系列培养了全球忠实粉丝社区，他们创建了精心制作的在线讨论、同人小说和学术分析。这种参与式文化预示了向互动媒体参与的更广泛转变，这将成为后续娱乐趋势的特征。出版商研究这一现象，寻求可复制的策略来培养类似的热情读者群。",
+      "vocab": [
+        {
+          "word": "devoted",
+          "phonetic": "/dɪˈvəʊtɪd/",
+          "pos": "adj.",
+          "definition": "Very loving or loyal. 忠诚的；献身的。",
+          "audio": "data/audio/vocab/devoted.mp3"
+        },
+        {
+          "word": "participatory",
+          "phonetic": "/pɑːˌtɪsɪˈpeɪtəri/",
+          "pos": "adj.",
+          "definition": "Involving active participation. 参与式的；参与性的。",
+          "audio": "data/audio/vocab/participatory.mp3"
+        },
+        {
+          "word": "cultivate",
+          "phonetic": "/ˈkʌltɪveɪt/",
+          "pos": "v.",
+          "definition": "To develop or improve. 培养；培育。",
+          "audio": "data/audio/vocab/cultivate.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2005_cul_05_full.mp3"
+}

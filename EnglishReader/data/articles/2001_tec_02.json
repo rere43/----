@@ -1,0 +1,92 @@
+{
+  "id": "2001_tec_02",
+  "year": "2001",
+  "category": "Technology",
+  "title": "Wikipedia Launches a Knowledge Revolution",
+  "title_zh": "维基百科发起知识革命",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "In January 2001, a radical experiment in collaborative knowledge creation went online with the launch of Wikipedia. Unlike traditional encyclopedias compiled by credentialed experts, this platform invited anyone to contribute and edit articles freely. Skeptics questioned whether amateur contributors could produce reliable, accurate information.",
+      "translation": "2001年1月，一项协作知识创造的激进实验随着维基百科的推出而上线。与由有资质的专家编纂的传统百科全书不同，这个平台邀请任何人自由地贡献和编辑文章。怀疑论者质疑业余贡献者是否能够提供可靠、准确的信息。",
+      "vocab": [
+        {
+          "word": "collaborative",
+          "phonetic": "/kəˈlæbərətɪv/",
+          "pos": "adj.",
+          "definition": "Involving mutual cooperation. 协作的；合作的。",
+          "audio": "data/audio/vocab/collaborative.mp3"
+        },
+        {
+          "word": "credential",
+          "phonetic": "/krɪˈdenʃl/",
+          "pos": "n.",
+          "definition": "A qualification or achievement. 资格证书；资历。",
+          "audio": "data/audio/vocab/credential.mp3"
+        },
+        {
+          "word": "amateur",
+          "phonetic": "/ˈæmətər/",
+          "pos": "n.",
+          "definition": "A person who engages in an activity non-professionally. 业余爱好者；外行。",
+          "audio": "data/audio/vocab/amateur.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The wiki software enabled instantaneous editing and revision tracking, allowing the community to collectively refine content over time. Volunteer editors emerged to patrol articles, reverting vandalism and correcting inaccuracies. This decentralized model of knowledge production challenged established hierarchies in academic publishing.",
+      "translation": "维基软件实现了即时编辑和修订跟踪，使社区能够随着时间的推移集体完善内容。志愿编辑出现巡查文章，恢复被破坏的内容并纠正错误。这种去中心化的知识生产模式挑战了学术出版中既定的等级制度。",
+      "vocab": [
+        {
+          "word": "instantaneous",
+          "phonetic": "/ˌɪnstənˈteɪniəs/",
+          "pos": "adj.",
+          "definition": "Occurring immediately. 即时的；瞬间的。",
+          "audio": "data/audio/vocab/instantaneous.mp3"
+        },
+        {
+          "word": "vandalism",
+          "phonetic": "/ˈvændəlɪzəm/",
+          "pos": "n.",
+          "definition": "Deliberate destruction of property. 故意破坏；恶意篡改。",
+          "audio": "data/audio/vocab/vandalism.mp3"
+        },
+        {
+          "word": "decentralized",
+          "phonetic": "/diːˈsentrəlaɪzd/",
+          "pos": "adj.",
+          "definition": "Distributed away from central authority. 去中心化的；分散的。",
+          "audio": "data/audio/vocab/decentralized.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite initial doubts, Wikipedia grew exponentially as enthusiasts contributed millions of articles in dozens of languages. Studies comparing its accuracy to traditional encyclopedias yielded surprisingly favorable results. The project demonstrated that voluntary collaboration could achieve outcomes previously thought impossible without formal institutional structures.",
+      "translation": "尽管最初存在疑虑，但随着爱好者用数十种语言贡献了数百万篇文章，维基百科呈指数级增长。将其准确性与传统百科全书进行比较的研究产生了出人意料的有利结果。该项目证明，自愿合作可以实现以前认为没有正式机构结构就不可能实现的成果。",
+      "vocab": [
+        {
+          "word": "exponentially",
+          "phonetic": "/ˌekspəˈnenʃəli/",
+          "pos": "adv.",
+          "definition": "At an increasingly rapid rate. 以指数方式；成倍地。",
+          "audio": "data/audio/vocab/exponentially.mp3"
+        },
+        {
+          "word": "enthusiast",
+          "phonetic": "/ɪnˈθjuːziæst/",
+          "pos": "n.",
+          "definition": "A person intensely interested in something. 热心者；爱好者。",
+          "audio": "data/audio/vocab/enthusiast.mp3"
+        },
+        {
+          "word": "voluntary",
+          "phonetic": "/ˈvɒləntəri/",
+          "pos": "adj.",
+          "definition": "Done by free choice without obligation. 自愿的；志愿的。",
+          "audio": "data/audio/vocab/voluntary.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_tec_02_full.mp3"
+}

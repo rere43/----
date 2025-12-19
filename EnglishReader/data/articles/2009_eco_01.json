@@ -1,0 +1,92 @@
+{
+  "id": "2009_eco_01",
+  "year": "2009",
+  "category": "Economy",
+  "title": "The Great Recession and Stimulus Efforts",
+  "title_zh": "大衰退与刺激计划",
+  "source": "The Financial Times",
+  "chunks": [
+    {
+      "text": "The year 2009 was defined by the global struggle to recover from the Great Recession. Economies around the world contracted sharply, leading to soaring unemployment rates and widespread business failures. In response, governments launched unprecedented fiscal stimulus packages, pumping trillions of dollars into infrastructure projects and social safety nets.",
+      "translation": "2009年的特点是全球努力从大衰退中复苏。世界各地的经济急剧收缩，导致失业率飙升和广泛的企业倒闭。作为回应，各国政府推出了史无前例的财政刺激方案，向基础设施项目和社会安全网注入了数万亿美元。",
+      "vocab": [
+        {
+          "word": "contracted",
+          "phonetic": "/kənˈtræktɪd/",
+          "pos": "v.",
+          "definition": "Decrease in size, number, or range. 收缩，萎缩。",
+          "audio": "data/audio/vocab/contracted.mp3"
+        },
+        {
+          "word": "soaring",
+          "phonetic": "/ˈsɔːrɪŋ/",
+          "pos": "adj.",
+          "definition": "Flying or rising high in the air; increasing rapidly above the usual level. 飙升的，高涨的。",
+          "audio": "data/audio/vocab/soaring.mp3"
+        },
+        {
+          "word": "stimulus",
+          "phonetic": "/ˈstɪmjʊləs/",
+          "pos": "n.",
+          "definition": "A thing that rouses activity or energy in someone or something; a spur or incentive. 刺激，激励（措施）。",
+          "audio": "data/audio/vocab/stimulus.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Central banks slashed interest rates to near-zero levels and implemented quantitative easing to inject liquidity into the financial system. These aggressive measures were designed to encourage lending and spending, thereby jumpstarting economic growth. While these actions prevented a complete collapse, the recovery was slow and uneven across different regions.",
+      "translation": "各国央行将利率大幅削减至接近零的水平，并实施量化宽松政策以向金融体系注入流动性。这些激进措施旨在鼓励借贷和消费，从而启动经济增长。虽然这些行动防止了全面崩溃，但不同地区的复苏缓慢且不平衡。",
+      "vocab": [
+        {
+          "word": "slashed",
+          "phonetic": "/slæʃt/",
+          "pos": "v.",
+          "definition": "Reduce (a price, quantity, etc.) greatly. 大幅削减。",
+          "audio": "data/audio/vocab/slashed.mp3"
+        },
+        {
+          "word": "quantitative",
+          "phonetic": "/ˈkwɒntɪtətɪv/",
+          "pos": "adj.",
+          "definition": "Relating to, measuring, or measured by the quantity of something rather than its quality. 定量的，数量的。",
+          "audio": "data/audio/vocab/quantitative.mp3"
+        },
+        {
+          "word": "aggressive",
+          "phonetic": "/əˈgresɪv/",
+          "pos": "adj.",
+          "definition": "(of a policy or course of action) bold and energetic; pursuing one's aims and interests forcefully. 激进的，强有力的。",
+          "audio": "data/audio/vocab/aggressive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The crisis also sparked a debate about the role of government in the economy. Critics worried about the long-term inflationary effects of massive public spending and the accumulation of national debt. Proponents argued that without such intervention, the economic damage would have been far more catastrophic and long-lasting.",
+      "translation": "这场危机还引发了关于政府在经济中作用的辩论。批评者担心巨额公共支出的长期通胀效应和国债的积累。支持者认为，如果没有这种干预，经济损失将更加灾难性和持久。",
+      "vocab": [
+        {
+          "word": "inflationary",
+          "phonetic": "/ɪnˈfleɪʃənəri/",
+          "pos": "adj.",
+          "definition": "Characterized by or tending to cause monetary inflation. 通货膨胀的。",
+          "audio": "data/audio/vocab/inflationary.mp3"
+        },
+        {
+          "word": "accumulation",
+          "phonetic": "/əˌkjuːmjʊˈleɪʃn/",
+          "pos": "n.",
+          "definition": "The acquisition or gradual gathering of something. 积累，积聚。",
+          "audio": "data/audio/vocab/accumulation.mp3"
+        },
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Involving or causing sudden great damage or suffering. 灾难性的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_eco_01_full.mp3"
+}

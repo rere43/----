@@ -1,0 +1,92 @@
+{
+  "id": "2003_edu_03",
+  "year": "2003",
+  "category": "Education",
+  "title": "Online Learning Platforms Gain Momentum",
+  "title_zh": "在线学习平台势头强劲",
+  "source": "Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "Educational institutions increasingly embraced online learning platforms in 2003, recognizing digital delivery as a viable complement to traditional classroom instruction. Universities established virtual course offerings that enabled students to pursue degrees remotely without relocating. The flexibility of asynchronous learning attracted working professionals seeking career advancement through continued education.",
+      "translation": "2003年，教育机构越来越多地采用在线学习平台，认识到数字化交付是传统课堂教学的可行补充。大学建立了虚拟课程，使学生能够在不搬迁的情况下远程攻读学位。异步学习的灵活性吸引了寻求通过继续教育实现职业发展的在职专业人士。",
+      "vocab": [
+        {
+          "word": "complement",
+          "phonetic": "/ˈkɒmplɪment/",
+          "pos": "n.",
+          "definition": "Something that completes or enhances. 补充物；互补。",
+          "audio": "data/audio/vocab/complement.mp3"
+        },
+        {
+          "word": "asynchronous",
+          "phonetic": "/eɪˈsɪŋkrənəs/",
+          "pos": "adj.",
+          "definition": "Not occurring at the same time. 异步的；不同时的。",
+          "audio": "data/audio/vocab/asynchronous.mp3"
+        },
+        {
+          "word": "advancement",
+          "phonetic": "/ədˈvɑːnsmənt/",
+          "pos": "n.",
+          "definition": "Progress or development. 进步；晋升。",
+          "audio": "data/audio/vocab/advancement.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Skeptics questioned whether online courses could replicate the intellectual engagement and social interaction of campus-based education. Concerns persisted about academic integrity in remote assessment environments lacking direct supervision. Proponents countered that thoughtfully designed digital curricula could foster meaningful learning experiences through interactive multimedia and collaborative tools.",
+      "translation": "怀疑论者质疑在线课程能否复制校园教育的智力参与和社会互动。对于缺乏直接监督的远程评估环境中的学术诚信，人们仍然存在担忧。支持者反驳说，精心设计的数字课程可以通过互动多媒体和协作工具培养有意义的学习体验。",
+      "vocab": [
+        {
+          "word": "replicate",
+          "phonetic": "/ˈreplɪkeɪt/",
+          "pos": "v.",
+          "definition": "To make an exact copy of. 复制；再现。",
+          "audio": "data/audio/vocab/replicate.mp3"
+        },
+        {
+          "word": "integrity",
+          "phonetic": "/ɪnˈteɡrəti/",
+          "pos": "n.",
+          "definition": "The quality of being honest and moral. 诚信；正直。",
+          "audio": "data/audio/vocab/integrity.mp3"
+        },
+        {
+          "word": "multimedia",
+          "phonetic": "/ˌmʌltiˈmiːdiə/",
+          "pos": "n.",
+          "definition": "Content using various media forms. 多媒体。",
+          "audio": "data/audio/vocab/multimedia.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The expansion of broadband internet connectivity facilitated richer online educational experiences including video lectures and real-time discussions. Educational technology companies attracted significant investment as the sector's growth potential became apparent. These developments laid groundwork for the massive online learning expansion that would occur in subsequent decades.",
+      "translation": "宽带互联网连接的扩展促进了更丰富的在线教育体验，包括视频讲座和实时讨论。随着该行业增长潜力的显现，教育技术公司吸引了大量投资。这些发展为随后几十年将出现的大规模在线学习扩张奠定了基础。",
+      "vocab": [
+        {
+          "word": "broadband",
+          "phonetic": "/ˈbrɔːdbænd/",
+          "pos": "n.",
+          "definition": "High-capacity data transmission. 宽带。",
+          "audio": "data/audio/vocab/broadband.mp3"
+        },
+        {
+          "word": "facilitate",
+          "phonetic": "/fəˈsɪlɪteɪt/",
+          "pos": "v.",
+          "definition": "To make an action easier. 促进；使便利。",
+          "audio": "data/audio/vocab/facilitate.mp3"
+        },
+        {
+          "word": "groundwork",
+          "phonetic": "/ˈɡraʊndwɜːk/",
+          "pos": "n.",
+          "definition": "Preliminary work as a foundation. 基础工作；准备。",
+          "audio": "data/audio/vocab/groundwork.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_edu_03_full.mp3"
+}

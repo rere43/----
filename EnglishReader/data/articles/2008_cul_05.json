@@ -1,0 +1,92 @@
+{
+  "id": "2008_cul_05",
+  "year": "2008",
+  "category": "Culture",
+  "title": "A Historic Election Reshapes Politics",
+  "title_zh": "一场重塑政治的历史性选举",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "The 2008 United States presidential election was a watershed moment in global political history. Barack Obama's victory marked the election of the first African American president, symbolizing a significant shift in the nation's racial dynamics. The campaign was notable for its innovative use of social media and grassroots organizing to mobilize young voters.",
+      "translation": "2008年美国总统大选是全球政治史上的一个分水岭时刻。巴拉克·奥巴马的胜利标志着第一位非裔美国总统的当选，象征着国家种族动态的重大转变。此次竞选活动因创新性地利用社交媒体和基层组织来动员年轻选民而引人注目。",
+      "vocab": [
+        {
+          "word": "watershed",
+          "phonetic": "/ˈwɔːtəʃed/",
+          "pos": "n.",
+          "definition": "An event or period marking a turning point in a course of action or state of affairs. 分水岭，转折点。",
+          "audio": "data/audio/vocab/watershed.mp3"
+        },
+        {
+          "word": "dynamics",
+          "phonetic": "/daɪˈnæmɪks/",
+          "pos": "n.",
+          "definition": "The forces or properties which stimulate growth, development, or change within a system or process. 动态，动力。",
+          "audio": "data/audio/vocab/dynamics.mp3"
+        },
+        {
+          "word": "mobilize",
+          "phonetic": "/ˈməʊbəlaɪz/",
+          "pos": "v.",
+          "definition": "Prepare and organize (troops) for active service; bring (resources) into use. 动员，调动。",
+          "audio": "data/audio/vocab/mobilize.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The election generated immense international interest, with millions around the world watching the outcome. It sparked conversations about identity, progress, and the possibility of change in established democracies. Obama's slogan, 'Yes We Can,' resonated globally, inspiring a sense of optimism amidst economic uncertainty.",
+      "translation": "这次选举引发了巨大的国际关注，全球数百万人关注着结果。它引发了关于身份、进步以及既定民主国家变革可能性的讨论。奥巴马的口号“是的，我们可以”在全球产生了共鸣，在经济不确定性中激发了一种乐观情绪。",
+      "vocab": [
+        {
+          "word": "outcome",
+          "phonetic": "/ˈaʊtkʌm/",
+          "pos": "n.",
+          "definition": "The way a thing turns out; a consequence. 结果，结局。",
+          "audio": "data/audio/vocab/outcome.mp3"
+        },
+        {
+          "word": "resonated",
+          "phonetic": "/ˈrezəneɪtɪd/",
+          "pos": "v.",
+          "definition": "Produce or be filled with a deep, full, reverberating sound; evoke or suggest images, memories, and emotions. 共鸣，引起反响。",
+          "audio": "data/audio/vocab/resonated.mp3"
+        },
+        {
+          "word": "optimism",
+          "phonetic": "/ˈɒptɪmɪzəm/",
+          "pos": "n.",
+          "definition": "Hopefulness and confidence about the future or the successful outcome of something. 乐观，乐观主义。",
+          "audio": "data/audio/vocab/optimism.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Culturally, the event influenced art, fashion, and popular discourse. It challenged long-held stereotypes and opened doors for greater diversity in political leadership. While the political landscape remained polarized, the 2008 election stood as a testament to the evolving nature of society and the power of democratic participation.",
+      "translation": "在文化上，这一事件影响了艺术、时尚和流行话语。它挑战了长期存在的刻板印象，并为政治领导层的更多样化打开了大门。尽管政治格局依然两极分化，但2008年的选举证明了社会的不断演变和民主参与的力量。",
+      "vocab": [
+        {
+          "word": "stereotypes",
+          "phonetic": "/ˈsteriətaɪps/",
+          "pos": "n.",
+          "definition": "A widely held but fixed and oversimplified image or idea of a particular type of person or thing. 刻板印象，成见。",
+          "audio": "data/audio/vocab/stereotypes.mp3"
+        },
+        {
+          "word": "polarized",
+          "phonetic": "/ˈpəʊləraɪzd/",
+          "pos": "adj.",
+          "definition": "Divided into two sharply contrasting groups or sets of opinions or beliefs. 两极分化的。",
+          "audio": "data/audio/vocab/polarized.mp3"
+        },
+        {
+          "word": "testament",
+          "phonetic": "/ˈtestəmənt/",
+          "pos": "n.",
+          "definition": "Something that serves as a sign or evidence of a specified fact, event, or quality. 证明，见证。",
+          "audio": "data/audio/vocab/testament.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_cul_05_full.mp3"
+}

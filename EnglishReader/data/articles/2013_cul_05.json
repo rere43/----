@@ -1,0 +1,95 @@
+{
+  "id": "2013_cul_05",
+  "year": "2013",
+  "category": "Culture",
+  "title": "The Global Impact of Streaming Services",
+  "title_zh": "流媒体服务的全球影响",
+  "source": "Rolling Stone",
+  "chunks": [
+    {
+      "text": "In 2013, the entertainment industry underwent a monumental shift as streaming services like Netflix and Spotify began to dominate consumer behavior. The ability to access vast libraries of content on-demand led to a significant decline in traditional digital downloads and physical media sales. This transition reflected a cultural shift from ownership to access, enabled by the proliferation of high-speed mobile networks.",
+      "translation": "2013年，随着Netflix和Spotify等流媒体服务开始主导消费行为，娱乐业经历了巨大的转变。按需获取海量内容库的能力导致了传统数字下载和实体媒体销售的显著下降。这一转型反映了从所有权向使用权的文化转变，并由高速移动网络的普及所促成。",
+      "vocab": [
+        {
+          "word": "monumental",
+          "phonetic": "/ˌmɒnjuˈmentl/",
+          "pos": "adj.",
+          "definition": "Great in importance, extent, or size. 巨大的，意义深远的。",
+          "audio": "data/audio/vocab/monumental.mp3"
+        },
+        {
+          "word": "on-demand",
+          "phonetic": "/ˌɒn dɪˈmɑːnd/",
+          "pos": "adj.",
+          "definition": "Available whenever required. 按需的。",
+          "audio": "data/audio/vocab/ondemand.mp3"
+        },
+        {
+          "word": "proliferation",
+          "phonetic": "/prəˌlɪfəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Rapid increase in numbers. 扩散，激增。",
+          "audio": "data/audio/vocab/proliferation.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "The success of streaming platforms challenged the business models of traditional television networks and record labels, forcing them to adapt to new methods of content distribution. It also introduced the concept of 'binge-watching,' where viewers consumed entire seasons of shows in a single sitting, fundamentally changing how narratives were produced and marketed. This era empowered independent creators by providing direct access to a global audience without traditional gatekeepers.",
+      "translation": "流媒体平台的成功挑战了传统电视网络和唱片公司的商业模式，迫使它们适应新的内容分发方式。它还引入了“追剧”的概念，观众一次性看完一整季节目，从根本上改变了叙事的制作和营销方式。这一时代通过提供直接接触全球受众的途径而赋予了独立创作者权力，绕过了传统的把关人。",
+      "vocab": [
+        {
+          "word": "distribution",
+          "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+          "pos": "n.",
+          "definition": "The action of sharing something out among a number of recipients. 分发。",
+          "audio": "data/audio/vocab/distribution.mp3"
+        },
+        {
+          "word": "gatekeepers",
+          "phonetic": "/ˈgeɪtkiːpərz/",
+          "pos": "n.",
+          "definition": "People or things that control access to something. 把关人。",
+          "audio": "data/audio/vocab/gatekeepers.mp3"
+        },
+        {
+          "word": "binge-watching",
+          "phonetic": "/bɪndʒ ˈwɒtʃɪŋ/",
+          "pos": "n.",
+          "definition": "Watching multiple episodes of a TV show in one sitting. 追剧，狂看。",
+          "audio": "data/audio/vocab/bingewatching.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "However, the rise of streaming also raised critical questions about artist compensation and the value of intellectual property in a digital ecosystem. While accessibility increased, many creators struggled with low royalty payments and the lack of transparent revenue-sharing models. By the end of 2013, it was clear that while streaming had democratized entertainment, the industry needed to find a sustainable balance between user convenience and fair remuneration for talent.",
+      "translation": "然而，流媒体的崛起也引发了关于数字生态系统中艺术家补偿和知识产权价值的关键问题。虽然可访问性增加了，但许多创作者仍深陷于低版税支付和缺乏透明收入分享模式的困境中。到2013年底，显而易见的是，虽然流媒体使娱乐大众化了，但该行业需要找到用户便利与对人才公平报酬之间的可持续平衡。",
+      "vocab": [
+        {
+          "word": "intellectual",
+          "phonetic": "/ˌɪntəˈlektʃuəl/",
+          "pos": "adj.",
+          "definition": "Relating to the intellect. 智力的，知识的。",
+          "audio": "data/audio/vocab/intellectual.mp3"
+        },
+        {
+          "word": "remuneration",
+          "phonetic": "/rɪˌmjuːnəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Money paid for work or a service. 报酬。",
+          "audio": "data/audio/vocab/remuneration.mp3"
+        },
+        {
+          "word": "sustainable",
+          "phonetic": "/səˈsteɪnəbl/",
+          "pos": "adj.",
+          "definition": "Able to be maintained at a certain rate or level. 可持续的。",
+          "audio": "data/audio/vocab/sustainable.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_cul_05_full.mp3"
+}

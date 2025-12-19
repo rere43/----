@@ -1,0 +1,92 @@
+{
+  "id": "2000_cul_05",
+  "year": "2000",
+  "category": "Culture",
+  "title": "Globalization and Cultural Identity in the New Era",
+  "title_zh": "新时代的全球化与文化认同",
+  "source": "The Atlantic",
+  "chunks": [
+    {
+      "text": "The acceleration of globalization at the millennium's turn sparked intense debates about cultural homogenization versus diversity preservation. Critics warned that Western commercial culture was overwhelming indigenous traditions and local customs worldwide. The proliferation of multinational brands and Hollywood entertainment raised concerns about cultural imperialism.",
+      "translation": "千禧年之交全球化的加速引发了关于文化同质化与多样性保护的激烈辩论。批评人士警告说，西方商业文化正在压倒世界各地的本土传统和当地习俗。跨国品牌和好莱坞娱乐的扩散引发了对文化帝国主义的担忧。",
+      "vocab": [
+        {
+          "word": "homogenization",
+          "phonetic": "/həˌmɒdʒənaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of making things uniform. 同质化；均质化。",
+          "audio": "data/audio/vocab/homogenization.mp3"
+        },
+        {
+          "word": "indigenous",
+          "phonetic": "/ɪnˈdɪdʒənəs/",
+          "pos": "adj.",
+          "definition": "Originating naturally in a particular place. 本土的；土著的。",
+          "audio": "data/audio/vocab/indigenous.mp3"
+        },
+        {
+          "word": "proliferation",
+          "phonetic": "/prəˌlɪfəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Rapid increase in numbers or spread. 扩散；激增。",
+          "audio": "data/audio/vocab/proliferation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, proponents of cultural exchange argued that globalization facilitated mutual enrichment rather than unilateral domination. They pointed to the rising international popularity of non-Western music, cuisine, and cinema as evidence of genuine cross-cultural dialogue. Hybrid forms emerged as diverse influences merged creatively.",
+      "translation": "然而，文化交流的支持者认为，全球化促进了相互丰富，而不是单边主导。他们指出，非西方音乐、美食和电影在国际上日益流行，这是真正跨文化对话的证据。随着多元影响的创造性融合，混合形式应运而生。",
+      "vocab": [
+        {
+          "word": "proponent",
+          "phonetic": "/prəˈpəʊnənt/",
+          "pos": "n.",
+          "definition": "A person who advocates for something. 支持者；倡导者。",
+          "audio": "data/audio/vocab/proponent.mp3"
+        },
+        {
+          "word": "unilateral",
+          "phonetic": "/ˌjuːnɪˈlætərəl/",
+          "pos": "adj.",
+          "definition": "Affecting only one side or party. 单边的；单方面的。",
+          "audio": "data/audio/vocab/unilateral.mp3"
+        },
+        {
+          "word": "hybrid",
+          "phonetic": "/ˈhaɪbrɪd/",
+          "pos": "adj.",
+          "definition": "Composed of mixed elements. 混合的；杂交的。",
+          "audio": "data/audio/vocab/hybrid.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Communities worldwide grappled with balancing openness to external influences against the imperative to preserve distinctive heritage. Language preservation became a particularly pressing concern as dominant tongues displaced minority languages. The challenge lay in embracing beneficial aspects of global connectivity while safeguarding irreplaceable cultural treasures.",
+      "translation": "世界各地的社区都在努力平衡对外部影响的开放态度与保护独特遗产的必要性。语言保护成为一个特别紧迫的问题，因为主导语言取代了少数民族语言。挑战在于如何拥抱全球互联互通的有益方面，同时保护不可替代的文化瑰宝。",
+      "vocab": [
+        {
+          "word": "grapple",
+          "phonetic": "/ˈɡræpl/",
+          "pos": "v.",
+          "definition": "To struggle or work hard to deal with. 努力应对；奋力解决。",
+          "audio": "data/audio/vocab/grapple.mp3"
+        },
+        {
+          "word": "distinctive",
+          "phonetic": "/dɪˈstɪŋktɪv/",
+          "pos": "adj.",
+          "definition": "Characteristic and distinguishing from others. 独特的；与众不同的。",
+          "audio": "data/audio/vocab/distinctive.mp3"
+        },
+        {
+          "word": "safeguard",
+          "phonetic": "/ˈseɪfɡɑːd/",
+          "pos": "v.",
+          "definition": "To protect from harm or damage. 保护；保卫。",
+          "audio": "data/audio/vocab/safeguard.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_cul_05_full.mp3"
+}

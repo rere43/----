@@ -1,0 +1,92 @@
+{
+  "id": "2001_cul_05",
+  "year": "2001",
+  "category": "Culture",
+  "title": "The Rise of Reality Television",
+  "title_zh": "真人秀电视的兴起",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "Reality television emerged as a dominant cultural phenomenon in 2001, transforming entertainment industry conventions. Programs featuring ordinary people in unscripted situations attracted massive audiences and generated substantial advertising revenue. Networks discovered that reality formats offered compelling drama at a fraction of traditional production costs.",
+      "translation": "真人秀电视在2001年成为一种主导性的文化现象，改变了娱乐行业的惯例。以普通人在无剧本情境中为特色的节目吸引了大量观众，并产生了可观的广告收入。电视网络发现，真人秀形式以传统制作成本的一小部分提供了引人注目的戏剧效果。",
+      "vocab": [
+        {
+          "word": "phenomenon",
+          "phonetic": "/fɪˈnɒmɪnən/",
+          "pos": "n.",
+          "definition": "A remarkable occurrence or trend. 现象；奇迹。",
+          "audio": "data/audio/vocab/phenomenon.mp3"
+        },
+        {
+          "word": "unscripted",
+          "phonetic": "/ʌnˈskrɪptɪd/",
+          "pos": "adj.",
+          "definition": "Not following a written script. 无剧本的；即兴的。",
+          "audio": "data/audio/vocab/unscripted.mp3"
+        },
+        {
+          "word": "compelling",
+          "phonetic": "/kəmˈpelɪŋ/",
+          "pos": "adj.",
+          "definition": "Evoking strong interest or attention. 引人注目的；令人信服的。",
+          "audio": "data/audio/vocab/compelling.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Cultural critics debated whether these programs reflected authentic human experience or manufactured controversy for entertainment purposes. Some argued that participants willingly exposed themselves to scrutiny in pursuit of fame and fortune. Others expressed concern about the exploitation of vulnerable individuals and the celebration of confrontational behavior.",
+      "translation": "文化评论家争论这些节目是反映了真实的人类经历，还是为了娱乐目的而制造争议。一些人认为，参与者为了追求名利而自愿接受审视。另一些人则对弱势个体遭到剥削以及对抗性行为被颂扬表示担忧。",
+      "vocab": [
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtəni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审视；仔细检查。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "exploitation",
+          "phonetic": "/ˌeksplɔɪˈteɪʃn/",
+          "pos": "n.",
+          "definition": "The act of treating someone unfairly for benefit. 剥削；利用。",
+          "audio": "data/audio/vocab/exploitation.mp3"
+        },
+        {
+          "word": "confrontational",
+          "phonetic": "/ˌkɒnfrʌnˈteɪʃənl/",
+          "pos": "adj.",
+          "definition": "Tending to deal with situations aggressively. 对抗性的；挑衅的。",
+          "audio": "data/audio/vocab/confrontational.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The genre's proliferation influenced broader media trends and social norms regarding privacy and public exposure. Aspiring celebrities increasingly viewed reality shows as viable pathways to recognition. This shift in cultural values toward immediate visibility over traditional achievement merited serious sociological examination.",
+      "translation": "该类型的扩散影响了更广泛的媒体趋势以及有关隐私和公众曝光的社会规范。有抱负的名人越来越多地将真人秀视为获得认可的可行途径。这种文化价值观从传统成就转向即时曝光的转变值得认真的社会学研究。",
+      "vocab": [
+        {
+          "word": "proliferation",
+          "phonetic": "/prəˌlɪfəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Rapid increase in numbers. 扩散；激增。",
+          "audio": "data/audio/vocab/proliferation.mp3"
+        },
+        {
+          "word": "aspiring",
+          "phonetic": "/əˈspaɪərɪŋ/",
+          "pos": "adj.",
+          "definition": "Directing one's hopes toward becoming. 有抱负的；渴望成为的。",
+          "audio": "data/audio/vocab/aspiring.mp3"
+        },
+        {
+          "word": "sociological",
+          "phonetic": "/ˌsəʊsiəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to the study of society. 社会学的。",
+          "audio": "data/audio/vocab/sociological.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_cul_05_full.mp3"
+}

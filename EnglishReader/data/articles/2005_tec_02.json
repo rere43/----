@@ -1,0 +1,92 @@
+{
+  "id": "2005_tec_02",
+  "year": "2005",
+  "category": "Technology",
+  "title": "Video Sharing Platforms Revolutionize Media",
+  "title_zh": "视频分享平台革新媒体",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "The emergence of video sharing platforms in 2005 fundamentally disrupted traditional media distribution models and content creation hierarchies. YouTube's launch enabled anyone with an internet connection to broadcast video content to global audiences without institutional gatekeepers. This democratization of media production challenged established broadcasters' monopoly over audiovisual entertainment.",
+      "translation": "2005年视频分享平台的出现从根本上颠覆了传统的媒体分发模式和内容创作层级。YouTube的推出使任何有互联网连接的人都能在没有机构把关人的情况下向全球观众播放视频内容。这种媒体制作的民主化挑战了老牌广播公司对视听娱乐的垄断。",
+      "vocab": [
+        {
+          "word": "disrupt",
+          "phonetic": "/dɪsˈrʌpt/",
+          "pos": "v.",
+          "definition": "To interrupt the normal course of. 颠覆；扰乱。",
+          "audio": "data/audio/vocab/disrupt.mp3"
+        },
+        {
+          "word": "gatekeeper",
+          "phonetic": "/ˈɡeɪtkiːpər/",
+          "pos": "n.",
+          "definition": "One who controls access. 把关人；看门人。",
+          "audio": "data/audio/vocab/gatekeeper.mp3"
+        },
+        {
+          "word": "monopoly",
+          "phonetic": "/məˈnɒpəli/",
+          "pos": "n.",
+          "definition": "Exclusive control over something. 垄断；独占。",
+          "audio": "data/audio/vocab/monopoly.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Copyright holders immediately confronted challenges as users uploaded proprietary content without authorization. Entertainment companies struggled to balance enforcement against infringement while recognizing promotional opportunities inherent in viral distribution. Legal frameworks designed for physical media proved inadequate for addressing digital reproduction and sharing.",
+      "translation": "版权持有者立即面临挑战，因为用户在未经授权的情况下上传专有内容。娱乐公司努力在打击侵权行为与认识到病毒式传播中固有的宣传机会之间取得平衡。为实体媒体设计的法律框架被证明不足以应对数字复制和分享。",
+      "vocab": [
+        {
+          "word": "proprietary",
+          "phonetic": "/prəˈpraɪətəri/",
+          "pos": "adj.",
+          "definition": "Relating to ownership. 专有的；所有权的。",
+          "audio": "data/audio/vocab/proprietary.mp3"
+        },
+        {
+          "word": "infringement",
+          "phonetic": "/ɪnˈfrɪndʒmənt/",
+          "pos": "n.",
+          "definition": "Violation of a right or law. 侵权；违反。",
+          "audio": "data/audio/vocab/infringement.mp3"
+        },
+        {
+          "word": "viral",
+          "phonetic": "/ˈvaɪrəl/",
+          "pos": "adj.",
+          "definition": "Spreading rapidly through sharing. 病毒式的；快速传播的。",
+          "audio": "data/audio/vocab/viral.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Amateur content creators discovered opportunities to build audiences and eventually monetize their creativity. The phenomenon anticipated the influencer economy that would subsequently transform marketing and entertainment industries. Bandwidth improvements and declining storage costs made large-scale video hosting economically viable for the first time.",
+      "translation": "业余内容创作者发现了建立受众并最终将其创意货币化的机会。这一现象预示了随后将改变营销和娱乐行业的网红经济。带宽改善和存储成本下降首次使大规模视频托管在经济上变得可行。",
+      "vocab": [
+        {
+          "word": "monetize",
+          "phonetic": "/ˈmʌnɪtaɪz/",
+          "pos": "v.",
+          "definition": "To convert into money. 货币化；变现。",
+          "audio": "data/audio/vocab/monetize.mp3"
+        },
+        {
+          "word": "influencer",
+          "phonetic": "/ˈɪnfluənsər/",
+          "pos": "n.",
+          "definition": "Person with social media influence. 网红；有影响力的人。",
+          "audio": "data/audio/vocab/influencer.mp3"
+        },
+        {
+          "word": "bandwidth",
+          "phonetic": "/ˈbændwɪdθ/",
+          "pos": "n.",
+          "definition": "Data transmission capacity. 带宽；传输能力。",
+          "audio": "data/audio/vocab/bandwidth.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2005_tec_02_full.mp3"
+}

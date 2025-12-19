@@ -1,0 +1,92 @@
+{
+  "id": "2005_edu_03",
+  "year": "2005",
+  "category": "Education",
+  "title": "Lifelong Learning Becomes Economic Necessity",
+  "title_zh": "终身学习成为经济必需",
+  "source": "Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "The accelerating pace of technological change increasingly rendered initial professional training insufficient for entire careers in 2005. Workers recognized that continuous skill development had become essential for maintaining employability in rapidly evolving industries. Employers similarly acknowledged that workforce adaptability required ongoing investment in employee education.",
+      "translation": "2005年，技术变革的加速步伐使最初的职业培训越来越不足以支撑整个职业生涯。工人们认识到，持续的技能发展已成为在快速发展的行业中保持就业能力的必要条件。雇主同样承认，劳动力的适应性需要对员工教育进行持续投资。",
+      "vocab": [
+        {
+          "word": "render",
+          "phonetic": "/ˈrendər/",
+          "pos": "v.",
+          "definition": "To cause to be or become. 使成为；使变成。",
+          "audio": "data/audio/vocab/render.mp3"
+        },
+        {
+          "word": "employability",
+          "phonetic": "/ɪmˌplɔɪəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being suitable for work. 就业能力；可雇佣性。",
+          "audio": "data/audio/vocab/employability.mp3"
+        },
+        {
+          "word": "adaptability",
+          "phonetic": "/əˌdæptəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to adjust to new conditions. 适应性；适应能力。",
+          "audio": "data/audio/vocab/adaptability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Educational institutions developed flexible programming accommodating working professionals seeking credentials without career interruption. Evening courses, weekend programs, and online offerings expanded access beyond traditional full-time enrollment models. Corporate training departments partnered with universities to create customized curricula addressing specific organizational competency requirements.",
+      "translation": "教育机构开发了灵活的项目，以适应在职专业人士在不中断职业生涯的情况下寻求学历的需求。夜间课程、周末项目和在线课程将入学机会扩展到传统的全日制入学模式之外。企业培训部门与大学合作，创建满足特定组织能力要求的定制课程。",
+      "vocab": [
+        {
+          "word": "credential",
+          "phonetic": "/krɪˈdenʃl/",
+          "pos": "n.",
+          "definition": "A qualification or certificate. 资格证书；学历。",
+          "audio": "data/audio/vocab/credential.mp3"
+        },
+        {
+          "word": "customized",
+          "phonetic": "/ˈkʌstəmaɪzd/",
+          "pos": "adj.",
+          "definition": "Made to individual specifications. 定制的；个性化的。",
+          "audio": "data/audio/vocab/customized.mp3"
+        },
+        {
+          "word": "competency",
+          "phonetic": "/ˈkɒmpɪtənsi/",
+          "pos": "n.",
+          "definition": "The ability to do something successfully. 能力；胜任力。",
+          "audio": "data/audio/vocab/competency.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Government policymakers debated appropriate public investment in adult education and retraining programs. Some advocated substantial subsidies to facilitate workforce transitions necessitated by economic restructuring. Critics questioned whether taxpayers should finance career changes resulting from individual choices or market forces rather than explicit policy decisions.",
+      "translation": "政府政策制定者讨论了对成人教育和再培训项目的适当公共投资。一些人主张提供大量补贴，以促进经济重组所需的劳动力转型。批评者质疑纳税人是否应该为因个人选择或市场力量而非明确政策决定而导致的职业转变提供资金。",
+      "vocab": [
+        {
+          "word": "subsidy",
+          "phonetic": "/ˈsʌbsɪdi/",
+          "pos": "n.",
+          "definition": "Financial assistance from government. 补贴；资助。",
+          "audio": "data/audio/vocab/subsidy.mp3"
+        },
+        {
+          "word": "restructuring",
+          "phonetic": "/riːˈstrʌktʃərɪŋ/",
+          "pos": "n.",
+          "definition": "The act of reorganizing. 重组；调整。",
+          "audio": "data/audio/vocab/restructuring.mp3"
+        },
+        {
+          "word": "explicit",
+          "phonetic": "/ɪkˈsplɪsɪt/",
+          "pos": "adj.",
+          "definition": "Stated clearly and in detail. 明确的；清楚的。",
+          "audio": "data/audio/vocab/explicit.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2005_edu_03_full.mp3"
+}

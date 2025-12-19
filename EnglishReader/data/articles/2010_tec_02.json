@@ -1,0 +1,92 @@
+{
+  "id": "2010_tec_02",
+  "year": "2010",
+  "category": "Technology",
+  "title": "The iPad Defines the Tablet Market",
+  "title_zh": "iPad定义平板电脑市场",
+  "source": "Engadget",
+  "chunks": [
+    {
+      "text": "In April 2010, Apple released the iPad, a device that bridged the gap between smartphones and laptop computers. Although tablets had existed previously, they were often clunky and difficult to use. The iPad's sleek design, responsive multi-touch interface, and vast ecosystem of apps made it an instant hit with consumers.",
+      "translation": "2010年4月，苹果发布了iPad，这是一款填补智能手机和笔记本电脑之间空白的设备。虽然平板电脑以前就存在，但它们通常笨重且难以使用。iPad时尚的设计、灵敏的多点触控界面以及庞大的应用生态系统使其瞬间受到消费者的追捧。",
+      "vocab": [
+        {
+          "word": "clunky",
+          "phonetic": "/ˈklʌŋki/",
+          "pos": "adj.",
+          "definition": "Solid, heavy, and old-fashioned. 笨重的，老式的。",
+          "audio": "data/audio/vocab/clunky.mp3"
+        },
+        {
+          "word": "sleek",
+          "phonetic": "/sliːk/",
+          "pos": "adj.",
+          "definition": "(of an object) having an elegant, streamlined shape or design. 时髦的，光滑的。",
+          "audio": "data/audio/vocab/sleek.mp3"
+        },
+        {
+          "word": "responsive",
+          "phonetic": "/rɪˈspɒnsɪv/",
+          "pos": "adj.",
+          "definition": "Reacting quickly and positively. 反应灵敏的。",
+          "audio": "data/audio/vocab/responsive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The device revolutionized media consumption, offering a new way to read books, watch movies, and browse the web. It also found a niche in education and business, where its portability and versatility were highly valued. Competitors scrambled to release their own tablets, but the iPad maintained a dominant market share for years.",
+      "translation": "该设备彻底改变了媒体消费，提供了一种阅读书籍、观看电影和浏览网页的新方式。它还在教育和商业领域找到了立足点，其便携性和多功能性在这些领域受到高度重视。竞争对手争先恐后地发布自己的平板电脑，但iPad多年来一直保持着主导的市场份额。",
+      "vocab": [
+        {
+          "word": "consumption",
+          "phonetic": "/kənˈsʌmpʃn/",
+          "pos": "n.",
+          "definition": "The using up of a resource; the action of eating or drinking something. 消费，消耗。",
+          "audio": "data/audio/vocab/consumption.mp3"
+        },
+        {
+          "word": "portability",
+          "phonetic": "/ˌpɔːtəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to be easily carried or moved. 便携性。",
+          "audio": "data/audio/vocab/portability.mp3"
+        },
+        {
+          "word": "versatility",
+          "phonetic": "/ˌvɜːsəˈtɪləti/",
+          "pos": "n.",
+          "definition": "Ability to adapt or be adapted to many different functions or activities. 多功能性，通用性。",
+          "audio": "data/audio/vocab/versatility.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Simultaneously, the photo-sharing app Instagram was launched, capitalizing on the improved cameras in mobile devices. Its simple filters and social sharing features resonated with users, leading to rapid growth. This marked a shift towards visual communication in social media, influencing how people documented and shared their lives.",
+      "translation": "与此同时，照片分享应用Instagram发布，利用了移动设备中改进的摄像头。其简单的滤镜和社交分享功能引起了用户的共鸣，导致了快速增长。这标志着社交媒体向视觉交流的转变，影响了人们记录和分享生活的方式。",
+      "vocab": [
+        {
+          "word": "capitalizing",
+          "phonetic": "/ˈkæpɪtəlaɪzɪŋ/",
+          "pos": "v.",
+          "definition": "Take the chance to gain advantage from. 利用，获利。",
+          "audio": "data/audio/vocab/capitalizing.mp3"
+        },
+        {
+          "word": "resonated",
+          "phonetic": "/ˈrezəneɪtɪd/",
+          "pos": "v.",
+          "definition": "Produce or be filled with a deep, full, reverberating sound; evoke or suggest images, memories, and emotions. 共鸣，引起反响。",
+          "audio": "data/audio/vocab/resonated.mp3"
+        },
+        {
+          "word": "documented",
+          "phonetic": "/ˈdɒkjʊmentɪd/",
+          "pos": "v.",
+          "definition": "Record (something) in written, photographic, or other form. 记录，记载。",
+          "audio": "data/audio/vocab/documented.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_tec_02_full.mp3"
+}

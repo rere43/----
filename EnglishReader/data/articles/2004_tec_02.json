@@ -1,0 +1,92 @@
+{
+  "id": "2004_tec_02",
+  "year": "2004",
+  "category": "Technology",
+  "title": "Social Networking Platforms Transform Online Interaction",
+  "title_zh": "社交网络平台改变在线互动",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "The launch and rapid expansion of social networking platforms in 2004 fundamentally transformed how people connected and communicated online. Facebook emerged from a college dormitory project to become a cultural phenomenon, enabling users to maintain extensive networks of personal relationships. These platforms represented a significant evolution from earlier internet communication models.",
+      "translation": "2004年社交网络平台的推出和快速扩张从根本上改变了人们在线联系和交流的方式。Facebook从一个大学宿舍项目发展成为一种文化现象，使用户能够维护广泛的个人关系网络。这些平台代表了从早期互联网通信模式的重大演变。",
+      "vocab": [
+        {
+          "word": "dormitory",
+          "phonetic": "/ˈdɔːmɪtri/",
+          "pos": "n.",
+          "definition": "A building providing sleeping quarters. 宿舍；寝室。",
+          "audio": "data/audio/vocab/dormitory.mp3"
+        },
+        {
+          "word": "phenomenon",
+          "phonetic": "/fɪˈnɒmɪnən/",
+          "pos": "n.",
+          "definition": "A remarkable occurrence. 现象；奇迹。",
+          "audio": "data/audio/vocab/phenomenon.mp3"
+        },
+        {
+          "word": "evolution",
+          "phonetic": "/ˌiːvəˈluːʃn/",
+          "pos": "n.",
+          "definition": "Gradual development over time. 演变；进化。",
+          "audio": "data/audio/vocab/evolution.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Privacy advocates immediately recognized potential dangers inherent in platforms encouraging extensive personal disclosure. Users voluntarily shared detailed information about their lives, relationships, and preferences with minimal consideration of long-term implications. The business model of monetizing user data through targeted advertising raised fundamental questions about digital privacy.",
+      "translation": "隐私倡导者立即认识到鼓励大量个人信息披露的平台所固有的潜在危险。用户自愿分享关于他们生活、关系和偏好的详细信息，很少考虑长期影响。通过定向广告将用户数据货币化的商业模式引发了关于数字隐私的根本问题。",
+      "vocab": [
+        {
+          "word": "inherent",
+          "phonetic": "/ɪnˈhɪərənt/",
+          "pos": "adj.",
+          "definition": "Existing as a permanent quality. 固有的；内在的。",
+          "audio": "data/audio/vocab/inherent.mp3"
+        },
+        {
+          "word": "disclosure",
+          "phonetic": "/dɪsˈkləʊʒər/",
+          "pos": "n.",
+          "definition": "The act of making information known. 披露；公开。",
+          "audio": "data/audio/vocab/disclosure.mp3"
+        },
+        {
+          "word": "monetize",
+          "phonetic": "/ˈmʌnɪtaɪz/",
+          "pos": "v.",
+          "definition": "To convert into money or profit. 货币化；变现。",
+          "audio": "data/audio/vocab/monetize.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Social scientists began studying how digital networking affected interpersonal relationships and community formation. Proponents argued that these platforms strengthened social bonds by facilitating constant connection regardless of geographical distance. Critics countered that superficial online interactions substituted poorly for meaningful face-to-face engagement.",
+      "translation": "社会科学家开始研究数字网络如何影响人际关系和社区形成。支持者认为，这些平台通过促进不受地理距离限制的持续联系来加强社会纽带。批评者则反驳说，肤浅的在线互动难以替代有意义的面对面交流。",
+      "vocab": [
+        {
+          "word": "interpersonal",
+          "phonetic": "/ˌɪntəˈpɜːsənl/",
+          "pos": "adj.",
+          "definition": "Relating to relationships between people. 人际的；人与人之间的。",
+          "audio": "data/audio/vocab/interpersonal.mp3"
+        },
+        {
+          "word": "facilitate",
+          "phonetic": "/fəˈsɪlɪteɪt/",
+          "pos": "v.",
+          "definition": "To make easier or possible. 促进；使便利。",
+          "audio": "data/audio/vocab/facilitate.mp3"
+        },
+        {
+          "word": "substitute",
+          "phonetic": "/ˈsʌbstɪtjuːt/",
+          "pos": "v.",
+          "definition": "To use instead of another. 替代；取代。",
+          "audio": "data/audio/vocab/substitute.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_tec_02_full.mp3"
+}

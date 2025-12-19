@@ -1,0 +1,95 @@
+{
+  "id": "2012_cul_05",
+  "year": "2012",
+  "category": "Culture",
+  "title": "The Spirit of Unity in London",
+  "title_zh": "伦敦的团结精神",
+  "source": "BBC Culture",
+  "chunks": [
+    {
+      "text": "The 2012 London Olympics were widely celebrated for their vibrant atmosphere and their emphasis on cultural diversity and historical pride. The opening ceremony, directed by Danny Boyle, offered a multifaceted narrative of Britain's identity, from its industrial roots to its modern multicultural society. This spectacular event served as a powerful testament to the unifying power of international sport during times of economic austerity.",
+      "translation": "2012年伦敦奥运会因其充满活力的氛围以及对文化多样性和历史自豪感的强调而广受赞誉。由丹尼·博伊尔导演的开幕式展现了英国身份的多维度叙事，从其工业根源到现代多文化社会。这一壮观的盛事有力地证明了在经济紧缩时期，国际体育运动具有统一的力量。",
+      "vocab": [
+        {
+          "word": "vibrant",
+          "phonetic": "/ˈvaɪbrənt/",
+          "pos": "adj.",
+          "definition": "Full of energy and life. 充满活力的。",
+          "audio": "data/audio/vocab/vibrant.mp3"
+        },
+        {
+          "word": "multifaceted",
+          "phonetic": "/ˌmʌltiˈfæsɪtɪd/",
+          "pos": "adj.",
+          "definition": "Having many sides or aspects. 多方面的。",
+          "audio": "data/audio/vocab/multifaceted.mp3"
+        },
+        {
+          "word": "testament",
+          "phonetic": "/ˈtestəmənt/",
+          "pos": "n.",
+          "definition": "Something that serves as a sign or evidence of a specified fact. 证明，见证。",
+          "audio": "data/audio/vocab/testament.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "Athletes from around the globe demonstrated exceptional skill and sportsmanship, captivating millions of viewers worldwide. The success of the games fostered a renewed sense of national cohesion in the UK and projected a positive image of the country to the international community. Beyond the athletic competitions, the cultural festivals associated with the Olympics celebrated the richness of global artistic traditions.",
+      "translation": "来自全球的运动员展示了卓越的技巧和体育精神，吸引了全世界数百万观众。奥运会的成功在英国培养了一种新的民族凝聚力，并向国际社会展示了该国的积极形象。除了体育竞技，与奥运会相关的文化节也庆祝了全球艺术传统的丰富性。",
+      "vocab": [
+        {
+          "word": "exceptional",
+          "phonetic": "/ɪkˈsepʃənl/",
+          "pos": "adj.",
+          "definition": "Unusual; not typical; outstandingly good. 卓越的，杰出的。",
+          "audio": "data/audio/vocab/exceptional.mp3"
+        },
+        {
+          "word": "cohesion",
+          "phonetic": "/kəʊˈhiːʒn/",
+          "pos": "n.",
+          "definition": "The action or fact of forming a united whole. 凝聚力。",
+          "audio": "data/audio/vocab/cohesion.mp3"
+        },
+        {
+          "word": "projected",
+          "phonetic": "/prəˈdʒektɪd/",
+          "pos": "v.",
+          "definition": "Presented or promoted a particular image. 展示，投射。",
+          "audio": "data/audio/vocab/projected.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "The legacy of London 2012 extended far beyond the closing ceremony, inspiring significant investments in urban regeneration and sports infrastructure. It encouraged younger generations to pursue excellence and emphasized the importance of volunteerism and community service. This era proved that large-scale cultural events could foster social inclusion and leave a lasting positive impact on the host city's identity.",
+      "translation": "2012年伦敦奥运会的遗产在闭幕式后延续了很久，激励了在城市再生和体育基础设施方面的大量投资。它鼓励年轻一代追求卓越，并强调了志愿服务和社区服务的重要性。这一时代证明了大型文化活动可以促进社会包容，并对主办城市的身份产生持久的积极影响。",
+      "vocab": [
+        {
+          "word": "regeneration",
+          "phonetic": "/rɪˌdʒenəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "The action or process of improving a place or system. 重生，再生。",
+          "audio": "data/audio/vocab/regeneration.mp3"
+        },
+        {
+          "word": "excellence",
+          "phonetic": "/ˈeksələns/",
+          "pos": "n.",
+          "definition": "The quality of being outstanding or extremely good. 卓越。",
+          "audio": "data/audio/vocab/excellence.mp3"
+        },
+        {
+          "word": "inclusion",
+          "phonetic": "/ɪnˈkluːʒn/",
+          "pos": "n.",
+          "definition": "The practice of providing equal access to opportunities and resources for people who might otherwise be excluded. 包容。",
+          "audio": "data/audio/vocab/inclusion.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_cul_05_full.mp3"
+}

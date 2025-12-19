@@ -1,0 +1,92 @@
+{
+  "id": "2009_tec_02",
+  "year": "2009",
+  "category": "Technology",
+  "title": "Windows 7 and the Rise of Bitcoin",
+  "title_zh": "Windows 7与比特币的兴起",
+  "source": "TechRadar",
+  "chunks": [
+    {
+      "text": "In 2009, Microsoft released Windows 7, a critically acclaimed operating system that addressed many of the complaints associated with its predecessor, Vista. With a focus on performance, stability, and user interface improvements, it quickly became the dominant OS for personal computers. This release stabilized the PC market during a time of economic uncertainty.",
+      "translation": "2009年，微软发布了Windows 7，这是一个广受好评的操作系统，解决了与其前身Vista相关的许多投诉。凭借对性能、稳定性和用户界面改进的关注，它迅速成为个人电脑的主导操作系统。这次发布在经济不确定时期稳定了PC市场。",
+      "vocab": [
+        {
+          "word": "acclaimed",
+          "phonetic": "/əˈkleɪmd/",
+          "pos": "adj.",
+          "definition": "Publicly praised; celebrated. 受到赞誉的。",
+          "audio": "data/audio/vocab/acclaimed.mp3"
+        },
+        {
+          "word": "predecessor",
+          "phonetic": "/ˈpriːdəsesər/",
+          "pos": "n.",
+          "definition": "A thing that has been followed or replaced by another. 前任，前身。",
+          "audio": "data/audio/vocab/predecessor.mp3"
+        },
+        {
+          "word": "dominant",
+          "phonetic": "/ˈdɒmɪnənt/",
+          "pos": "adj.",
+          "definition": "Most important, powerful, or influential. 占主导地位的，显赫的。",
+          "audio": "data/audio/vocab/dominant.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Simultaneously, a mysterious figure known as Satoshi Nakamoto introduced Bitcoin, the world's first decentralized cryptocurrency. Based on blockchain technology, it offered a secure and anonymous way to conduct peer-to-peer financial transactions without the need for a central authority. Initially a niche interest for cryptographers, it laid the foundation for a digital financial revolution.",
+      "translation": "与此同时，一位名为中本聪的神秘人物推出了比特币，这是世界上第一种去中心化的加密货币。基于区块链技术，它提供了一种安全且匿名的方式来进行点对点金融交易，而无需中央机构。最初只是密码学家的小众兴趣，它为数字金融革命奠定了基础。",
+      "vocab": [
+        {
+          "word": "decentralized",
+          "phonetic": "/ˌdiːˈsentrəlaɪzd/",
+          "pos": "adj.",
+          "definition": "Controlled by several local offices or authorities rather than one single one. 去中心化的。",
+          "audio": "data/audio/vocab/decentralized.mp3"
+        },
+        {
+          "word": "cryptocurrency",
+          "phonetic": "/ˈkrɪptəʊkʌrənsi/",
+          "pos": "n.",
+          "definition": "A digital currency in which transactions are verified and records maintained by a decentralized system using cryptography. 加密货币。",
+          "audio": "data/audio/vocab/cryptocurrency.mp3"
+        },
+        {
+          "word": "niche",
+          "phonetic": "/niːʃ/",
+          "pos": "adj.",
+          "definition": "Denoting or relating to products, services, or interests that appeal to a small, specialized section of the population. 利基的，小众的。",
+          "audio": "data/audio/vocab/niche.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The emergence of Bitcoin challenged traditional notions of money and banking. It introduced concepts like digital scarcity and distributed ledgers, which would later find applications far beyond currency. While its value was negligible in 2009, the underlying technology promised to disrupt industries by removing intermediaries and enhancing security.",
+      "translation": "比特币的出现挑战了货币和银行业的传统观念。它引入了数字稀缺性和分布式账本等概念，这些概念后来在货币以外的领域找到了广泛应用。虽然其价值在2009年微不足道，但底层技术承诺通过消除中介和增强安全性来颠覆各行各业。",
+      "vocab": [
+        {
+          "word": "scarcity",
+          "phonetic": "/ˈskeəsəti/",
+          "pos": "n.",
+          "definition": "The state of being scarce or in short supply; shortage. 稀缺，短缺。",
+          "audio": "data/audio/vocab/scarcity.mp3"
+        },
+        {
+          "word": "negligible",
+          "phonetic": "/ˈneglɪdʒəbl/",
+          "pos": "adj.",
+          "definition": "So small or unimportant as to be not worth considering; insignificant. 微不足道的，可以忽略的。",
+          "audio": "data/audio/vocab/negligible.mp3"
+        },
+        {
+          "word": "intermediaries",
+          "phonetic": "/ˌɪntəˈmiːdiəriz/",
+          "pos": "n.",
+          "definition": "A person who acts as a link between people in order to try to bring about an agreement or reconciliation; a mediator. 中介，中间人。",
+          "audio": "data/audio/vocab/intermediaries.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_tec_02_full.mp3"
+}

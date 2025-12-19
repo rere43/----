@@ -1,0 +1,95 @@
+{
+  "id": "2012_env_04",
+  "year": "2012",
+  "category": "Environment",
+  "title": "Extreme Weather and Climate Resiliency",
+  "title_zh": "极端天气与气候恢复力",
+  "source": "Scientific American",
+  "chunks": [
+    {
+      "text": "The year 2012 was marked by a series of catastrophic weather events that reignited global discussions on climate change. Superstorm Sandy, which devastated the East Coast of the United States, served as a grim reminder of the vulnerability of coastal infrastructure. The unprecedented scale of the flooding and power outages forced city planners to confront the reality of rising sea levels and intensifying storms.",
+      "translation": "2012年的标志是一系列灾难性的天气事件，这些事件重新引发了全球关于气候变化的讨论。超级风暴“桑迪”摧毁了美国东海岸，严酷地提醒人们沿海基础设施的脆弱性。前所未有的洪水规模和停电迫使城市规划者直面海平面上升和风暴加剧的现实。",
+      "vocab": [
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Involving or causing sudden great damage or suffering. 灾难性的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        },
+        {
+          "word": "grim",
+          "phonetic": "/grɪm/",
+          "pos": "adj.",
+          "definition": "Forbidding or uninviting; depressing. 严酷的，令人沮丧的。",
+          "audio": "data/audio/vocab/grim.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃər/",
+          "pos": "n.",
+          "definition": "The basic physical and organizational structures and facilities needed for the operation of a society. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "In response to these threats, the concept of climate resiliency gained prominence in urban development strategies. Governments began to prioritize investments in flood barriers, sustainable drainage systems, and reinforced power grids. This shift emphasized adaptation as a necessary complement to mitigation efforts, acknowledging that some degree of warming was already inevitable and its impacts must be managed.",
+      "translation": "针对这些威胁，气候恢复力的概念在城市发展战略中日益突出。各国政府开始优先投资防洪屏障、可持续排水系统和加固电网。这一转变强调将适应作为减缓气候变化努力的必要补充，承认一定程度的变暖已不可避免，其影响必须得到管理。",
+      "vocab": [
+        {
+          "word": "prominence",
+          "phonetic": "/ˈprɒmɪnəns/",
+          "pos": "n.",
+          "definition": "The state of being important or famous. 突出，显著。",
+          "audio": "data/audio/vocab/prominence.mp3"
+        },
+        {
+          "word": "mitigation",
+          "phonetic": "/ˌmɪtɪˈgeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of reducing the severity or seriousness of something. 减缓，减轻。",
+          "audio": "data/audio/vocab/mitigation.mp3"
+        },
+        {
+          "word": "inevitable",
+          "phonetic": "/ɪnˈevɪtəbl/",
+          "pos": "adj.",
+          "definition": "Certain to happen; unavoidable. 不可避免的。",
+          "audio": "data/audio/vocab/inevitable.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Furthermore, the scientific community provided increasingly rigorous evidence linking extreme weather patterns to greenhouse gas emissions. This consensus bolstered the arguments of environmental activists who urged for a more aggressive transition to renewable energy. By the end of 2012, the integration of climate risk assessment into economic and political decision-making was becoming standard practice worldwide.",
+      "translation": "此外，科学界提供了日益严谨的证据，将极端天气模式与温室气体排放联系起来。这一共识支持了环保人士的论点，他们敦促更激进地向可再生能源转型。到2012年底，将气候风险评估整合到经济和政治决策中已成为全球的标准做法。",
+      "vocab": [
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪgərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough, exhaustive, or accurate. 严谨的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        },
+        {
+          "word": "bolstered",
+          "phonetic": "/ˈbəʊlstərd/",
+          "pos": "v.",
+          "definition": "Supported or strengthened. 支持，支撑。",
+          "audio": "data/audio/vocab/bolstered.mp3"
+        },
+        {
+          "word": "assessment",
+          "phonetic": "/əˈsesmənt/",
+          "pos": "n.",
+          "definition": "The evaluation or estimation of the nature, quality, or ability of someone or something. 评估。",
+          "audio": "data/audio/vocab/assessment.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_env_04_full.mp3"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2013_eco_01",
+  "year": "2013",
+  "category": "Economy",
+  "title": "The Rise of Global E-commerce Dominance",
+  "title_zh": "全球电子商务主导地位的崛起",
+  "source": "The Wall Street Journal",
+  "chunks": [
+    {
+      "text": "By 2013, the global retail landscape was being fundamentally reshaped by the rapid expansion of e-commerce platforms. China emerged as the world's largest online market, with giants like Alibaba and JD.com revolutionizing logistics and consumer habits. This era marked a shift towards mobile-centric shopping, as high-speed internet became more accessible to a broader demographic.",
+      "translation": "到2013年，全球零售格局正因电子商务平台的快速扩张而发生根本性的重塑。中国崛起为全球最大的在线市场，阿里巴巴和京东等巨头彻底改变了物流和消费习惯。这一时代标志着向以移动端为中心的购物模式的转变，因为高速互联网对更广泛的人群变得更加触手可及。",
+      "vocab": [
+        {
+          "word": "landscape",
+          "phonetic": "/ˈlændskeɪp/",
+          "pos": "n.",
+          "definition": "The distinctive features of a particular sphere of activity. 格局。",
+          "audio": "data/audio/vocab/landscape.mp3"
+        },
+        {
+          "word": "logistics",
+          "phonetic": "/ləˈdʒɪstɪks/",
+          "pos": "n.",
+          "definition": "The detailed coordination of a complex operation involving many people or facilities. 物流。",
+          "audio": "data/audio/vocab/logistics.mp3"
+        },
+        {
+          "word": "demographic",
+          "phonetic": "/ˌdeməˈgræfɪk/",
+          "pos": "n.",
+          "definition": "A particular sector of a population. 人群，人口统计特征。",
+          "audio": "data/audio/vocab/demographic.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "The success of these platforms relied on sophisticated data analytics and highly efficient supply chain management. Traditional brick-and-mortar retailers faced intense pressure to modernize or risk obsolescence in an increasingly competitive environment. This transition highlighted the importance of cross-border trade and the integration of digital payment systems into daily transactions.",
+      "translation": "这些平台的成功依赖于精密的数据分析和高效的供应链管理。传统的实体零售商面临着日益竞争激烈的环境中现代化的巨大压力，否则就有被淘汰的风险。这一转型突显了跨境贸易以及将数字支付系统整合到日常交易中的重要性。",
+      "vocab": [
+        {
+          "word": "analytics",
+          "phonetic": "/ˌænəˈlɪtɪks/",
+          "pos": "n.",
+          "definition": "The systematic computational analysis of data or statistics. 分析。",
+          "audio": "data/audio/vocab/analytics.mp3"
+        },
+        {
+          "word": "obsolescence",
+          "phonetic": "/ˌɒbsəˈlesns/",
+          "pos": "n.",
+          "definition": "The process of becoming obsolete or outdated. 淘汰，过时。",
+          "audio": "data/audio/vocab/obsolescence.mp3"
+        },
+        {
+          "word": "competitive",
+          "phonetic": "/kəmˈpetətɪv/",
+          "pos": "adj.",
+          "definition": "Relating to or characterized by competition. 竞争激烈的。",
+          "audio": "data/audio/vocab/competitive.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "Furthermore, the rise of e-commerce fueled significant investments in artificial intelligence and automation to optimize warehouse operations and delivery routes. As 2013 concluded, the 'Singles' Day' shopping festival had become a global phenomenon, demonstrating the immense purchasing power of digital consumers. The era proved that technology was not just an auxiliary tool but the primary driver of modern economic growth.",
+      "translation": "此外，电子商务的崛起促使了在人工智能和自动化方面的大量投资，以优化仓库运营和配送路线。随着2013年的结束，“双十一”购物节已成为全球现象，展示了数字消费者巨大的购买力。这一时代证明了技术不仅是辅助工具，而且是现代经济增长的主要动力。",
+      "vocab": [
+        {
+          "word": "optimize",
+          "phonetic": "/ˈɒptɪmaɪz/",
+          "pos": "v.",
+          "definition": "Make the best or most effective use of a situation or resource. 优化。",
+          "audio": "data/audio/vocab/optimize.mp3"
+        },
+        {
+          "word": "phenomenon",
+          "phonetic": "/fəˈnɒmɪnən/",
+          "pos": "n.",
+          "definition": "A remarkable person or thing. 现象。",
+          "audio": "data/audio/vocab/phenomenon.mp3"
+        },
+        {
+          "word": "auxiliary",
+          "phonetic": "/ɔːgˈzɪliəri/",
+          "pos": "adj.",
+          "definition": "Providing supplementary or additional help and support. 辅助的。",
+          "audio": "data/audio/vocab/auxiliary.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_eco_01_full.mp3"
+}

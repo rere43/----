@@ -1,0 +1,95 @@
+{
+  "id": "2013_tec_02",
+  "year": "2013",
+  "category": "Technology",
+  "title": "Privacy and Security in the Surveillance Era",
+  "title_zh": "监控时代的隐私与安全",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "In 2013, the revelations leaked by former NSA contractor Edward Snowden sparked a worldwide debate about the extent of global mass surveillance programs. These documents disclosed how government agencies were collecting massive amounts of digital communication data from citizens and major technology corporations. This event forced a fundamental re-evaluation of the balance between national security and individual privacy in the digital age.",
+      "translation": "2013年，前美国国家安全局（NSA）承包商爱德华·斯诺登披露的爆料引发了全球关于大规模监控计划范围的辩论。这些文件揭示了政府机构如何从公民和主要科技公司收集海量的数字通信数据。这一事件迫使人们在数字时代对国家安全与个人隐私之间的平衡进行根本性的重新评估。",
+      "vocab": [
+        {
+          "word": "surveillance",
+          "phonetic": "/sɜːˈveɪləns/",
+          "pos": "n.",
+          "definition": "Close observation, especially of a suspected spy or criminal. 监控。",
+          "audio": "data/audio/vocab/surveillance.mp3"
+        },
+        {
+          "word": "disclosed",
+          "phonetic": "/dɪsˈkləʊzd/",
+          "pos": "v.",
+          "definition": "Make secret or new information known. 揭露，披露。",
+          "audio": "data/audio/vocab/disclosed.mp3"
+        },
+        {
+          "word": "fundamental",
+          "phonetic": "/ˌfʌndəˈmentl/",
+          "pos": "adj.",
+          "definition": "Forming a necessary base or core; of central importance. 根本性的。",
+          "audio": "data/audio/vocab/fundamental.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Technology companies faced intense pressure to enhance encryption and adopt more transparent data handling policies to regain user trust. The scandal highlighted the vulnerability of personal information stored on centralized servers and fueled the demand for decentralized security solutions. Many organizations began to prioritize end-to-end encryption as a standard feature for their communication platforms.",
+      "translation": "科技公司面临着加强加密并采用更透明的数据处理政策以重获用户信任的巨大压力。这一丑闻突显了存储在中心化服务器上的个人信息的脆弱性，并推动了对去中心化安全方案的需求。许多组织开始将端到端加密作为其通信平台的标准功能。",
+      "vocab": [
+        {
+          "word": "encryption",
+          "phonetic": "/ɪnˈkrɪpʃn/",
+          "pos": "n.",
+          "definition": "The process of converting information or data into a code. 加密。",
+          "audio": "data/audio/vocab/encryption.mp3"
+        },
+        {
+          "word": "vulnerability",
+          "phonetic": "/ˌvʌlnərəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality or state of being exposed to the possibility of being attacked. 脆弱性。",
+          "audio": "data/audio/vocab/vulnerability.mp3"
+        },
+        {
+          "word": "decentralized",
+          "phonetic": "/ˌdiːˈsentrəlaɪzd/",
+          "pos": "adj.",
+          "definition": "Controlled by several offices or authorities rather than one single one. 去中心化的。",
+          "audio": "data/audio/vocab/decentralized.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "The Snowden revelations also strained diplomatic relations between the United States and several of its allies, as the scale of espionage was revealed to be far broader than previously assumed. It inaugurated a new era of digital skepticism where users became more conscious of their digital footprints. By year-end, the debate over government transparency and digital ethics had become a central pillar of international political discourse.",
+      "translation": "斯诺登的爆料还使美国与其几个盟友之间的外交关系变得紧张，因为揭露出的间谍活动规模远比先前假设的要广泛。它开启了一个数字怀疑主义的新时代，用户开始更加关注自己的数字足迹。到年底，关于政府透明度和数字伦理的辩论已成为国际政治讨论的核心支柱。",
+      "vocab": [
+        {
+          "word": "espionage",
+          "phonetic": "/ˈespɪənɑːʒ/",
+          "pos": "n.",
+          "definition": "The practice of spying or of using spies. 间谍活动。",
+          "audio": "data/audio/vocab/espionage.mp3"
+        },
+        {
+          "word": "inaugurated",
+          "phonetic": "/ɪˈnɔːgjʊreɪtɪd/",
+          "pos": "v.",
+          "definition": "Begin or introduce a new system, policy, or period. 开启，就职。",
+          "audio": "data/audio/vocab/inaugurated.mp3"
+        },
+        {
+          "word": "discourse",
+          "phonetic": "/ˈdɪskɔːrs/",
+          "pos": "n.",
+          "definition": "Written or spoken communication or debate. 论述，对话。",
+          "audio": "data/audio/vocab/discourse.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_tec_02_full.mp3"
+}

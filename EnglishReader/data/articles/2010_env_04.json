@@ -1,0 +1,92 @@
+{
+  "id": "2010_env_04",
+  "year": "2010",
+  "category": "Environment",
+  "title": "Deepwater Horizon Disaster",
+  "title_zh": "深水地平线灾难",
+  "source": "National Geographic",
+  "chunks": [
+    {
+      "text": "In April 2010, an explosion on the Deepwater Horizon oil rig in the Gulf of Mexico resulted in the largest marine oil spill in history. Millions of barrels of crude oil flowed into the ocean for nearly three months before the well was capped. The environmental impact was devastating, affecting marine wildlife, coastal habitats, and local economies.",
+      "translation": "2010年4月，墨西哥湾“深水地平线”石油钻井平台发生爆炸，导致了历史上最大的海洋石油泄漏事件。数百万桶原油流入海洋近三个月，直到油井被封堵。环境影响是毁灭性的，波及海洋野生动物、沿海栖息地和当地经济。",
+      "vocab": [
+        {
+          "word": "devastating",
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Highly destructive or damaging. 毁灭性的，破坏力极大的。",
+          "audio": "data/audio/vocab/devastating.mp3"
+        },
+        {
+          "word": "habitats",
+          "phonetic": "/ˈhæbɪtæts/",
+          "pos": "n.",
+          "definition": "The natural home or environment of an animal, plant, or other organism. 栖息地。",
+          "audio": "data/audio/vocab/habitats.mp3"
+        },
+        {
+          "word": "capped",
+          "phonetic": "/kæpt/",
+          "pos": "v.",
+          "definition": "Put a lid or cover on. 封盖，覆盖。",
+          "audio": "data/audio/vocab/capped.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The disaster prompted a rigorous investigation into safety practices within the offshore drilling industry. It revealed systemic failures in regulation and risk management. BP, the operator of the rig, faced billions of dollars in fines and cleanup costs, as well as significant reputational damage.",
+      "translation": "这场灾难促使对海上钻探行业的安全规范进行了严格调查。它揭示了监管和风险管理方面的系统性失误。钻井平台运营商英国石油公司（BP）面临数十亿美元的罚款和清理费用，以及重大的声誉损害。",
+      "vocab": [
+        {
+          "word": "systemic",
+          "phonetic": "/sɪˈstemɪk/",
+          "pos": "adj.",
+          "definition": "Relating to a system, especially as opposed to a particular part. 系统的，全身的。",
+          "audio": "data/audio/vocab/systemic.mp3"
+        },
+        {
+          "word": "reputational",
+          "phonetic": "/ˌrepjʊˈteɪʃənl/",
+          "pos": "adj.",
+          "definition": "Relating to the reputation of a person, organization, or business. 声誉的，名声的。",
+          "audio": "data/audio/vocab/reputational.mp3"
+        },
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪgərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough, exhaustive, or accurate. 严谨的，严格的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The spill served as a stark reminder of the environmental risks associated with fossil fuel extraction. It energized the debate over energy policy and accelerated the push for renewable energy alternatives. Years later, the region continued to monitor the long-term ecological consequences of the catastrophe.",
+      "translation": "这次泄漏严厉提醒人们化石燃料开采相关的环境风险。它激发了关于能源政策的辩论，并加速了对可再生能源替代品的推动。多年后，该地区继续监测这场灾难的长期生态后果。",
+      "vocab": [
+        {
+          "word": "extraction",
+          "phonetic": "/ɪkˈstrækʃn/",
+          "pos": "n.",
+          "definition": "The action of taking out something, especially using effort or force. 开采，提取。",
+          "audio": "data/audio/vocab/extraction.mp3"
+        },
+        {
+          "word": "energized",
+          "phonetic": "/ˈenədʒaɪzd/",
+          "pos": "v.",
+          "definition": "Give vitality and enthusiasm to. 激励，使活跃。",
+          "audio": "data/audio/vocab/energized.mp3"
+        },
+        {
+          "word": "consequences",
+          "phonetic": "/ˈkɒnsɪkwənsɪz/",
+          "pos": "n.",
+          "definition": "A result or effect of an action or condition. 后果，结果。",
+          "audio": "data/audio/vocab/consequences.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_env_04_full.mp3"
+}

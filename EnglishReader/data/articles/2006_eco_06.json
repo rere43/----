@@ -1,0 +1,92 @@
+{
+  "id": "2006_eco_06",
+  "year": "2006",
+  "category": "Economy",
+  "title": "Microfinance Gains Global Recognition",
+  "title_zh": "小额信贷获得全球认可",
+  "source": "World Bank",
+  "chunks": [
+    {
+      "text": "By 2006, microfinance institutions were extending tiny loans to rural borrowers who lacked traditional collateral or formal credit histories. Supporters argued that such entrepreneurship could reduce poverty while often empowering women in local markets.",
+      "translation": "到2006年，小额信贷机构向缺乏传统抵押品或正式信用记录的农村借款人提供微型贷款。支持者认为，这种创业活动能够减贫，同时常常赋能当地市场中的女性。",
+      "vocab": [
+        {
+          "word": "microfinance",
+          "phonetic": "/ˈmaɪkrəʊˌfaɪnæns/",
+          "pos": "n.",
+          "definition": "Financial services for low-income clients. 小额金融；小额信贷。",
+          "audio": "data/audio/vocab/microfinance.mp3"
+        },
+        {
+          "word": "collateral",
+          "phonetic": "/kəˈlætərəl/",
+          "pos": "n.",
+          "definition": "Property pledged as security. 抵押品。",
+          "audio": "data/audio/vocab/collateral.mp3"
+        },
+        {
+          "word": "entrepreneurship",
+          "phonetic": "/ˌɒntrəprəˈnɜːʃɪp/",
+          "pos": "n.",
+          "definition": "The activity of starting businesses. 创业精神；创业。",
+          "audio": "data/audio/vocab/entrepreneurship.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Critics questioned whether high interest rates undermined repayment capacity and increased the risk of default. Even successful programs struggled to prove long-term viability without subsidies.",
+      "translation": "批评者质疑高利率是否削弱了还款能力并增加违约风险。即便是成功的项目，在没有补贴的情况下也难以证明长期可行性。",
+      "vocab": [
+        {
+          "word": "repayment",
+          "phonetic": "/rɪˈpeɪmənt/",
+          "pos": "n.",
+          "definition": "The act of paying back. 还款。",
+          "audio": "data/audio/vocab/repayment.mp3"
+        },
+        {
+          "word": "default",
+          "phonetic": "/dɪˈfɔːlt/",
+          "pos": "n.",
+          "definition": "Failure to meet an obligation. 违约。",
+          "audio": "data/audio/vocab/default.mp3"
+        },
+        {
+          "word": "viability",
+          "phonetic": "/ˌvaɪəˈbɪləti/",
+          "pos": "n.",
+          "definition": "Ability to succeed or continue. 可行性；可持续生存能力。",
+          "audio": "data/audio/vocab/viability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The Nobel Prize awarded to Muhammad Yunus in 2006 boosted global attention to financial inclusion and new regulation debates. Donors wanted scalability, but policymakers cautioned that rapid growth required strong oversight.",
+      "translation": "2006年授予穆罕默德·尤努斯的诺贝尔奖提升了全球对金融包容和新监管争论的关注。捐助者希望实现可扩展性，但政策制定者警告快速增长需要强有力的监管。",
+      "vocab": [
+        {
+          "word": "inclusion",
+          "phonetic": "/ɪnˈkluːʒn/",
+          "pos": "n.",
+          "definition": "The act of including or integrating. 包容；纳入。",
+          "audio": "data/audio/vocab/inclusion.mp3"
+        },
+        {
+          "word": "regulation",
+          "phonetic": "/ˌreɡjəˈleɪʃn/",
+          "pos": "n.",
+          "definition": "Rules set by authorities. 监管；规章。",
+          "audio": "data/audio/vocab/regulation.mp3"
+        },
+        {
+          "word": "scalability",
+          "phonetic": "/ˌskeɪləˈbɪləti/",
+          "pos": "n.",
+          "definition": "Ability to grow without losing performance. 可扩展性。",
+          "audio": "data/audio/vocab/scalability.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_eco_06_full.mp3"
+}

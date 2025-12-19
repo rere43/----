@@ -1,0 +1,92 @@
+{
+  "id": "2008_env_04",
+  "year": "2008",
+  "category": "Environment",
+  "title": "Beijing Olympics Drive Green Initiatives",
+  "title_zh": "北京奥运会推动绿色倡议",
+  "source": "Time Magazine",
+  "chunks": [
+    {
+      "text": "The 2008 Beijing Olympics served as a catalyst for significant environmental improvements in China's capital. In preparation for the games, the government implemented strict measures to curb air pollution, including shutting down factories and restricting vehicle usage. These efforts were part of a broader commitment to host a 'Green Olympics' and showcase China's modernization.",
+      "translation": "2008年北京奥运会成为中国首都环境显著改善的催化剂。为筹备奥运会，政府实施了严格的措施来遏制空气污染，包括关闭工厂和限制车辆使用。这些努力是举办“绿色奥运”和展示中国现代化更广泛承诺的一部分。",
+      "vocab": [
+        {
+          "word": "catalyst",
+          "phonetic": "/ˈkætəlɪst/",
+          "pos": "n.",
+          "definition": "A person or thing that precipitates an event. 催化剂，促进因素。",
+          "audio": "data/audio/vocab/catalyst.mp3"
+        },
+        {
+          "word": "curb",
+          "phonetic": "/kɜːb/",
+          "pos": "v.",
+          "definition": "Restrain or keep in check. 抑制，控制。",
+          "audio": "data/audio/vocab/curb.mp3"
+        },
+        {
+          "word": "commitment",
+          "phonetic": "/kəˈmɪtmənt/",
+          "pos": "n.",
+          "definition": "The state or quality of being dedicated to a cause, activity, etc. 承诺，投入。",
+          "audio": "data/audio/vocab/commitment.mp3"
+        }
+      ]
+    },
+    {
+      "text": "While the temporary restrictions led to noticeably clearer skies during the event, they also sparked a debate about long-term sustainability. Critics questioned whether the improvements could be maintained once the economic activity resumed its normal pace. Nevertheless, the initiative raised public awareness about environmental issues within the country.",
+      "translation": "虽然临时限制措施使得赛事期间天空明显变蓝，但也引发了关于长期可持续性的争论。批评者质疑一旦经济活动恢复正常，这些改善能否维持。尽管如此，这一举措提高了国内公众对环境问题的认识。",
+      "vocab": [
+        {
+          "word": "sustainability",
+          "phonetic": "/səˌsteɪnəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to be maintained at a certain rate or level. 可持续性。",
+          "audio": "data/audio/vocab/sustainability.mp3"
+        },
+        {
+          "word": "resumed",
+          "phonetic": "/rɪˈzjuːmd/",
+          "pos": "v.",
+          "definition": "Begin to do or pursue (something) again after a pause or interruption. 恢复，重新开始。",
+          "audio": "data/audio/vocab/resumed.mp3"
+        },
+        {
+          "word": "initiative",
+          "phonetic": "/ɪˈnɪʃətɪv/",
+          "pos": "n.",
+          "definition": "An act or strategy intended to resolve a difficulty or improve a situation. 倡议，新方案。",
+          "audio": "data/audio/vocab/initiative.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Investments in renewable energy and public transportation infrastructure were accelerated leading up to the games. These structural changes provided a foundation for future environmental policies. The 2008 Olympics demonstrated that large-scale events could drive urban transformation, though balancing economic growth with ecological protection remained a complex challenge.",
+      "translation": "在奥运会前夕，对可再生能源和公共交通基础设施的投资加速了。这些结构性变化为未来的环境政策奠定了基础。2008年奥运会表明，大型活动可以推动城市转型，尽管平衡经济增长与生态保护仍然是一个复杂的挑战。",
+      "vocab": [
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃər/",
+          "pos": "n.",
+          "definition": "The basic physical and organizational structures and facilities needed for the operation of a society or enterprise. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        },
+        {
+          "word": "transformation",
+          "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "A thorough or dramatic change in form or appearance. 转型，变革。",
+          "audio": "data/audio/vocab/transformation.mp3"
+        },
+        {
+          "word": "ecological",
+          "phonetic": "/ˌiːkəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to or concerned with the relation of living organisms to one another and to their physical surroundings. 生态的。",
+          "audio": "data/audio/vocab/ecological.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_env_04_full.mp3"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2003_cul_05",
+  "year": "2003",
+  "category": "Culture",
+  "title": "Fantasy Literature Achieves Mainstream Dominance",
+  "title_zh": "奇幻文学实现主流主导地位",
+  "source": "The New York Times",
+  "chunks": [
+    {
+      "text": "Fantasy literature achieved unprecedented mainstream popularity in 2003, propelled by successful film adaptations and continuing book series. The Lord of the Rings trilogy concluded with spectacular commercial success, demonstrating audience appetite for epic mythological narratives. Publishers scrambled to acquire fantasy manuscripts as the genre transcended its traditional niche readership.",
+      "translation": "2003年，奇幻文学在成功的电影改编和持续的系列丛书的推动下，获得了前所未有的主流人气。《指环王》三部曲以惊人的商业成功收官，展示了观众对史诗神话叙事的渴望。出版商争相获取奇幻手稿，因为该类型超越了其传统的小众读者群。",
+      "vocab": [
+        {
+          "word": "propel",
+          "phonetic": "/prəˈpel/",
+          "pos": "v.",
+          "definition": "To drive or push forward. 推动；驱使。",
+          "audio": "data/audio/vocab/propel.mp3"
+        },
+        {
+          "word": "trilogy",
+          "phonetic": "/ˈtrɪlədʒi/",
+          "pos": "n.",
+          "definition": "A group of three related works. 三部曲。",
+          "audio": "data/audio/vocab/trilogy.mp3"
+        },
+        {
+          "word": "transcend",
+          "phonetic": "/trænˈsend/",
+          "pos": "v.",
+          "definition": "To go beyond the limits of. 超越；超出。",
+          "audio": "data/audio/vocab/transcend.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The Harry Potter phenomenon continued expanding its cultural influence among readers of all ages. Children's enthusiasm for lengthy fantasy novels challenged assumptions about young readers' attention spans and literary preferences. Educators debated whether fantasy content provided valuable imaginative stimulation or distracted from more substantive reading material.",
+      "translation": "哈利波特现象继续在所有年龄段的读者中扩大其文化影响力。儿童对长篇奇幻小说的热情挑战了对年轻读者注意力持续时间和文学偏好的假设。教育工作者争论奇幻内容是提供了宝贵的想象力刺激，还是分散了对更实质性阅读材料的注意力。",
+      "vocab": [
+        {
+          "word": "phenomenon",
+          "phonetic": "/fɪˈnɒmɪnən/",
+          "pos": "n.",
+          "definition": "A remarkable occurrence or trend. 现象；奇迹。",
+          "audio": "data/audio/vocab/phenomenon.mp3"
+        },
+        {
+          "word": "assumption",
+          "phonetic": "/əˈsʌmpʃn/",
+          "pos": "n.",
+          "definition": "Something taken for granted. 假设；设想。",
+          "audio": "data/audio/vocab/assumption.mp3"
+        },
+        {
+          "word": "substantive",
+          "phonetic": "/ˈsʌbstəntɪv/",
+          "pos": "adj.",
+          "definition": "Having meaningful content. 实质性的；有内容的。",
+          "audio": "data/audio/vocab/substantive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Literary critics reconsidered the artistic merits of fantasy fiction previously dismissed as escapist entertainment. Scholars examined how mythological frameworks addressed universal human concerns about mortality, morality, and meaning. The genre's commercial dominance prompted reflection on evolving cultural values and contemporary audiences' search for enchantment.",
+      "translation": "文学评论家重新考虑了以前被视为逃避现实娱乐而被忽视的奇幻小说的艺术价值。学者们研究了神话框架如何解决人类对死亡、道德和意义的普遍关注。该类型的商业主导地位促使人们反思不断演变的文化价值观和当代观众对魔幻的追求。",
+      "vocab": [
+        {
+          "word": "merit",
+          "phonetic": "/ˈmerɪt/",
+          "pos": "n.",
+          "definition": "The quality of being good or worthy. 价值；优点。",
+          "audio": "data/audio/vocab/merit.mp3"
+        },
+        {
+          "word": "escapist",
+          "phonetic": "/ɪˈskeɪpɪst/",
+          "pos": "adj.",
+          "definition": "Providing mental escape from reality. 逃避现实的。",
+          "audio": "data/audio/vocab/escapist.mp3"
+        },
+        {
+          "word": "enchantment",
+          "phonetic": "/ɪnˈtʃɑːntmənt/",
+          "pos": "n.",
+          "definition": "A feeling of great pleasure; magic. 魅力；魔法。",
+          "audio": "data/audio/vocab/enchantment.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_cul_05_full.mp3"
+}

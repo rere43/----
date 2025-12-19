@@ -1,0 +1,92 @@
+{
+  "id": "2002_env_04",
+  "year": "2002",
+  "category": "Environment",
+  "title": "The Johannesburg Summit on Sustainable Development",
+  "title_zh": "约翰内斯堡可持续发展峰会",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "World leaders convened in Johannesburg in 2002 for the World Summit on Sustainable Development, marking a decade since the landmark Rio Earth Summit. Delegates from nearly two hundred nations gathered to assess progress on environmental commitments and establish new targets. The conference highlighted persistent tensions between economic development aspirations and ecological preservation imperatives.",
+      "translation": "2002年，世界各国领导人齐聚约翰内斯堡参加可持续发展世界峰会，距离具有里程碑意义的里约地球峰会已有十年。来自近两百个国家的代表聚集在一起，评估环境承诺的进展并制定新目标。会议凸显了经济发展愿望与生态保护命令之间持续存在的紧张关系。",
+      "vocab": [
+        {
+          "word": "convene",
+          "phonetic": "/kənˈviːn/",
+          "pos": "v.",
+          "definition": "To come together for a meeting. 召集；集合。",
+          "audio": "data/audio/vocab/convene.mp3"
+        },
+        {
+          "word": "delegate",
+          "phonetic": "/ˈdelɪɡət/",
+          "pos": "n.",
+          "definition": "A person sent to represent others. 代表；委派的人。",
+          "audio": "data/audio/vocab/delegate.mp3"
+        },
+        {
+          "word": "aspiration",
+          "phonetic": "/ˌæspɪˈreɪʃn/",
+          "pos": "n.",
+          "definition": "A hope or ambition to achieve something. 愿望；抱负。",
+          "audio": "data/audio/vocab/aspiration.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Developing nations demanded that wealthy countries fulfill financial assistance pledges made at previous summits. They argued that poverty alleviation required economic growth, which necessitated access to affordable energy sources including fossil fuels. Environmental organizations criticized these positions as shortsighted, warning of irreversible climate consequences.",
+      "translation": "发展中国家要求富裕国家履行在以往峰会上作出的财政援助承诺。他们认为，减贫需要经济增长，而经济增长需要获得包括化石燃料在内的负担得起的能源。环保组织批评这些立场目光短浅，警告会造成不可逆转的气候后果。",
+      "vocab": [
+        {
+          "word": "alleviation",
+          "phonetic": "/əˌliːviˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of making suffering less severe. 减轻；缓解。",
+          "audio": "data/audio/vocab/alleviation.mp3"
+        },
+        {
+          "word": "necessitate",
+          "phonetic": "/nəˈsesɪteɪt/",
+          "pos": "v.",
+          "definition": "To make necessary as a result. 使成为必要；需要。",
+          "audio": "data/audio/vocab/necessitate.mp3"
+        },
+        {
+          "word": "irreversible",
+          "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be undone. 不可逆转的；不能改变的。",
+          "audio": "data/audio/vocab/irreversible.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The summit produced agreements on biodiversity protection, renewable energy promotion, and clean water access expansion. However, critics noted that many commitments lacked binding enforcement mechanisms or specific implementation timelines. The gap between rhetorical pledges and concrete action remained a fundamental obstacle to meaningful environmental progress.",
+      "translation": "峰会就生物多样性保护、可再生能源推广和清洁水源获取扩大等问题达成了协议。然而，批评人士指出，许多承诺缺乏具有约束力的执行机制或具体的实施时间表。言辞上的承诺与具体行动之间的差距仍然是实现有意义的环境进展的根本障碍。",
+      "vocab": [
+        {
+          "word": "biodiversity",
+          "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "pos": "n.",
+          "definition": "The variety of life in a habitat. 生物多样性。",
+          "audio": "data/audio/vocab/biodiversity.mp3"
+        },
+        {
+          "word": "rhetorical",
+          "phonetic": "/rɪˈtɒrɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to effective use of language. 修辞的；华而不实的。",
+          "audio": "data/audio/vocab/rhetorical.mp3"
+        },
+        {
+          "word": "obstacle",
+          "phonetic": "/ˈɒbstəkl/",
+          "pos": "n.",
+          "definition": "Something that blocks progress. 障碍；阻碍。",
+          "audio": "data/audio/vocab/obstacle.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_env_04_full.mp3"
+}

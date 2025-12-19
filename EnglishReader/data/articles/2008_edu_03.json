@@ -1,0 +1,92 @@
+{
+  "id": "2008_edu_03",
+  "year": "2008",
+  "category": "Education",
+  "title": "Technology Integration in Classrooms",
+  "title_zh": "课堂中的技术融合",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "By 2008, the integration of digital technology into primary and secondary education was gathering momentum. Schools began to invest heavily in interactive whiteboards, laptops, and educational software, aiming to enhance student engagement. This shift marked a departure from traditional textbook-based learning towards a more interactive and multimedia-rich environment.",
+      "translation": "到2008年，数字技术在中小学教育中的融合正积聚势头。学校开始大量投资于交互式电子白板、笔记本电脑和教育软件，旨在提高学生的参与度。这一转变标志着从传统的基于教科书的学习向更具互动性和多媒体丰富的环境迈进。",
+      "vocab": [
+        {
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈgreɪʃn/",
+          "pos": "n.",
+          "definition": "The action or process of integrating. 融合，整合。",
+          "audio": "data/audio/vocab/integration.mp3"
+        },
+        {
+          "word": "momentum",
+          "phonetic": "/məˈmentəm/",
+          "pos": "n.",
+          "definition": "The impetus gained by a moving object; strength or force gained by motion. 势头，动力。",
+          "audio": "data/audio/vocab/momentum.mp3"
+        },
+        {
+          "word": "departure",
+          "phonetic": "/dɪˈpɑːtʃər/",
+          "pos": "n.",
+          "definition": "A deviation from an accepted, prescribed, or traditional course of action. 背离，改变。",
+          "audio": "data/audio/vocab/departure.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Proponents argued that these tools fostered essential 21st-century skills, such as digital literacy and collaborative problem-solving. However, the rapid adoption also raised concerns about the digital divide, as affluent districts could afford better resources than those in low-income areas. Teachers faced the challenge of adapting their pedagogical methods to effectively utilize these new tools.",
+      "translation": "支持者认为，这些工具培养了21世纪的关键技能，如数字素养和协作解决问题的能力。然而，快速采用也引发了对数字鸿沟的担忧，因为富裕地区比低收入地区负担得起更好的资源。教师们面临着调整教学方法以有效利用这些新工具的挑战。",
+      "vocab": [
+        {
+          "word": "proponents",
+          "phonetic": "/prəˈpəʊnənts/",
+          "pos": "n.",
+          "definition": "A person who advocates a theory, proposal, or project. 支持者，倡导者。",
+          "audio": "data/audio/vocab/proponents.mp3"
+        },
+        {
+          "word": "pedagogical",
+          "phonetic": "/ˌpedəˈgɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to teaching. 教学的，教育学的。",
+          "audio": "data/audio/vocab/pedagogical.mp3"
+        },
+        {
+          "word": "affluent",
+          "phonetic": "/ˈæfluənt/",
+          "pos": "adj.",
+          "definition": "(especially of a group or area) having a great deal of money; wealthy. 富裕的，富足的。",
+          "audio": "data/audio/vocab/affluent.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite the mixed results in early implementation, the trend was irreversible. The focus shifted from simply acquiring hardware to integrating technology into the curriculum in meaningful ways. This period laid the groundwork for the blended learning models that would become increasingly prevalent in the following decade.",
+      "translation": "尽管早期实施的结果参差不齐，但这一趋势是不可逆转的。重点从单纯购买硬件转向以有意义的方式将技术融入课程。这一时期为在随后十年中日益普遍的混合学习模式奠定了基础。",
+      "vocab": [
+        {
+          "word": "irreversible",
+          "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+          "pos": "adj.",
+          "definition": "Not able to be undone or altered. 不可逆转的。",
+          "audio": "data/audio/vocab/irreversible.mp3"
+        },
+        {
+          "word": "curriculum",
+          "phonetic": "/kəˈrɪkjələm/",
+          "pos": "n.",
+          "definition": "The subjects comprising a course of study in a school or college. 课程。",
+          "audio": "data/audio/vocab/curriculum.mp3"
+        },
+        {
+          "word": "prevalent",
+          "phonetic": "/ˈprevələnt/",
+          "pos": "adj.",
+          "definition": "Widespread in a particular area at a particular time. 普遍的，流行的。",
+          "audio": "data/audio/vocab/prevalent.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_edu_03_full.mp3"
+}

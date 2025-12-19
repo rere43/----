@@ -1,0 +1,92 @@
+{
+  "id": "2005_eco_06",
+  "year": "2005",
+  "category": "Economy",
+  "title": "Commodity Supercycle Reshapes Global Trade",
+  "title_zh": "大宗商品超级周期重塑全球贸易",
+  "source": "Financial Times",
+  "chunks": [
+    {
+      "text": "Commodity prices surged dramatically in 2005 as voracious demand from industrializing Asian economies strained global supply capacities. Iron ore, copper, and other industrial metals reached multi-decade highs, transforming economic fortunes of resource-exporting nations. Agricultural commodities similarly appreciated as dietary transitions in developing countries increased protein consumption requirements.",
+      "translation": "2005年，大宗商品价格大幅飙升，因为工业化的亚洲经济体贪婪的需求使全球供应能力紧张。铁矿石、铜和其他工业金属达到数十年来的最高水平，改变了资源出口国的经济命运。农业大宗商品同样升值，因为发展中国家的饮食转型增加了蛋白质消费需求。",
+      "vocab": [
+        {
+          "word": "voracious",
+          "phonetic": "/vəˈreɪʃəs/",
+          "pos": "adj.",
+          "definition": "Wanting great quantities. 贪婪的；贪吃的。",
+          "audio": "data/audio/vocab/voracious.mp3"
+        },
+        {
+          "word": "strain",
+          "phonetic": "/streɪn/",
+          "pos": "v.",
+          "definition": "To make severe demands on. 使紧张；给…压力。",
+          "audio": "data/audio/vocab/strain.mp3"
+        },
+        {
+          "word": "appreciate",
+          "phonetic": "/əˈpriːʃieɪt/",
+          "pos": "v.",
+          "definition": "To increase in value. 升值；增值。",
+          "audio": "data/audio/vocab/appreciate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Resource-rich developing nations experienced windfall revenues that enabled accelerated infrastructure investment and poverty reduction programs. However, economists warned of potential Dutch disease effects where commodity exports strengthened currencies and undermined manufacturing competitiveness. Prudent fiscal management of temporary commodity windfalls posed significant governance challenges.",
+      "translation": "资源丰富的发展中国家获得了意外收入，从而能够加速基础设施投资和减贫项目。然而，经济学家警告说，大宗商品出口可能会产生荷兰病效应，即出口收入推高货币汇率并削弱制造业竞争力。对临时大宗商品意外收入进行审慎的财政管理构成了重大的治理挑战。",
+      "vocab": [
+        {
+          "word": "windfall",
+          "phonetic": "/ˈwɪndfɔːl/",
+          "pos": "n.",
+          "definition": "An unexpected gain or profit. 意外之财；横财。",
+          "audio": "data/audio/vocab/windfall.mp3"
+        },
+        {
+          "word": "undermine",
+          "phonetic": "/ˌʌndəˈmaɪn/",
+          "pos": "v.",
+          "definition": "To weaken gradually. 逐渐削弱；破坏。",
+          "audio": "data/audio/vocab/undermine.mp3"
+        },
+        {
+          "word": "prudent",
+          "phonetic": "/ˈpruːdnt/",
+          "pos": "adj.",
+          "definition": "Acting with care and thought. 谨慎的；精明的。",
+          "audio": "data/audio/vocab/prudent.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The commodity boom stimulated exploration and extraction investment in previously marginal deposits. Mining companies expanded operations into increasingly remote and challenging environments. Environmental critics expressed concern about ecological destruction accompanying resource extraction acceleration, particularly in sensitive tropical ecosystems and indigenous territories.",
+      "translation": "大宗商品繁荣刺激了对以前边际矿床的勘探和开采投资。矿业公司将业务扩展到越来越偏远和具有挑战性的环境中。环保批评人士对资源开采加速带来的生态破坏表示担忧，特别是在敏感的热带生态系统和土著领地。",
+      "vocab": [
+        {
+          "word": "marginal",
+          "phonetic": "/ˈmɑːdʒɪnl/",
+          "pos": "adj.",
+          "definition": "Of minor importance; borderline. 边缘的；微小的。",
+          "audio": "data/audio/vocab/marginal.mp3"
+        },
+        {
+          "word": "extraction",
+          "phonetic": "/ɪkˈstrækʃn/",
+          "pos": "n.",
+          "definition": "The process of removing something. 开采；提取。",
+          "audio": "data/audio/vocab/extraction.mp3"
+        },
+        {
+          "word": "indigenous",
+          "phonetic": "/ɪnˈdɪdʒənəs/",
+          "pos": "adj.",
+          "definition": "Originating naturally in a place. 本土的；土著的。",
+          "audio": "data/audio/vocab/indigenous.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2005_eco_06_full.mp3"
+}

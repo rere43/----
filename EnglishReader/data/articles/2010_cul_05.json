@@ -1,0 +1,92 @@
+{
+  "id": "2010_cul_05",
+  "year": "2010",
+  "category": "Culture",
+  "title": "WikiLeaks and the Era of Transparency",
+  "title_zh": "维基解密与透明时代",
+  "source": "Der Spiegel",
+  "chunks": [
+    {
+      "text": "In 2010, the whistleblower organization WikiLeaks dominated global headlines by releasing hundreds of thousands of classified military and diplomatic documents. These leaks provided an unprecedented look into the inner workings of international diplomacy and warfare, exposing uncomfortable truths and sparking a worldwide debate about government secrecy versus the public's right to know.",
+      "translation": "2010年，揭秘组织维基解密通过发布数十万份机密军事和外交文件占据了全球头条。这些泄密文件提供了对国际外交和战争内部运作的前所未有的观察，揭露了令人不安的真相，并引发了关于政府保密与公众知情权之间关系的全球辩论。",
+      "vocab": [
+        {
+          "word": "whistleblower",
+          "phonetic": "/ˈwɪslbləʊər/",
+          "pos": "n.",
+          "definition": "A person who informs on a person or organization engaged in an illicit activity. 告密者，揭发者。",
+          "audio": "data/audio/vocab/whistleblower.mp3"
+        },
+        {
+          "word": "classified",
+          "phonetic": "/ˈklæsɪfaɪd/",
+          "pos": "adj.",
+          "definition": "Designated as officially secret and accessible only to authorized people. 机密的，保密的。",
+          "audio": "data/audio/vocab/classified.mp3"
+        },
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 史无前例的，空前的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The release, known as 'Cablegate,' strained relations between the United States and its allies. It raised profound ethical questions about the responsibility of media organizations in handling sensitive information. While some hailed founder Julian Assange as a champion of free speech, others condemned him as a threat to national security.",
+      "translation": "被称为“电报门”的这次发布使得美国与其盟友之间的关系变得紧张。它引发了关于媒体机构在处理敏感信息时责任的深刻伦理问题。虽然有些人称赞创始人朱利安·阿桑奇是言论自由的捍卫者，但另一些人谴责他是对国家安全的威胁。",
+      "vocab": [
+        {
+          "word": "strained",
+          "phonetic": "/streɪnd/",
+          "pos": "adj.",
+          "definition": "Showing signs of nervous tension or tiredness; not relaxed or comfortable. 紧张的，勉强的。",
+          "audio": "data/audio/vocab/strained.mp3"
+        },
+        {
+          "word": "ethical",
+          "phonetic": "/ˈeθɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to moral principles or the branch of knowledge dealing with these. 伦理的，道德的。",
+          "audio": "data/audio/vocab/ethical.mp3"
+        },
+        {
+          "word": "condemned",
+          "phonetic": "/kənˈdemd/",
+          "pos": "v.",
+          "definition": "Express complete disapproval of, typically in public; sentence (someone) to a particular punishment, especially death. 谴责，判刑。",
+          "audio": "data/audio/vocab/condemned.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The WikiLeaks phenomenon marked a shift in the power dynamic between the state and the individual in the digital age. It demonstrated how technology could be used to bypass traditional gatekeepers and challenge authority. This era inaugurated a new culture of radical transparency that would continue to influence politics and journalism.",
+      "translation": "维基解密现象标志着数字时代国家与个人之间权力动态的转变。它展示了技术如何被用来绕过传统的把关人并挑战权威。这一时代开启了一种激进透明的新文化，这种文化将继续影响政治和新闻业。",
+      "vocab": [
+        {
+          "word": "dynamic",
+          "phonetic": "/daɪˈnæmɪk/",
+          "pos": "n.",
+          "definition": "A force that stimulates change or progress within a system or process. 动力，动态。",
+          "audio": "data/audio/vocab/dynamic.mp3"
+        },
+        {
+          "word": "inaugurated",
+          "phonetic": "/ɪˈnɔːgjʊreɪtɪd/",
+          "pos": "v.",
+          "definition": "Begin or introduce (a system, policy, or period). 开创，开始。",
+          "audio": "data/audio/vocab/inaugurated.mp3"
+        },
+        {
+          "word": "radical",
+          "phonetic": "/ˈrædɪkl/",
+          "pos": "adj.",
+          "definition": "(especially of change or action) relating to or affecting the fundamental nature of something; far-reaching or thorough. 激进的，彻底的。",
+          "audio": "data/audio/vocab/radical.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_cul_05_full.mp3"
+}

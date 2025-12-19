@@ -1,0 +1,92 @@
+{
+  "id": "2004_edu_03",
+  "year": "2004",
+  "category": "Education",
+  "title": "International Student Mobility Reaches New Heights",
+  "title_zh": "国际学生流动性达到新高度",
+  "source": "Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "International student enrollment at universities worldwide reached unprecedented levels in 2004, reflecting accelerating educational globalization. Students increasingly sought degrees from prestigious foreign institutions, viewing international credentials as advantageous in competitive job markets. Host countries recognized international students as valuable sources of talent and tuition revenue.",
+      "translation": "2004年，全球大学的国际学生入学人数达到了前所未有的水平，反映了教育全球化的加速。学生们越来越多地寻求来自知名外国机构的学位，将国际学历视为在竞争激烈的就业市场中的优势。东道国认识到国际学生是宝贵的人才和学费收入来源。",
+      "vocab": [
+        {
+          "word": "enrollment",
+          "phonetic": "/ɪnˈrəʊlmənt/",
+          "pos": "n.",
+          "definition": "The act of registering for a course. 入学；注册。",
+          "audio": "data/audio/vocab/enrollment.mp3"
+        },
+        {
+          "word": "prestigious",
+          "phonetic": "/preˈstɪdʒəs/",
+          "pos": "adj.",
+          "definition": "Having high status or reputation. 有声望的；著名的。",
+          "audio": "data/audio/vocab/prestigious.mp3"
+        },
+        {
+          "word": "credential",
+          "phonetic": "/krɪˈdenʃl/",
+          "pos": "n.",
+          "definition": "A qualification or achievement. 资格证书；资历。",
+          "audio": "data/audio/vocab/credential.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Universities expanded recruitment efforts targeting students from emerging economies with growing middle classes. China and India emerged as dominant source countries, sending hundreds of thousands of students abroad annually. Competition intensified among destination nations to attract the brightest international applicants through scholarships and streamlined visa procedures.",
+      "translation": "大学扩大了针对中产阶级不断壮大的新兴经济体学生的招生工作。中国和印度成为主要生源国，每年向海外输送数十万名学生。各目的地国之间的竞争加剧，通过奖学金和简化的签证程序来吸引最优秀的国际申请者。",
+      "vocab": [
+        {
+          "word": "recruitment",
+          "phonetic": "/rɪˈkruːtmənt/",
+          "pos": "n.",
+          "definition": "The process of finding new members. 招募；招生。",
+          "audio": "data/audio/vocab/recruitment.mp3"
+        },
+        {
+          "word": "dominant",
+          "phonetic": "/ˈdɒmɪnənt/",
+          "pos": "adj.",
+          "definition": "Most important or powerful. 主导的；占优势的。",
+          "audio": "data/audio/vocab/dominant.mp3"
+        },
+        {
+          "word": "streamlined",
+          "phonetic": "/ˈstriːmlaɪnd/",
+          "pos": "adj.",
+          "definition": "Made more efficient. 精简的；流线型的。",
+          "audio": "data/audio/vocab/streamlined.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Critics questioned whether brain drain deprived developing countries of educated citizens needed for domestic development. Some argued that returning graduates brought valuable international experience and professional networks. Educational policymakers debated optimal strategies for balancing student mobility with national human capital development priorities.",
+      "translation": "批评者质疑人才流失是否剥夺了发展中国家所需的受过教育的公民用于国内发展。一些人认为，返回的毕业生带来了宝贵的国际经验和职业网络。教育政策制定者讨论了平衡学生流动性与国家人力资本发展优先事项的最佳策略。",
+      "vocab": [
+        {
+          "word": "deprive",
+          "phonetic": "/dɪˈpraɪv/",
+          "pos": "v.",
+          "definition": "To take something away from. 剥夺；使丧失。",
+          "audio": "data/audio/vocab/deprive.mp3"
+        },
+        {
+          "word": "optimal",
+          "phonetic": "/ˈɒptɪml/",
+          "pos": "adj.",
+          "definition": "Best or most favorable. 最佳的；最优的。",
+          "audio": "data/audio/vocab/optimal.mp3"
+        },
+        {
+          "word": "priority",
+          "phonetic": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "definition": "Something regarded as more important. 优先事项；重点。",
+          "audio": "data/audio/vocab/priority.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_edu_03_full.mp3"
+}

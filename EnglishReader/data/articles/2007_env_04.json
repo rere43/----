@@ -1,0 +1,92 @@
+{
+  "id": "2007_env_04",
+  "year": "2007",
+  "category": "Environment",
+  "title": "IPCC Report Confirms Human Impact",
+  "title_zh": "IPCC报告确认人类影响",
+  "source": "Nature Climate Change",
+  "chunks": [
+    {
+      "text": "The release of the Fourth Assessment Report by the Intergovernmental Panel on Climate Change (IPCC) in 2007 was a landmark event. The report stated unequivocally that the warming of the climate system was unequivocal and that human activity was the primary driver. This scientific consensus provided a stark warning about the consequences of unchecked greenhouse gas emissions.",
+      "translation": "政府间气候变化专门委员会（IPCC）于2007年发布的第四次评估报告是一个里程碑事件。报告明确指出，气候系统的变暖是毋庸置疑的，而且人类活动是主要驱动因素。这一科学共识对不受控制的温室气体排放的后果提出了严厉警告。",
+      "vocab": [
+        {
+          "word": "unequivocally",
+          "phonetic": "/ˌʌnɪˈkwɪvəkəli/",
+          "pos": "adv.",
+          "definition": "In a way that leaves no doubt. 明确地，毫不含糊地。",
+          "audio": "data/audio/vocab/unequivocally.mp3"
+        },
+        {
+          "word": "consensus",
+          "phonetic": "/kənˈsensəs/",
+          "pos": "n.",
+          "definition": "A general agreement. 共识，一致意见。",
+          "audio": "data/audio/vocab/consensus.mp3"
+        },
+        {
+          "word": "unchecked",
+          "phonetic": "/ʌnˈtʃekt/",
+          "pos": "adj.",
+          "definition": "Not controlled or restrained. 不受控制的。",
+          "audio": "data/audio/vocab/unchecked.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The findings detailed shrinking glaciers, rising sea levels, and more frequent extreme weather events. The report emphasized that even if emissions were stabilized, some degree of warming would continue for centuries. It served as a wake-up call for policymakers, urging immediate and coordinated international action to mitigate the effects of global warming.",
+      "translation": "调查结果详细描述了冰川萎缩、海平面上升和更频繁的极端天气事件。报告强调，即使排放量稳定下来，一定程度的变暖仍将持续数个世纪。它为决策者敲响了警钟，敦促立即采取协调一致的国际行动来减轻全球变暖的影响。",
+      "vocab": [
+        {
+          "word": "stabilized",
+          "phonetic": "/ˈsteɪbəlaɪzd/",
+          "pos": "v.",
+          "definition": "Make or become unlikely to change, fail, or decline. 使稳定。",
+          "audio": "data/audio/vocab/stabilized.mp3"
+        },
+        {
+          "word": "coordinated",
+          "phonetic": "/kəʊˈɔːdɪneɪtɪd/",
+          "pos": "adj.",
+          "definition": "Acting together in a smooth, concerted way. 协调的，协同的。",
+          "audio": "data/audio/vocab/coordinated.mp3"
+        },
+        {
+          "word": "mitigate",
+          "phonetic": "/ˈmɪtɪgeɪt/",
+          "pos": "v.",
+          "definition": "Make less severe, serious, or painful. 减轻，缓解。",
+          "audio": "data/audio/vocab/mitigate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Public awareness of climate change reached new heights following the report's publication. The rigorous scientific evidence made it increasingly difficult for skeptics to deny the reality of the crisis. This shifted the global discourse from debating the existence of the problem to discussing viable solutions and adaptation strategies.",
+      "translation": "报告发表后，公众对气候变化的认识达到了新的高度。严谨的科学证据使得怀疑论者越来越难以否认危机的现实。这将全球话语从争论问题的存在转向讨论可行的解决方案和适应策略。",
+      "vocab": [
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪgərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough, exhaustive, or accurate. 严谨的，严格的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        },
+        {
+          "word": "skeptics",
+          "phonetic": "/ˈskeptɪks/",
+          "pos": "n.",
+          "definition": "A person inclined to question or doubt all accepted opinions. 怀疑论者。",
+          "audio": "data/audio/vocab/skeptics.mp3"
+        },
+        {
+          "word": "discourse",
+          "phonetic": "/ˈdɪskɔːs/",
+          "pos": "n.",
+          "definition": "Written or spoken communication or debate. 话语，论述。",
+          "audio": "data/audio/vocab/discourse.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2007_env_04_full.mp3"
+}

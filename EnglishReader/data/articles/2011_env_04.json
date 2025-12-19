@@ -1,0 +1,95 @@
+{
+  "id": "2011_env_04",
+  "year": "2011",
+  "category": "Environment",
+  "title": "The Fukushima Nuclear Crisis and Its Legacy",
+  "title_zh": "福岛核危机及其遗产",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "In March 2011, a devastating earthquake and tsunami struck Japan, triggering a severe nuclear crisis at the Fukushima Daiichi power plant. The failure of cooling systems led to multiple meltdowns and the release of radioactive materials into the environment. This catastrophe displaced thousands of residents and sparked an immediate global debate about the inherent risks of nuclear energy.",
+      "translation": "2011年3月，一场毁灭性的地震和海啸袭击了日本，引发了福岛第一核电站严重的核危机。冷却系统的失效导致了多次堆芯熔毁，并将放射性物质释放到环境中。这场灾难迫使数千名居民流离失所，并立即引发了全球关于核能固有风险的辩论。",
+      "vocab": [
+        {
+          "word": "devastating",
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Highly destructive or damaging. 毁灭性的。",
+          "audio": "data/audio/vocab/devastating.mp3"
+        },
+        {
+          "word": "radioactive",
+          "phonetic": "/ˌreɪdiəʊˈæktɪv/",
+          "pos": "adj.",
+          "definition": "Emitting ionizing radiation or particles. 放射性的。",
+          "audio": "data/audio/vocab/radioactive.mp3"
+        },
+        {
+          "word": "inherent",
+          "phonetic": "/ɪnˈhɪərənt/",
+          "pos": "adj.",
+          "definition": "Existing in something as a permanent or essential attribute. 固有的。",
+          "audio": "data/audio/vocab/inherent.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_env_04_chunk_0.mp3"
+    },
+    {
+      "text": "The international response was swift, as governments across Europe and Asia re-examined their energy security policies. Germany, in a historic move, announced plans to phase out all nuclear power plants by 2022, prioritizing investments in renewable sources like wind and solar. This shift underscored the vulnerability of centralized power systems to extreme natural events and emphasized the need for diversified energy portfolios.",
+      "translation": "国际社会的反应非常迅速，欧洲和亚洲各地的政府都重新审查了他们的能源安全政策。德国采取了一项具有历史意义的举措，宣布计划到2022年关闭所有核电站，优先投资风能和太阳能等可再生能源。这一转变突显了中心化电力系统在极端自然事件面前的脆弱性，并强调了能源组合多样化的必要性。",
+      "vocab": [
+        {
+          "word": "vulnerability",
+          "phonetic": "/ˌvʌlnərəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being easily hurt or attacked. 脆弱性。",
+          "audio": "data/audio/vocab/vulnerability.mp3"
+        },
+        {
+          "word": "diversified",
+          "phonetic": "/daɪˈvɜːsɪfaɪd/",
+          "pos": "adj.",
+          "definition": "Enlarged or varied. 多样化的。",
+          "audio": "data/audio/vocab/diversified.mp3"
+        },
+        {
+          "word": "portfolios",
+          "phonetic": "/ˌpɔːtˈfəʊliəʊz/",
+          "pos": "n.",
+          "definition": "A range of investments held by a person or organization. 组合。",
+          "audio": "data/audio/vocab/portfolios.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_env_04_chunk_1.mp3"
+    },
+    {
+      "text": "Long-term environmental monitoring in the region revealed the complex challenges of decontamination and waste management. While Japan implemented rigorous safety standards for its remaining reactors, public trust in nuclear technology remained significantly compromised. The legacy of Fukushima continues to inform global discussions on balancing carbon-free energy needs with ecological safety.",
+      "translation": "该地区的长期环境监测揭示了净化和废物管理的复杂挑战。虽然日本对其剩余的反应堆实施了严格的安全标准，但公众对核技术的信任仍受到严重损害。福岛的遗产继续为全球关于平衡无碳能源需求与生态安全的讨论提供参考。",
+      "vocab": [
+        {
+          "word": "decontamination",
+          "phonetic": "/ˌdiːkənˌtæmɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The removal of dangerous substances. 净化，去污。",
+          "audio": "data/audio/vocab/decontamination.mp3"
+        },
+        {
+          "word": "compromised",
+          "phonetic": "/ˈkɒmprəmaɪzd/",
+          "pos": "v.",
+          "definition": "Weakened or damaged. 受损，妥协。",
+          "audio": "data/audio/vocab/compromised.mp3"
+        },
+        {
+          "word": "ecological",
+          "phonetic": "/ˌiːkəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to the relation of living organisms to one another and to their physical surroundings. 生态的。",
+          "audio": "data/audio/vocab/ecological.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_env_04_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_env_04_full.mp3"
+}

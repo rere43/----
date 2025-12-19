@@ -1,0 +1,92 @@
+{
+  "id": "2009_env_04",
+  "year": "2009",
+  "category": "Environment",
+  "title": "Copenhagen Summit Disappoints",
+  "title_zh": "哥本哈根峰会令人失望",
+  "source": "BBC News",
+  "chunks": [
+    {
+      "text": "The 2009 United Nations Climate Change Conference in Copenhagen (COP15) was anticipated to be a turning point in global climate negotiations. Leaders from virtually every nation gathered with the goal of securing a binding agreement to reduce greenhouse gas emissions. However, deep divisions between developed and developing nations hampered progress.",
+      "translation": "2009年在哥本哈根举行的联合国气候变化大会（COP15）原本预计将成为全球气候谈判的转折点。几乎所有国家的领导人齐聚一堂，目标是达成一项具有约束力的减少温室气体排放的协议。然而，发达国家和发展中国家之间的深刻分歧阻碍了进展。",
+      "vocab": [
+        {
+          "word": "anticipated",
+          "phonetic": "/ænˈtɪsɪpeɪtɪd/",
+          "pos": "v.",
+          "definition": "Regard as probable; expect or predict. 预期，期望。",
+          "audio": "data/audio/vocab/anticipated.mp3"
+        },
+        {
+          "word": "binding",
+          "phonetic": "/ˈbaɪndɪŋ/",
+          "pos": "adj.",
+          "definition": "(of an agreement or promise) involving an obligation that cannot be broken. 有约束力的。",
+          "audio": "data/audio/vocab/binding.mp3"
+        },
+        {
+          "word": "hampered",
+          "phonetic": "/ˈhæmpərd/",
+          "pos": "v.",
+          "definition": "Hinder or impede the movement or progress of. 阻碍，妨碍。",
+          "audio": "data/audio/vocab/hampered.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The summit concluded with the 'Copenhagen Accord,' a non-binding political declaration that recognized the need to limit global temperature rise to 2 degrees Celsius but lacked specific enforcement mechanisms. Environmental groups criticized the outcome as weak and insufficient to avert climate catastrophe. The failure to reach a comprehensive treaty highlighted the complexities of international diplomacy.",
+      "translation": "峰会以“哥本哈根协议”结束，这是一项不具约束力的政治宣言，承认有必要将全球气温上升限制在2摄氏度以内，但缺乏具体的执行机制。环保组织批评结果软弱无力，不足以避免气候灾难。未能达成全面条约突显了国际外交的复杂性。",
+      "vocab": [
+        {
+          "word": "enforcement",
+          "phonetic": "/ɪnˈfɔːsmənt/",
+          "pos": "n.",
+          "definition": "The act of compelling observance of or compliance with a law, rule, or obligation. 执行，实施。",
+          "audio": "data/audio/vocab/enforcement.mp3"
+        },
+        {
+          "word": "catastrophe",
+          "phonetic": "/kəˈtæstrəfi/",
+          "pos": "n.",
+          "definition": "An event causing great and often sudden damage or suffering; a disaster. 灾难，大祸。",
+          "audio": "data/audio/vocab/catastrophe.mp3"
+        },
+        {
+          "word": "diplomacy",
+          "phonetic": "/dɪˈpləʊməsi/",
+          "pos": "n.",
+          "definition": "The profession, activity, or skill of managing international relations. 外交。",
+          "audio": "data/audio/vocab/diplomacy.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite the disappointment, the conference did succeed in raising the profile of climate change on the global political agenda. It set the stage for future negotiations and underscored the necessity of financial support for developing countries to adapt to climate impacts. The lessons learned in Copenhagen would eventually inform the structure of the Paris Agreement years later.",
+      "translation": "尽管令人失望，但这次会议确实成功地提高了气候变化在全球政治议程中的地位。它为未来的谈判奠定了基础，并强调了为发展中国家适应气候影响提供财政支持的必要性。在哥本哈根吸取的教训最终将为多年后的《巴黎协定》的结构提供参考。",
+      "vocab": [
+        {
+          "word": "profile",
+          "phonetic": "/ˈprəʊfaɪl/",
+          "pos": "n.",
+          "definition": "The extent to which something attracts attention or is noticed. 关注度，形象。",
+          "audio": "data/audio/vocab/profile.mp3"
+        },
+        {
+          "word": "agenda",
+          "phonetic": "/əˈdʒendə/",
+          "pos": "n.",
+          "definition": "A list of items to be discussed at a formal meeting. 议程。",
+          "audio": "data/audio/vocab/agenda.mp3"
+        },
+        {
+          "word": "necessity",
+          "phonetic": "/nəˈsesəti/",
+          "pos": "n.",
+          "definition": "The fact of being required or indispensable. 必要性。",
+          "audio": "data/audio/vocab/necessity.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_env_04_full.mp3"
+}

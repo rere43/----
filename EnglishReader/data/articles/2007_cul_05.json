@@ -1,0 +1,92 @@
+{
+  "id": "2007_cul_05",
+  "year": "2007",
+  "category": "Culture",
+  "title": "Social Media Goes Mainstream",
+  "title_zh": "社交媒体走向主流",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "By 2007, social media platforms had transitioned from niche networks for college students to global phenomena. Facebook opened its registration to the general public, sparking a massive influx of users from all demographics. This expansion redefined how people maintained relationships, allowing for constant connectivity regardless of physical distance.",
+      "translation": "到2007年，社交媒体平台已从大学生的利基网络转变为全球现象。Facebook向公众开放注册，引发了来自各个阶层的大量用户涌入。这种扩张重新定义了人们维持关系的方式，允许无论物理距离如何都能保持持续的连接。",
+      "vocab": [
+        {
+          "word": "niche",
+          "phonetic": "/niːʃ/",
+          "pos": "adj.",
+          "definition": "Denoting or relating to products, services, or interests that appeal to a small, specialized section of the population. 利基的，小众的。",
+          "audio": "data/audio/vocab/niche.mp3"
+        },
+        {
+          "word": "influx",
+          "phonetic": "/ˈɪnflʌks/",
+          "pos": "n.",
+          "definition": "An arrival or entry of large numbers of people or things. 涌入，汇集。",
+          "audio": "data/audio/vocab/influx.mp3"
+        },
+        {
+          "word": "demographics",
+          "phonetic": "/ˌdeməˈgræfɪks/",
+          "pos": "n.",
+          "definition": "Statistical data relating to the population and particular groups within it. 人口统计数据，人群。",
+          "audio": "data/audio/vocab/demographics.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The rise of these platforms also introduced new forms of cultural expression and communication. Users began to curate their digital identities, sharing photos, status updates, and personal thoughts with a wide audience. This era marked the beginning of the 'share culture,' where privacy norms began to shift in favor of visibility and social validation.",
+      "translation": "这些平台的兴起也引入了文化表达和交流的新形式。用户开始策划他们的数字身份，与广大受众分享照片、状态更新和个人想法。这一时代标志着“分享文化”的开始，隐私规范开始向可见性和社会认可转变。",
+      "vocab": [
+        {
+          "word": "curate",
+          "phonetic": "/kjʊˈreɪt/",
+          "pos": "v.",
+          "definition": "Select, organize, and look after the items in (a collection or exhibition). 策划，组织。",
+          "audio": "data/audio/vocab/curate.mp3"
+        },
+        {
+          "word": "identities",
+          "phonetic": "/aɪˈdentətiz/",
+          "pos": "n.",
+          "definition": "The fact of being who or what a person or thing is. 身份。",
+          "audio": "data/audio/vocab/identities.mp3"
+        },
+        {
+          "word": "validation",
+          "phonetic": "/ˌvælɪˈdeɪʃn/",
+          "pos": "n.",
+          "definition": "Recognition or affirmation that a person or their feelings or opinions are valid or worthwhile. 认可，确认。",
+          "audio": "data/audio/vocab/validation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Simultaneously, the concept of the viral video gained prominence, demonstrating the power of peer-to-peer sharing. Information and trends could now spread rapidly across the globe, bypassing traditional media gatekeepers. This democratization of content creation empowered individuals but also raised concerns about the spread of misinformation.",
+      "translation": "同时，病毒式传播视频的概念日益突出，展示了点对点分享的力量。信息和趋势现在可以迅速在全球传播，绕过传统的媒体把关人。这种内容创作的民主化赋予了个人权力，但也引发了对虚假信息传播的担忧。",
+      "vocab": [
+        {
+          "word": "prominence",
+          "phonetic": "/ˈprɒmɪnəns/",
+          "pos": "n.",
+          "definition": "The state of being important or famous. 突出，显著。",
+          "audio": "data/audio/vocab/prominence.mp3"
+        },
+        {
+          "word": "gatekeepers",
+          "phonetic": "/ˈgeɪtkiːpərz/",
+          "pos": "n.",
+          "definition": "A person or thing that controls access to something. 把关人，看门人。",
+          "audio": "data/audio/vocab/gatekeepers.mp3"
+        },
+        {
+          "word": "misinformation",
+          "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+          "pos": "n.",
+          "definition": "False or inaccurate information, especially that which is deliberately intended to deceive. 虚假信息，误报。",
+          "audio": "data/audio/vocab/misinformation.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2007_cul_05_full.mp3"
+}

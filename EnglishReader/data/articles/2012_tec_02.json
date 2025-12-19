@@ -1,0 +1,95 @@
+{
+  "id": "2012_tec_02",
+  "year": "2012",
+  "category": "Technology",
+  "title": "A Technological Marvel Lands on Mars",
+  "title_zh": "登陆火星的技术奇迹",
+  "source": "NASA",
+  "chunks": [
+    {
+      "text": "In August 2012, NASA's Curiosity rover successfully completed an ambitious mission to land on Mars, specifically targeting the Gale Crater. The landing involved a complex and high-risk maneuver known as the 'sky crane,' which utilized a descent stage to lower the rover gently onto the surface. This historic feat marked a significant milestone in space exploration and showcased unprecedented engineering precision.",
+      "translation": "2012年8月，NASA的“好奇号”火星车成功完成了一项雄心勃勃的登陆火星任务，目标直指盖尔撞击坑。这次登陆涉及一个复杂且高风险的动作，被称为“天空起重机”，它利用下降段将火星车平稳地降落到表面。这一历史性壮举标志着空间探索的一个重大里程碑，并展示了前所未有的工程精度。",
+      "vocab": [
+        {
+          "word": "ambitious",
+          "phonetic": "/æmˈbɪʃəs/",
+          "pos": "adj.",
+          "definition": "Having or showing a strong desire and determination to succeed. 雄心勃勃的。",
+          "audio": "data/audio/vocab/ambitious.mp3"
+        },
+        {
+          "word": "precision",
+          "phonetic": "/prɪˈsɪʒn/",
+          "pos": "n.",
+          "definition": "The quality, condition, or fact of being exact and accurate. 精确。",
+          "audio": "data/audio/vocab/precision.mp3"
+        },
+        {
+          "word": "feat",
+          "phonetic": "/fiːt/",
+          "pos": "n.",
+          "definition": "An achievement that requires great courage, skill, or strength. 壮举。",
+          "audio": "data/audio/vocab/feat.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Curiosity was equipped with a sophisticated suite of scientific instruments designed to investigate the Martian climate and geology. Its primary objective was to determine if Mars had ever hosted environments favorable for microbial life. By analyzing soil samples and rock formations, the rover provided valuable data that challenged previous assumptions about the planet's atmospheric history.",
+      "translation": "“好奇号”配备了一套精密的科学仪器，旨在调查火星的气候和地质。其主要目标是确定火星是否曾经拥有适合微生物生存的环境。通过分析土壤样本和岩层，这台火星车提供了宝贵的数据，挑战了先前关于这颗行星大气历史的假设。",
+      "vocab": [
+        {
+          "word": "sophisticated",
+          "phonetic": "/səˈfɪstɪkeɪtɪd/",
+          "pos": "adj.",
+          "definition": "Developed to a high degree of complexity. 精密的，复杂的。",
+          "audio": "data/audio/vocab/sophisticated.mp3"
+        },
+        {
+          "word": "geology",
+          "phonetic": "/dʒiˈɒlədʒi/",
+          "pos": "n.",
+          "definition": "The science that deals with the earth's physical structure and substance. 地质学。",
+          "audio": "data/audio/vocab/geology.mp3"
+        },
+        {
+          "word": "assumptions",
+          "phonetic": "/əˈsʌmpʃnz/",
+          "pos": "n.",
+          "definition": "Things that are accepted as true or as certain to happen, without proof. 假设。",
+          "audio": "data/audio/vocab/assumptions.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "The success of the mission relied on robust telecommunications and autonomous navigation systems, as the distance between Earth and Mars precluded real-time control. This achievement demonstrated the maturity of robotic technology and paved the way for future manned missions to the Red Planet. Curiosity's ongoing discoveries continue to inspire a new generation of scientists and engineers worldwide.",
+      "translation": "任务的成功依赖于强大的电信和自主导航系统，因为地球和火星之间的距离排除了实时控制的可能性。这一成就展示了机器人技术的成熟，并为未来载人登陆这颗红色星球的任务铺平了道路。“好奇号”持续的发现继续激励着全球新一代的科学家和工程师。",
+      "vocab": [
+        {
+          "word": "precluded",
+          "phonetic": "/prɪˈkluːdɪd/",
+          "pos": "v.",
+          "definition": "Prevented from happening; made impossible. 排除，妨碍。",
+          "audio": "data/audio/vocab/precluded.mp3"
+        },
+        {
+          "word": "maturity",
+          "phonetic": "/məˈtʃʊərəti/",
+          "pos": "n.",
+          "definition": "The state, fact, or period of being mature. 成熟。",
+          "audio": "data/audio/vocab/maturity.mp3"
+        },
+        {
+          "word": "manned",
+          "phonetic": "/mænd/",
+          "pos": "adj.",
+          "definition": "(of a vehicle) operated by a human. 载人的。",
+          "audio": "data/audio/vocab/manned.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_tec_02_full.mp3"
+}

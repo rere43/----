@@ -1,0 +1,92 @@
+{
+  "id": "2003_env_04",
+  "year": "2003",
+  "category": "Environment",
+  "title": "European Heatwave Reveals Climate Vulnerabilities",
+  "title_zh": "欧洲热浪揭示气候脆弱性",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "An unprecedented heatwave struck Europe during the summer of 2003, causing widespread devastation and tens of thousands of excess deaths. Temperature records shattered across the continent as thermometers exceeded forty degrees Celsius in regions unaccustomed to such extremes. The agricultural sector suffered catastrophic losses from drought and crop failures.",
+      "translation": "2003年夏天，一场史无前例的热浪袭击了欧洲，造成了广泛的破坏和数万人的超额死亡。随着温度计在不习惯此类极端天气的地区超过四十摄氏度，整个大陆的气温记录被打破。农业部门因干旱和作物歉收而遭受了灾难性损失。",
+      "vocab": [
+        {
+          "word": "devastation",
+          "phonetic": "/ˌdevəˈsteɪʃn/",
+          "pos": "n.",
+          "definition": "Great destruction or damage. 毁坏；破坏。",
+          "audio": "data/audio/vocab/devastation.mp3"
+        },
+        {
+          "word": "shatter",
+          "phonetic": "/ˈʃætər/",
+          "pos": "v.",
+          "definition": "To break suddenly into pieces. 打破；粉碎。",
+          "audio": "data/audio/vocab/shatter.mp3"
+        },
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Involving great damage or suffering. 灾难性的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Health systems proved woefully unprepared for the crisis, particularly regarding vulnerable elderly populations. Mortality surged in urban areas where heat accumulated in concrete structures lacking adequate ventilation or air conditioning. Governments faced criticism for inadequate emergency response and failure to implement effective warning systems.",
+      "translation": "事实证明，卫生系统对这场危机严重准备不足，尤其是在脆弱的老年人群方面。在缺乏足够通风或空调的混凝土建筑中积聚热量的城市地区，死亡率激增。各国政府因应急响应不力和未能实施有效的预警系统而受到批评。",
+      "vocab": [
+        {
+          "word": "woefully",
+          "phonetic": "/ˈwəʊfəli/",
+          "pos": "adv.",
+          "definition": "In a manner showing inadequacy. 可悲地；严重地。",
+          "audio": "data/audio/vocab/woefully.mp3"
+        },
+        {
+          "word": "mortality",
+          "phonetic": "/mɔːˈtæləti/",
+          "pos": "n.",
+          "definition": "The state of being subject to death; death rate. 死亡率；必死性。",
+          "audio": "data/audio/vocab/mortality.mp3"
+        },
+        {
+          "word": "ventilation",
+          "phonetic": "/ˌventɪˈleɪʃn/",
+          "pos": "n.",
+          "definition": "The provision of fresh air. 通风；空气流通。",
+          "audio": "data/audio/vocab/ventilation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Climate scientists attributed the extreme event to anthropogenic global warming, warning that such occurrences would become more frequent and severe. The disaster galvanized public attention toward climate adaptation measures alongside emissions reduction efforts. Urban planners subsequently prioritized heat mitigation strategies including green spaces and reflective building materials.",
+      "translation": "气候科学家将这一极端事件归因于人为的全球变暖，警告说此类事件将变得更加频繁和严重。这场灾难使公众关注气候适应措施以及减排努力。城市规划者随后优先考虑热缓解策略，包括绿地和反光建筑材料。",
+      "vocab": [
+        {
+          "word": "anthropogenic",
+          "phonetic": "/ˌænθrəpəˈdʒenɪk/",
+          "pos": "adj.",
+          "definition": "Caused by human activity. 人为的；人类活动引起的。",
+          "audio": "data/audio/vocab/anthropogenic.mp3"
+        },
+        {
+          "word": "galvanize",
+          "phonetic": "/ˈɡælvənaɪz/",
+          "pos": "v.",
+          "definition": "To shock into action. 激励；刺激。",
+          "audio": "data/audio/vocab/galvanize.mp3"
+        },
+        {
+          "word": "mitigation",
+          "phonetic": "/ˌmɪtɪˈɡeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of reducing severity. 缓解；减轻。",
+          "audio": "data/audio/vocab/mitigation.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_env_04_full.mp3"
+}

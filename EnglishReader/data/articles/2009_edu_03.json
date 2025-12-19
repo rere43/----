@@ -1,0 +1,92 @@
+{
+  "id": "2009_edu_03",
+  "year": "2009",
+  "category": "Education",
+  "title": "STEM Education Takes Center Stage",
+  "title_zh": "STEM教育占据中心舞台",
+  "source": "Scientific American",
+  "chunks": [
+    {
+      "text": "In 2009, there was a renewed global emphasis on Science, Technology, Engineering, and Mathematics (STEM) education. Governments and educators recognized that proficiency in these fields was essential for future economic competitiveness. Policies were implemented to increase funding for STEM programs and to encourage more students to pursue careers in these disciplines.",
+      "translation": "2009年，全球重新强调科学、技术、工程和数学（STEM）教育。政府和教育工作者认识到，这些领域的熟练程度对于未来的经济竞争力至关重要。实施了增加STEM项目资金和鼓励更多学生从事这些学科职业的政策。",
+      "vocab": [
+        {
+          "word": "proficiency",
+          "phonetic": "/prəˈfɪʃnsi/",
+          "pos": "n.",
+          "definition": "A high degree of competence or skill; expertise. 熟练，精通。",
+          "audio": "data/audio/vocab/proficiency.mp3"
+        },
+        {
+          "word": "competitiveness",
+          "phonetic": "/kəmˈpetətɪvnəs/",
+          "pos": "n.",
+          "definition": "Possession of a strong desire to be more successful than others. 竞争力。",
+          "audio": "data/audio/vocab/competitiveness.mp3"
+        },
+        {
+          "word": "disciplines",
+          "phonetic": "/ˈdɪsəplɪnz/",
+          "pos": "n.",
+          "definition": "A branch of knowledge, typically one studied in higher education. 学科。",
+          "audio": "data/audio/vocab/disciplines.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The initiative aimed to address the growing skills gap in the workforce, particularly in high-tech industries. Schools began to integrate hands-on learning experiences, such as robotics clubs and coding workshops, into their curricula. Special attention was given to underrepresented groups, including women and minorities, to foster diversity in STEM fields.",
+      "translation": "该倡议旨在解决劳动力中日益增长的技能差距，特别是在高科技行业。学校开始将动手学习体验，如机器人俱乐部和编程研讨会，融入课程中。特别关注包括女性和少数族裔在内的代表性不足群体，以促进STEM领域的多样性。",
+      "vocab": [
+        {
+          "word": "integrate",
+          "phonetic": "/ˈɪntɪgreɪt/",
+          "pos": "v.",
+          "definition": "Combine (one thing) with another so that they become a whole. 整合，结合。",
+          "audio": "data/audio/vocab/integrate.mp3"
+        },
+        {
+          "word": "curricula",
+          "phonetic": "/kəˈrɪkjʊlə/",
+          "pos": "n.",
+          "definition": "Plural form of curriculum. 课程（复数）。",
+          "audio": "data/audio/vocab/curricula.mp3"
+        },
+        {
+          "word": "underrepresented",
+          "phonetic": "/ˌʌndəˌreprɪˈzentɪd/",
+          "pos": "adj.",
+          "definition": "Provided with insufficient or inadequate representation. 代表性不足的。",
+          "audio": "data/audio/vocab/underrepresented.mp3"
+        }
+      ]
+    },
+    {
+      "text": "This focus on STEM was not without its critics, who warned against the marginalization of the arts and humanities. However, proponents argued that a strong foundation in science and math was compatible with a well-rounded education. The push for STEM literacy became a key component of national development strategies worldwide.",
+      "translation": "对STEM的关注并非没有批评者，他们警告不要边缘化艺术和人文学科。然而，支持者认为，科学和数学的坚实基础与全面发展的教育是相容的。推动STEM素养成为全球国家发展战略的关键组成部分。",
+      "vocab": [
+        {
+          "word": "marginalization",
+          "phonetic": "/ˌmɑːdʒɪnəlaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "Treatment of a person, group, or concept as insignificant or peripheral. 边缘化。",
+          "audio": "data/audio/vocab/marginalization.mp3"
+        },
+        {
+          "word": "compatible",
+          "phonetic": "/kəmˈpætəbl/",
+          "pos": "adj.",
+          "definition": "(of two things) able to exist or occur together without conflict. 兼容的，相容的。",
+          "audio": "data/audio/vocab/compatible.mp3"
+        },
+        {
+          "word": "literacy",
+          "phonetic": "/ˈlɪtərəsi/",
+          "pos": "n.",
+          "definition": "Competence or knowledge in a specified area. 素养，读写能力。",
+          "audio": "data/audio/vocab/literacy.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_edu_03_full.mp3"
+}

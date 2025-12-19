@@ -1,0 +1,95 @@
+{
+  "id": "2011_cul_05",
+  "year": "2011",
+  "category": "Culture",
+  "title": "Digital Connectivity and Social Movements",
+  "title_zh": "数字连接与社会运动",
+  "source": "The Guardian",
+  "chunks": [
+    {
+      "text": "In 2011, the world witnessed the unprecedented power of social media in mobilizing large-scale political protests, collectively known as the Arab Spring. Platforms like Twitter and Facebook provided dissidents with tools to organize demonstrations and bypass state-controlled media. This era demonstrated how digital connectivity could rapidly amplify local grievances into a global conversation about democracy and human rights.",
+      "translation": "2011年，世界见证了社交媒体在动员大规模政治抗议活动中前所未有的力量，这些活动被统称为“阿拉伯之春”。Twitter和Facebook等平台为持不同政见者提供了组织示威和绕过国家控制媒体的工具。这一时代展示了数字连接如何迅速将地方性的不满放大为一场关于民主和人权的全球对话。",
+      "vocab": [
+        {
+          "word": "mobilizing",
+          "phonetic": "/ˈməʊbəlaɪzɪŋ/",
+          "pos": "v.",
+          "definition": "Preparing and organizing resources for action. 动员。",
+          "audio": "data/audio/vocab/mobilizing.mp3"
+        },
+        {
+          "word": "dissidents",
+          "phonetic": "/ˈdɪsɪdənts/",
+          "pos": "n.",
+          "definition": "People who oppose official policy. 持不同政见者。",
+          "audio": "data/audio/vocab/dissidents.mp3"
+        },
+        {
+          "word": "grievances",
+          "phonetic": "/ˈgriːvənsɪz/",
+          "pos": "n.",
+          "definition": "Real or imagined wrongs or other causes for complaint or protest. 委屈，不满。",
+          "audio": "data/audio/vocab/grievances.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_cul_05_chunk_0.mp3"
+    },
+    {
+      "text": "The rapid dissemination of real-time videos and images created a sense of shared experience among citizens across different nations. It fostered international solidarity and put immense pressure on authoritarian regimes to address public demands. However, the lack of centralized leadership in these digital-led movements often led to political instability and uncertain transitions in the aftermath of the protests.",
+      "translation": "实时视频和图像的快速传播，在不同国家的公民之间创造了一种共同体验感。它促进了国际团结，并给专制政权施加了巨大压力，要求其应对公众诉求。然而，在这些由数字驱动的运动中，缺乏中心化的领导往往导致抗议之后政治不稳定和转型的各种不确定性。",
+      "vocab": [
+        {
+          "word": "dissemination",
+          "phonetic": "/dɪˌsemɪˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The act of spreading something widely. 传播。",
+          "audio": "data/audio/vocab/dissemination.mp3"
+        },
+        {
+          "word": "solidarity",
+          "phonetic": "/ˌsɒlɪˈdærəti/",
+          "pos": "n.",
+          "definition": "Unity or agreement of feeling or action. 团结。",
+          "audio": "data/audio/vocab/solidarity.mp3"
+        },
+        {
+          "word": "aftermath",
+          "phonetic": "/ˈɑːftəmæθ/",
+          "pos": "n.",
+          "definition": "The consequences or aftereffects of a significant unpleasant event. 后果，余波。",
+          "audio": "data/audio/vocab/aftermath.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_cul_05_chunk_1.mp3"
+    },
+    {
+      "text": "Beyond politics, 2011 marked a shift in how culture is consumed and shared globally. Peer-to-peer sharing and viral content challenged traditional media gatekeepers, empowering individuals to become creators and curators of their own narratives. This transition highlighted both the liberating potential of the internet and the growing challenge of verifying information in an era of rapid digital noise.",
+      "translation": "除了政治之外，2011年还标志着全球文化消费和分享方式的转变。点对点分享和病毒式内容挑战了传统的媒体把关人，赋予了个人成为自己叙事创造者和策划者的权力。这一转变既突显了互联网的解放潜力，也突显了在这个快速数字噪音时代验证信息的日益增长的挑战。",
+      "vocab": [
+        {
+          "word": "gatekeepers",
+          "phonetic": "/ˈgeɪtkiːpərz/",
+          "pos": "n.",
+          "definition": "People who control access to something. 把关人。",
+          "audio": "data/audio/vocab/gatekeepers.mp3"
+        },
+        {
+          "word": "narratives",
+          "phonetic": "/ˈnærətɪvz/",
+          "pos": "n.",
+          "definition": "Spoken or written accounts of connected events; stories. 叙事。",
+          "audio": "data/audio/vocab/narratives.mp3"
+        },
+        {
+          "word": "liberating",
+          "phonetic": "/ˈlɪbəreɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Releasing someone from a state or situation that limits freedom. 解放的。",
+          "audio": "data/audio/vocab/liberating.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_cul_05_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_cul_05_full.mp3"
+}

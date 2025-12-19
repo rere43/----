@@ -1,0 +1,92 @@
+{
+  "id": "2001_eco_01",
+  "year": "2001",
+  "category": "Economy",
+  "title": "The Dot-Com Bubble Bursts",
+  "title_zh": "互联网泡沫破裂",
+  "source": "Financial Times",
+  "chunks": [
+    {
+      "text": "The early months of 2001 witnessed the dramatic collapse of the speculative internet bubble that had inflated throughout the previous decade. Technology stocks plummeted as investors recognized that many web-based enterprises lacked sustainable revenue models. The NASDAQ index lost nearly seventy percent of its peak value within eighteen months.",
+      "translation": "2001年初见证了在过去十年中膨胀起来的投机性互联网泡沫的戏剧性崩溃。随着投资者认识到许多网络企业缺乏可持续的收入模式，科技股大幅下跌。纳斯达克指数在十八个月内损失了近百分之七十的峰值。",
+      "vocab": [
+        {
+          "word": "speculative",
+          "phonetic": "/ˈspekjələtɪv/",
+          "pos": "adj.",
+          "definition": "Involving financial risk based on chance. 投机性的；推测的。",
+          "audio": "data/audio/vocab/speculative.mp3"
+        },
+        {
+          "word": "inflate",
+          "phonetic": "/ɪnˈfleɪt/",
+          "pos": "v.",
+          "definition": "To increase excessively or artificially. 膨胀；使充气。",
+          "audio": "data/audio/vocab/inflate.mp3"
+        },
+        {
+          "word": "plummet",
+          "phonetic": "/ˈplʌmɪt/",
+          "pos": "v.",
+          "definition": "To fall or drop steeply. 暴跌；骤降。",
+          "audio": "data/audio/vocab/plummet.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Thousands of technology companies declared bankruptcy, leaving countless employees suddenly jobless. Silicon Valley, once celebrated as the epicenter of innovation, confronted mass layoffs and shuttered offices. The psychological impact extended beyond financial losses, shattering confidence in the transformative potential of digital commerce.",
+      "translation": "数以千计的科技公司宣布破产，使无数员工突然失业。曾被誉为创新中心的硅谷面临大规模裁员和关闭的办公室。心理影响超出了经济损失，动摇了人们对数字商务变革潜力的信心。",
+      "vocab": [
+        {
+          "word": "bankruptcy",
+          "phonetic": "/ˈbæŋkrəptsi/",
+          "pos": "n.",
+          "definition": "The state of being unable to pay debts. 破产；倒闭。",
+          "audio": "data/audio/vocab/bankruptcy.mp3"
+        },
+        {
+          "word": "epicenter",
+          "phonetic": "/ˈepɪsentər/",
+          "pos": "n.",
+          "definition": "The central point of something. 中心；震中。",
+          "audio": "data/audio/vocab/epicenter.mp3"
+        },
+        {
+          "word": "shatter",
+          "phonetic": "/ˈʃætər/",
+          "pos": "v.",
+          "definition": "To break suddenly into pieces; to destroy. 粉碎；破灭。",
+          "audio": "data/audio/vocab/shatter.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Economists debated whether regulatory failures had permitted excessive speculation to flourish unchecked. Venture capitalists grew considerably more cautious, demanding rigorous business plans before committing funds. The painful correction ultimately established healthier foundations for the genuine digital economy that would emerge subsequently.",
+      "translation": "经济学家们争论监管失败是否允许过度投机不受约束地蓬勃发展。风险资本家变得相当谨慎，在投入资金之前要求严格的商业计划。这次痛苦的调整最终为随后出现的真正数字经济奠定了更健康的基础。",
+      "vocab": [
+        {
+          "word": "flourish",
+          "phonetic": "/ˈflʌrɪʃ/",
+          "pos": "v.",
+          "definition": "To grow or develop vigorously. 繁荣；茂盛。",
+          "audio": "data/audio/vocab/flourish.mp3"
+        },
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪɡərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough and careful. 严格的；严密的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        },
+        {
+          "word": "subsequently",
+          "phonetic": "/ˈsʌbsɪkwəntli/",
+          "pos": "adv.",
+          "definition": "After a particular thing has happened. 随后；其后。",
+          "audio": "data/audio/vocab/subsequently.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_eco_01_full.mp3"
+}

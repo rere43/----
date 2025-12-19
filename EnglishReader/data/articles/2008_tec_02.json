@@ -1,0 +1,92 @@
+{
+  "id": "2008_tec_02",
+  "year": "2008",
+  "category": "Technology",
+  "title": "The App Store Launches a New Era",
+  "title_zh": "应用商店开启新纪元",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "In July 2008, Apple launched the App Store, a digital distribution platform that would fundamentally change the mobile software industry. Initially opening with just 500 applications, it allowed users to download third-party software directly onto their devices. This innovation created a seamless ecosystem connecting developers with millions of consumers.",
+      "translation": "2008年7月，苹果推出了App Store，这是一个彻底改变移动软件行业的数字分发平台。最初仅有500个应用程序，它允许用户将第三方软件直接下载到他们的设备上。这一创新创造了一个连接开发者与数百万消费者的无缝生态系统。",
+      "vocab": [
+        {
+          "word": "distribution",
+          "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+          "pos": "n.",
+          "definition": "The action of sharing something out among a number of recipients. 分发，分配。",
+          "audio": "data/audio/vocab/distribution.mp3"
+        },
+        {
+          "word": "seamless",
+          "phonetic": "/ˈsiːmləs/",
+          "pos": "adj.",
+          "definition": "Smooth and continuous, with no apparent gaps or spaces between one part and the next. 无缝的，流畅的。",
+          "audio": "data/audio/vocab/seamless.mp3"
+        },
+        {
+          "word": "ecosystem",
+          "phonetic": "/ˈiːkəʊsɪstəm/",
+          "pos": "n.",
+          "definition": "A complex network or interconnected system. 生态系统。",
+          "audio": "data/audio/vocab/ecosystem.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The success of the platform was immediate and unprecedented, sparking a 'gold rush' for mobile app developers. It democratized software creation, enabling small teams and individuals to compete with established software giants. The phrase 'there's an app for that' quickly entered the cultural lexicon, signifying the ubiquity of mobile computing solutions.",
+      "translation": "该平台的成功是立竿见影且史无前例的，引发了移动应用开发者的“淘金热”。它使软件创作民主化，使得小团队和个人能够与老牌软件巨头竞争。“有一个应用可以做那个”这句话迅速进入文化词典，标志着移动计算解决方案的无处不在。",
+      "vocab": [
+        {
+          "word": "unprecedented",
+          "phonetic": "/ʌnˈpresɪdentɪd/",
+          "pos": "adj.",
+          "definition": "Never done or known before. 史无前例的，空前的。",
+          "audio": "data/audio/vocab/unprecedented.mp3"
+        },
+        {
+          "word": "democratized",
+          "phonetic": "/dɪˈmɒkrətaɪzd/",
+          "pos": "v.",
+          "definition": "Make (something) accessible to everyone. 使大众化，使民主化。",
+          "audio": "data/audio/vocab/democratized.mp3"
+        },
+        {
+          "word": "ubiquity",
+          "phonetic": "/juːˈbɪkwəti/",
+          "pos": "n.",
+          "definition": "The fact of appearing everywhere or of being very common. 普遍存在，无处不在。",
+          "audio": "data/audio/vocab/ubiquity.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Concurrently, the first Android device was released, setting the stage for the intense competition that would define the smartphone market. This rivalry accelerated technological advancements and drove down costs, making smart devices accessible to a broader global population. The mobile internet age had truly begun.",
+      "translation": "与此同时，第一款Android设备发布，为将定义智能手机市场的激烈竞争奠定了基础。这场竞争加速了技术进步并降低了成本，使得智能设备能够为更广泛的全球人口所用。移动互联网时代真正开始了。",
+      "vocab": [
+        {
+          "word": "concurrently",
+          "phonetic": "/kənˈkʌrəntli/",
+          "pos": "adv.",
+          "definition": "At the same time; simultaneously. 同时地。",
+          "audio": "data/audio/vocab/concurrently.mp3"
+        },
+        {
+          "word": "rivalry",
+          "phonetic": "/ˈraɪvlri/",
+          "pos": "n.",
+          "definition": "Competition for the same objective or for superiority in the same field. 竞争，对抗。",
+          "audio": "data/audio/vocab/rivalry.mp3"
+        },
+        {
+          "word": "accessible",
+          "phonetic": "/əkˈsesəbl/",
+          "pos": "adj.",
+          "definition": "Able to be reached or entered; friendly and easy to talk to. 易获得的，可使用的。",
+          "audio": "data/audio/vocab/accessible.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_tec_02_full.mp3"
+}

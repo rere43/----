@@ -1,0 +1,95 @@
+{
+  "id": "2013_tec_06",
+  "year": "2013",
+  "category": "Technology",
+  "title": "The Breakthrough of 3D Printing Technology",
+  "title_zh": "3D 打印技术的突破",
+  "source": "MIT Technology Review",
+  "chunks": [
+    {
+      "text": "In 2013, 3D printing technology moved significantly closer to mainstream adoption, transitioning from a niche tool for rapid prototyping to a viable manufacturing solution. Advances in material science allowed for the creation of complex objects using not only plastics but also metals, ceramics, and even bio-materials. This evolution promised to revolutionize supply chains by enabling local, on-demand production of specialized components.",
+      "translation": "2013年，3D打印技术向主流应用迈出了重要一步，从快速原型制作的小众工具转变为可行的制造方案。材料科学的进步允许使用塑料、金属、陶瓷甚至生物材料来创建复杂物体。这一演进有望通过实现专门组件的本地按需生产来彻底改变供应链。",
+      "vocab": [
+        {
+          "word": "prototyping",
+          "phonetic": "/ˈprəʊtətaɪpɪŋ/",
+          "pos": "v.",
+          "definition": "Make a preliminary model of something. 原型制作。",
+          "audio": "data/audio/vocab/prototyping.mp3"
+        },
+        {
+          "word": "viable",
+          "phonetic": "/ˈvaɪəbl/",
+          "pos": "adj.",
+          "definition": "Capable of working successfully; feasible. 可行的。",
+          "audio": "data/audio/vocab/viable.mp3"
+        },
+        {
+          "word": "evolution",
+          "phonetic": "/ˌiːvəˈluːʃn/",
+          "pos": "n.",
+          "definition": "The gradual development of something. 演变，演进。",
+          "audio": "data/audio/vocab/evolution.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "The potential applications in healthcare were particularly remarkable, as researchers successfully printed personalized prosthetics and even biological tissues for medical research. In the aerospace industry, the technology was utilized to create lightweight parts that reduced fuel consumption and enhanced aircraft performance. While the cost of high-end industrial printers remained substantial, the accessibility of affordable desktop models empowered a new community of inventors and entrepreneurs.",
+      "translation": "在医疗保健领域的潜在应用尤为显著，研究人员成功打印了用于医学研究的个性化假体甚至生物组织。在航空航天工业中，该技术被用于创建减轻燃料消耗并增强飞机性能的轻质部件。虽然高端工业打印机的成本仍然很高，但价格合理的桌面型号的普及赋予了新一代发明家和企业家权力。",
+      "vocab": [
+        {
+          "word": "remarkable",
+          "phonetic": "/rɪˈmɑːrkəbl/",
+          "pos": "adj.",
+          "definition": "Worthy of attention; striking. 卓越的，非凡的。",
+          "audio": "data/audio/vocab/remarkable.mp3"
+        },
+        {
+          "word": "prosthetics",
+          "phonetic": "/prɒsˈθetɪks/",
+          "pos": "n.",
+          "definition": "Artificial body parts. 假肢。",
+          "audio": "data/audio/vocab/prosthetics.mp3"
+        },
+        {
+          "word": "entrepreneurs",
+          "phonetic": "/ˌɒntrəprəˈnɜːrz/",
+          "pos": "n.",
+          "definition": "People who organize and operate a business. 企业家。",
+          "audio": "data/audio/vocab/entrepreneurs.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "Despite its rapid progress, 3D printing faced significant hurdles, including intellectual property concerns and the need for standardized quality control measures. Critics also raised questions about the potential for printing unauthorized weapons and the environmental impact of plastic waste. By the end of 2013, the debate had shifted towards establishing legal and ethical frameworks to govern the technology while continuing to foster its immense innovative potential.",
+      "translation": "尽管取得了快速进展，3D打印仍面临重大障碍，包括知识产权问题以及对标准化质量控制措施的需求。批评者还提出了关于打印未经授权武器的可能性以及塑料废物对环境影响的问题。到2013年底，辩论已转向建立法律和伦理框架来管理该技术，同时继续促进其巨大的创新潜力。",
+      "vocab": [
+        {
+          "word": "hurdles",
+          "phonetic": "/ˈhɜːrdlz/",
+          "pos": "n.",
+          "definition": "Problems or difficulties that must be overcome. 障碍，困难。",
+          "audio": "data/audio/vocab/hurdles.mp3"
+        },
+        {
+          "word": "unauthorized",
+          "phonetic": "/ʌnˈɔːθəraɪzd/",
+          "pos": "adj.",
+          "definition": "Not having official permission. 未经授权的。",
+          "audio": "data/audio/vocab/unauthorized.mp3"
+        },
+        {
+          "word": "frameworks",
+          "phonetic": "/ˈfreɪmwɜːrks/",
+          "pos": "n.",
+          "definition": "Supporting structures for a system or concept. 框架。",
+          "audio": "data/audio/vocab/frameworks.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2013_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2013_tec_06_full.mp3"
+}

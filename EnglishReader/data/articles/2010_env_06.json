@@ -1,0 +1,92 @@
+{
+  "id": "2010_env_06",
+  "year": "2010",
+  "category": "Environment",
+  "title": "Global Biodiversity Goals Set",
+  "title_zh": "全球生物多样性目标设定",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "In late 2010, representatives from nearly 200 countries met in Nagoya, Japan, to address the accelerating loss of biodiversity. The conference resulted in the adoption of the Aichi Biodiversity Targets, a strategic plan to protect the world's ecosystems for the coming decade. The agreement acknowledged that biodiversity underpins the functioning of the planet and human well-being.",
+      "translation": "2010年底，来自近200个国家的代表在日本名古屋集会，以应对加速的生物多样性丧失。会议通过了爱知生物多样性目标，这是一项保护未来十年世界生态系统的战略计划。该协议承认，生物多样性是地球运转和人类福祉的基础。",
+      "vocab": [
+        {
+          "word": "accelerating",
+          "phonetic": "/əkˈseləreɪtɪŋ/",
+          "pos": "adj.",
+          "definition": "Increasing in rate, amount, or extent. 加速的，不断增长的。",
+          "audio": "data/audio/vocab/accelerating.mp3"
+        },
+        {
+          "word": "underpins",
+          "phonetic": "/ˌʌndəˈpɪnz/",
+          "pos": "v.",
+          "definition": "Support, justify, or form the basis for. 支撑，构成……的基础。",
+          "audio": "data/audio/vocab/underpins.mp3"
+        },
+        {
+          "word": "well-being",
+          "phonetic": "/ˌwelˈbiːɪŋ/",
+          "pos": "n.",
+          "definition": "The state of being comfortable, healthy, or happy. 福祉，安康。",
+          "audio": "data/audio/vocab/wellbeing.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The targets included halving the rate of habitat loss, expanding protected areas, and preventing the extinction of threatened species. Governments pledged to integrate biodiversity values into national and local development strategies. The summit was seen as a rare moment of international consensus on environmental issues.",
+      "translation": "这些目标包括将栖息地丧失的速度减半、扩大大保护区以及防止受威胁物种灭绝。各国政府承诺将生物多样性价值纳入国家和地方发展战略。这次峰会被视为国际社会在环境问题上达成共识的罕见时刻。",
+      "vocab": [
+        {
+          "word": "halving",
+          "phonetic": "/ˈhɑːvɪŋ/",
+          "pos": "v.",
+          "definition": "Divide into two parts of equal or roughly equal size. 减半，平分。",
+          "audio": "data/audio/vocab/halving.mp3"
+        },
+        {
+          "word": "extinction",
+          "phonetic": "/ɪkˈstɪŋkʃn/",
+          "pos": "n.",
+          "definition": "The state or process of a species, family, or larger group being or becoming extinct. 灭绝，消亡。",
+          "audio": "data/audio/vocab/extinction.mp3"
+        },
+        {
+          "word": "consensus",
+          "phonetic": "/kənˈsensəs/",
+          "pos": "n.",
+          "definition": "A general agreement. 共识，一致意见。",
+          "audio": "data/audio/vocab/consensus.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, achieving these ambitious goals proved difficult. Lack of funding, political will, and enforcement mechanisms hindered progress in many regions. Despite the challenges, the Nagoya Protocol established a legal framework for the fair sharing of genetic resources, marking a significant step forward in international environmental law.",
+      "translation": "然而，实现这些宏伟目标被证明是困难的。缺乏资金、政治意愿和执行机制阻碍了许多地区的进展。尽管面临挑战，《名古屋议定书》建立了公平分享遗传资源的法律框架，标志着国际环境法迈出了重要一步。",
+      "vocab": [
+        {
+          "word": "ambitious",
+          "phonetic": "/æmˈbɪʃəs/",
+          "pos": "adj.",
+          "definition": "Having or showing a strong desire and determination to succeed. 宏大的，雄心勃勃的。",
+          "audio": "data/audio/vocab/ambitious.mp3"
+        },
+        {
+          "word": "hindered",
+          "phonetic": "/ˈhɪndərd/",
+          "pos": "v.",
+          "definition": "Create difficulties for (someone or something), resulting in delay or obstruction. 阻碍，妨碍。",
+          "audio": "data/audio/vocab/hindered.mp3"
+        },
+        {
+          "word": "framework",
+          "phonetic": "/ˈfreɪmwɜːk/",
+          "pos": "n.",
+          "definition": "An essential supporting structure of a building, vehicle, or object. 框架，体系。",
+          "audio": "data/audio/vocab/framework.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_env_06_full.mp3"
+}

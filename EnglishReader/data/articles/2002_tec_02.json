@@ -1,0 +1,92 @@
+{
+  "id": "2002_tec_02",
+  "year": "2002",
+  "category": "Technology",
+  "title": "Camera Phones Transform Mobile Communication",
+  "title_zh": "拍照手机改变移动通信",
+  "source": "Wired",
+  "chunks": [
+    {
+      "text": "The proliferation of camera-equipped mobile phones in 2002 initiated a fundamental shift in how people documented their daily lives. These devices combined telecommunications with photography in a single portable unit, enabling spontaneous image capture anywhere. Industry analysts recognized the convergence of multiple technologies into unified consumer devices as a defining trend.",
+      "translation": "2002年配备摄像头的手机的普及开启了人们记录日常生活方式的根本性转变。这些设备将电信与摄影结合在一个便携式装置中，使人们能够在任何地方自发地拍摄图像。行业分析师认识到，多种技术融合成统一的消费设备是一个决定性趋势。",
+      "vocab": [
+        {
+          "word": "proliferation",
+          "phonetic": "/prəˌlɪfəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "Rapid increase in numbers. 激增；扩散。",
+          "audio": "data/audio/vocab/proliferation.mp3"
+        },
+        {
+          "word": "spontaneous",
+          "phonetic": "/spɒnˈteɪniəs/",
+          "pos": "adj.",
+          "definition": "Occurring without external cause; natural. 自发的；自然的。",
+          "audio": "data/audio/vocab/spontaneous.mp3"
+        },
+        {
+          "word": "convergence",
+          "phonetic": "/kənˈvɜːdʒəns/",
+          "pos": "n.",
+          "definition": "The coming together of different elements. 融合；汇聚。",
+          "audio": "data/audio/vocab/convergence.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Privacy advocates raised concerns about ubiquitous photography capabilities in public spaces. The ability to discreetly capture images created unprecedented surveillance possibilities outside institutional control. Legislators struggled to adapt existing privacy frameworks to address the implications of pervasive personal recording devices.",
+      "translation": "隐私倡导者对公共场所无处不在的摄影功能表示担忧。悄悄拍摄图像的能力在机构控制之外创造了前所未有的监视可能性。立法者努力调整现有的隐私框架，以应对普遍存在的个人录像设备的影响。",
+      "vocab": [
+        {
+          "word": "ubiquitous",
+          "phonetic": "/juːˈbɪkwɪtəs/",
+          "pos": "adj.",
+          "definition": "Present everywhere. 无处不在的；普遍存在的。",
+          "audio": "data/audio/vocab/ubiquitous.mp3"
+        },
+        {
+          "word": "discreetly",
+          "phonetic": "/dɪˈskriːtli/",
+          "pos": "adv.",
+          "definition": "In a careful and unobtrusive manner. 谨慎地；不引人注目地。",
+          "audio": "data/audio/vocab/discreetly.mp3"
+        },
+        {
+          "word": "pervasive",
+          "phonetic": "/pəˈveɪsɪv/",
+          "pos": "adj.",
+          "definition": "Spreading widely throughout an area. 普遍的；遍布的。",
+          "audio": "data/audio/vocab/pervasive.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Media companies anticipated that user-generated visual content would eventually challenge traditional journalism and entertainment production. The democratization of image creation empowered ordinary citizens to become content producers. This technological shift foreshadowed the social media revolution that would transform communication in subsequent years.",
+      "translation": "媒体公司预计，用户生成的视觉内容最终将挑战传统的新闻和娱乐制作。图像创作的民主化赋予普通公民成为内容生产者的权力。这一技术转变预示了将在随后几年改变通信方式的社交媒体革命。",
+      "vocab": [
+        {
+          "word": "democratization",
+          "phonetic": "/dɪˌmɒkrətaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of making something accessible to all. 民主化；大众化。",
+          "audio": "data/audio/vocab/democratization.mp3"
+        },
+        {
+          "word": "empower",
+          "phonetic": "/ɪmˈpaʊər/",
+          "pos": "v.",
+          "definition": "To give power or authority to. 赋权；授权。",
+          "audio": "data/audio/vocab/empower.mp3"
+        },
+        {
+          "word": "foreshadow",
+          "phonetic": "/fɔːˈʃædəʊ/",
+          "pos": "v.",
+          "definition": "To be a warning or indication of future events. 预示；是…的前兆。",
+          "audio": "data/audio/vocab/foreshadow.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2002_tec_02_full.mp3"
+}

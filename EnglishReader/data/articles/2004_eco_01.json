@@ -1,0 +1,92 @@
+{
+  "id": "2004_eco_01",
+  "year": "2004",
+  "category": "Economy",
+  "title": "Rising Oil Prices Strain Global Economy",
+  "title_zh": "油价上涨给全球经济带来压力",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "Crude oil prices surged dramatically throughout 2004, creating significant headwinds for global economic expansion. Geopolitical instability in petroleum-producing regions combined with surging demand from rapidly industrializing Asian economies drove prices to record levels. Transportation and manufacturing sectors absorbed substantial cost increases that gradually filtered through to consumers.",
+      "translation": "2004年全年原油价格大幅飙升，给全球经济扩张带来了巨大阻力。石油生产地区的地缘政治不稳定加上快速工业化的亚洲经济体需求激增，推动价格升至创纪录水平。交通和制造业部门承受了大幅成本上涨，这些成本逐渐转嫁给消费者。",
+      "vocab": [
+        {
+          "word": "surge",
+          "phonetic": "/sɜːdʒ/",
+          "pos": "v.",
+          "definition": "To increase suddenly and powerfully. 激增；猛涨。",
+          "audio": "data/audio/vocab/surge.mp3"
+        },
+        {
+          "word": "geopolitical",
+          "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to politics and geography. 地缘政治的。",
+          "audio": "data/audio/vocab/geopolitical.mp3"
+        },
+        {
+          "word": "headwind",
+          "phonetic": "/ˈhedwɪnd/",
+          "pos": "n.",
+          "definition": "A force that slows progress. 逆风；阻力。",
+          "audio": "data/audio/vocab/headwind.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Energy analysts debated whether price increases reflected temporary supply constraints or structural shifts in global petroleum markets. Some predicted that production would eventually expand to meet demand, restoring price stability. Others warned that finite reserves and extraction difficulties signaled permanent elevation of energy costs.",
+      "translation": "能源分析师们争论价格上涨是反映了暂时的供应限制还是全球石油市场的结构性转变。一些人预测生产最终将扩大以满足需求，从而恢复价格稳定。另一些人则警告说，有限的储量和开采困难预示着能源成本的永久性上升。",
+      "vocab": [
+        {
+          "word": "constraint",
+          "phonetic": "/kənˈstreɪnt/",
+          "pos": "n.",
+          "definition": "A limitation or restriction. 限制；约束。",
+          "audio": "data/audio/vocab/constraint.mp3"
+        },
+        {
+          "word": "extraction",
+          "phonetic": "/ɪkˈstrækʃn/",
+          "pos": "n.",
+          "definition": "The process of removing something. 开采；提取。",
+          "audio": "data/audio/vocab/extraction.mp3"
+        },
+        {
+          "word": "elevation",
+          "phonetic": "/ˌelɪˈveɪʃn/",
+          "pos": "n.",
+          "definition": "The action of raising to a higher position. 提高；上升。",
+          "audio": "data/audio/vocab/elevation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments reconsidered energy security policies, acknowledging dangerous dependence on imported petroleum from volatile regions. Investment in alternative energy sources accelerated as high prices improved the economic viability of renewables. The episode reinforced calls for diversification away from fossil fuel reliance toward more sustainable energy portfolios.",
+      "translation": "各国政府重新考虑能源安全政策，承认对从动荡地区进口石油的危险依赖。随着高价格提高了可再生能源的经济可行性，对替代能源的投资加速。这一事件强化了从依赖化石燃料转向更可持续能源组合多元化的呼声。",
+      "vocab": [
+        {
+          "word": "volatile",
+          "phonetic": "/ˈvɒlətaɪl/",
+          "pos": "adj.",
+          "definition": "Liable to change rapidly; unstable. 动荡的；不稳定的。",
+          "audio": "data/audio/vocab/volatile.mp3"
+        },
+        {
+          "word": "viability",
+          "phonetic": "/ˌvaɪəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to work successfully. 可行性；生存能力。",
+          "audio": "data/audio/vocab/viability.mp3"
+        },
+        {
+          "word": "diversification",
+          "phonetic": "/daɪˌvɜːsɪfɪˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The process of varying products or investments. 多元化；多样化。",
+          "audio": "data/audio/vocab/diversification.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_eco_01_full.mp3"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2009_cul_05",
+  "year": "2009",
+  "category": "Culture",
+  "title": "The King of Pop's Legacy",
+  "title_zh": "流行音乐之王的遗产",
+  "source": "Rolling Stone",
+  "chunks": [
+    {
+      "text": "The sudden death of Michael Jackson in June 2009 sent shockwaves around the world, triggering an outpouring of grief and nostalgia. As one of the most significant cultural figures of the 20th century, his influence spanned generations and crossed borders. Fans gathered in cities globally to celebrate his music, dance, and impact on pop culture.",
+      "translation": "2009年6月迈克尔·杰克逊的突然去世震惊了全世界，引发了巨大的悲伤和怀旧之情。作为20世纪最重要的文化人物之一，他的影响力跨越了几代人和国界。粉丝们聚集在全球各地的城市，庆祝他的音乐、舞蹈以及对流行文化的影响。",
+      "vocab": [
+        {
+          "word": "nostalgia",
+          "phonetic": "/nɒˈstældʒə/",
+          "pos": "n.",
+          "definition": "A sentimental longing or wistful affection for the past. 怀旧，留恋。",
+          "audio": "data/audio/vocab/nostalgia.mp3"
+        },
+        {
+          "word": "spanned",
+          "phonetic": "/spænd/",
+          "pos": "v.",
+          "definition": "Extend from side to side of; extend across (a period of time or a range of subjects). 跨越，贯穿。",
+          "audio": "data/audio/vocab/spanned.mp3"
+        },
+        {
+          "word": "globally",
+          "phonetic": "/ˈgləʊbəli/",
+          "pos": "adv.",
+          "definition": "In a way that involves the whole world. 全球性地。",
+          "audio": "data/audio/vocab/globally.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The event also highlighted the shifting media landscape, as news of his passing broke on social media platforms like Twitter before major news networks could confirm it. This demonstrated the growing power of real-time digital communication. Jackson's digital sales skyrocketed, proving the enduring appeal of his artistry even in the digital age.",
+      "translation": "这一事件也突显了媒体格局的转变，因为他去世的消息在主要新闻网络确认之前就已在Twitter等社交媒体平台上爆出。这证明了实时数字通信日益增长的力量。杰克逊的数字销量飙升，证明了即使在数字时代，他的艺术魅力依然持久。",
+      "vocab": [
+        {
+          "word": "landscape",
+          "phonetic": "/ˈlændskeɪp/",
+          "pos": "n.",
+          "definition": "The distinctive features of a particular sphere of activity. 格局，形势。",
+          "audio": "data/audio/vocab/landscape.mp3"
+        },
+        {
+          "word": "enduring",
+          "phonetic": "/ɪnˈdjʊərɪŋ/",
+          "pos": "adj.",
+          "definition": "Continuing or long-lasting. 持久的，不朽的。",
+          "audio": "data/audio/vocab/enduring.mp3"
+        },
+        {
+          "word": "artistry",
+          "phonetic": "/ˈɑːtɪstri/",
+          "pos": "n.",
+          "definition": "Creative skill or ability. 艺术性，艺术技巧。",
+          "audio": "data/audio/vocab/artistry.mp3"
+        }
+      ]
+    },
+    {
+      "text": "However, his legacy remained complex, marred by controversy and legal battles. Yet, the sheer magnitude of the public reaction underscored his status as a global icon. His death marked the end of an era in the music industry, prompting reflections on fame, talent, and the pressures of life in the public eye.",
+      "translation": "然而，他的遗产仍然复杂，因争议和法律纠纷而受损。然而，公众反应的巨大规模强调了他作为全球偶像的地位。他的去世标志着音乐产业一个时代的结束，引发了人们对名声、才华以及公众关注下生活压力的反思。",
+      "vocab": [
+        {
+          "word": "marred",
+          "phonetic": "/mɑːrd/",
+          "pos": "v.",
+          "definition": "Impair the appearance of; disfigure. 损毁，玷污。",
+          "audio": "data/audio/vocab/marred.mp3"
+        },
+        {
+          "word": "magnitude",
+          "phonetic": "/ˈmægnɪtjuːd/",
+          "pos": "n.",
+          "definition": "The great size or extent of something. 巨大，规模。",
+          "audio": "data/audio/vocab/magnitude.mp3"
+        },
+        {
+          "word": "prompting",
+          "phonetic": "/ˈprɒmptɪŋ/",
+          "pos": "v.",
+          "definition": "Cause or bring about (an action or feeling). 促使，激起。",
+          "audio": "data/audio/vocab/prompting.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2009_cul_05_full.mp3"
+}

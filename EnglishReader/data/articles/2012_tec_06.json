@@ -1,0 +1,95 @@
+{
+  "id": "2012_tec_06",
+  "year": "2012",
+  "category": "Technology",
+  "title": "The Discovery of the God Particle",
+  "title_zh": "上帝粒子的发现",
+  "source": "CERN / Nature",
+  "chunks": [
+    {
+      "text": "In July 2012, physicists at CERN announced the historic discovery of a new subatomic particle consistent with the long-sought Higgs boson. This particle, often dubbed the 'God particle,' is essential to the Standard Model of physics because it explains how other elementary particles acquire mass. The discovery was the result of decades of international collaboration and the operation of the Large Hadron Collider.",
+      "translation": "2012年7月，欧洲核子研究中心（CERN）的物理学家宣布了一项历史性的发现：一种与寻找已久的希格斯玻色子相吻合的新亚原子粒子。这种通常被称为“上帝粒子”的粒子对物理学标准模型至关重要，因为它解释了其他基本粒子如何获得质量。这一发现是数十年国际合作和大型强子对撞机运行的结果。",
+      "vocab": [
+        {
+          "word": "subatomic",
+          "phonetic": "/ˌsʌbəˈtɒmɪk/",
+          "pos": "adj.",
+          "definition": "Smaller than or occurring within an atom. 亚原子的。",
+          "audio": "data/audio/vocab/subatomic.mp3"
+        },
+        {
+          "word": "elementary",
+          "phonetic": "/ˌelɪˈmentri/",
+          "pos": "adj.",
+          "definition": "Relating to the basic elements of a subject. 基本的。",
+          "audio": "data/audio/vocab/elementary.mp3"
+        },
+        {
+          "word": "acquire",
+          "phonetic": "/əˈkwaɪər/",
+          "pos": "v.",
+          "definition": "Buy or obtain for oneself. 获得。",
+          "audio": "data/audio/vocab/acquire.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_06_chunk_0.mp3"
+    },
+    {
+      "text": "The experimental evidence was derived from trillions of high-energy proton collisions, requiring sophisticated data analysis and immense computing power. This breakthrough provided a more profound understanding of the fundamental forces that govern the universe. It confirmed a theory first proposed in the 1960s, validating the intellectual efforts of generations of theoretical physicists who had predicted the particle's existence.",
+      "translation": "实验证据来源于数万亿次高能质子碰撞，需要精密的数据分析和巨大的计算能力。这一突破提供了对支配宇宙的基本力量更深刻的理解。它证实了20世纪60年代首次提出的理论，验证了几代预测该粒子存在的理论物理学家的智力努力。",
+      "vocab": [
+        {
+          "word": "collisions",
+          "phonetic": "/kəˈlɪʒnz/",
+          "pos": "n.",
+          "definition": "Instances of one moving object striking against another. 碰撞。",
+          "audio": "data/audio/vocab/collisions.mp3"
+        },
+        {
+          "word": "breakthrough",
+          "phonetic": "/ˈbreɪkθruː/",
+          "pos": "n.",
+          "definition": "A sudden, dramatic, and important discovery or development. 突破。",
+          "audio": "data/audio/vocab/breakthrough.mp3"
+        },
+        {
+          "word": "validating",
+          "phonetic": "/ˈvælɪdeɪtɪŋ/",
+          "pos": "v.",
+          "definition": "Checking or proving the validity or accuracy of something. 验证。",
+          "audio": "data/audio/vocab/validating.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_06_chunk_1.mp3"
+    },
+    {
+      "text": "Public fascination with the discovery highlighted the enduring human curiosity about the origins of the cosmos. While the practical applications of the Higgs boson are not yet apparent, the technology developed to find it has already yielded benefits in fields such as medical imaging and distributed computing. The event stands as a monumental achievement in human history, demonstrating the power of collective scientific endeavor.",
+      "translation": "公众对这一发现的着迷突显了人类对宇宙起源持久的好奇心。虽然希格斯玻色子的实际应用目前尚不明显，但为寻找它而开发的技术已经在医学成像和分布式计算等领域产生了效益。这一事件是人类历史上的一项丰碑式成就，展示了集体科学努力的力量。",
+      "vocab": [
+        {
+          "word": "cosmos",
+          "phonetic": "/ˈkɒzmɒs/",
+          "pos": "n.",
+          "definition": "The universe seen as a well-ordered whole. 宇宙。",
+          "audio": "data/audio/vocab/cosmos.mp3"
+        },
+        {
+          "word": "monumental",
+          "phonetic": "/ˌmɒnjuˈmentl/",
+          "pos": "adj.",
+          "definition": "Great in importance, extent, or size. 丰碑式的，巨大的。",
+          "audio": "data/audio/vocab/monumental.mp3"
+        },
+        {
+          "word": "endeavor",
+          "phonetic": "/ɪnˈdevər/",
+          "pos": "n.",
+          "definition": "An attempt to achieve a goal. 努力，尝试。",
+          "audio": "data/audio/vocab/endeavor.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_tec_06_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_tec_06_full.mp3"
+}

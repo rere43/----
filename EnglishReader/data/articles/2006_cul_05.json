@@ -1,0 +1,92 @@
+{
+  "id": "2006_cul_05",
+  "year": "2006",
+  "category": "Culture",
+  "title": "World Cup Rekindles Shared Rituals",
+  "title_zh": "世界杯重燃共同仪式",
+  "source": "BBC",
+  "chunks": [
+    {
+      "text": "Germany's 2006 World Cup created a cosmopolitan festival in which national pride mixed with open hospitality and street celebrations. The tournament became a media spectacle that reached living rooms across the world that summer.",
+      "translation": "德国2006年世界杯营造出一种世界主义的节庆氛围，民族自豪感与开放的好客和街头庆祝交织在一起。该赛事成为媒体盛观，在那个夏天走进了世界各地的客厅。",
+      "vocab": [
+        {
+          "word": "cosmopolitan",
+          "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+          "pos": "adj.",
+          "definition": "Familiar with many cultures. 世界主义的；国际化的。",
+          "audio": "data/audio/vocab/cosmopolitan.mp3"
+        },
+        {
+          "word": "hospitality",
+          "phonetic": "/ˌhɒspɪˈtæləti/",
+          "pos": "n.",
+          "definition": "Friendly reception of guests. 好客。",
+          "audio": "data/audio/vocab/hospitality.mp3"
+        },
+        {
+          "word": "spectacle",
+          "phonetic": "/ˈspektəkl/",
+          "pos": "n.",
+          "definition": "A striking public display. 盛观；壮观场面。",
+          "audio": "data/audio/vocab/spectacle.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Hollywood franchise films and Asian pop acts traveled widely, showing how marketing and touring created transnational fan bases. The globalization of culture revived arguments about authenticity and cultural appropriation.",
+      "translation": "好莱坞系列电影和亚洲流行艺人广泛巡演，展示了营销与巡演如何塑造跨国粉丝群体。文化全球化重新引发了关于真实性和文化挪用的争论。",
+      "vocab": [
+        {
+          "word": "franchise",
+          "phonetic": "/ˈfræntʃaɪz/",
+          "pos": "n.",
+          "definition": "A licensed or serialized brand. 系列品牌；特许经营。",
+          "audio": "data/audio/vocab/franchise.mp3"
+        },
+        {
+          "word": "transnational",
+          "phonetic": "/trænzˈnæʃnəl/",
+          "pos": "adj.",
+          "definition": "Involving multiple nations. 跨国的。",
+          "audio": "data/audio/vocab/transnational.mp3"
+        },
+        {
+          "word": "appropriation",
+          "phonetic": "/əˌprəʊpriˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The act of taking for one's use. 挪用；占用。",
+          "audio": "data/audio/vocab/appropriation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Museums and city planners invested in heritage districts to attract visitors seeking local stories. Digital curation and archive digitization expanded access while raising questions about who controls memory.",
+      "translation": "博物馆和城市规划者投资于历史遗产街区，以吸引寻找地方故事的游客。数字策展与档案数字化扩大了访问，同时也引发了谁来掌控记忆的疑问。",
+      "vocab": [
+        {
+          "word": "heritage",
+          "phonetic": "/ˈherɪtɪdʒ/",
+          "pos": "n.",
+          "definition": "Inherited cultural legacy. 文化遗产。",
+          "audio": "data/audio/vocab/heritage.mp3"
+        },
+        {
+          "word": "curation",
+          "phonetic": "/kjʊəˈreɪʃn/",
+          "pos": "n.",
+          "definition": "The act of selecting and organizing content. 策展；整理。",
+          "audio": "data/audio/vocab/curation.mp3"
+        },
+        {
+          "word": "digitization",
+          "phonetic": "/ˌdɪdʒɪtaɪˈzeɪʃn/",
+          "pos": "n.",
+          "definition": "The conversion to digital form. 数字化。",
+          "audio": "data/audio/vocab/digitization.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_cul_05_full.mp3"
+}

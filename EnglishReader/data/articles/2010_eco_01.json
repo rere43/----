@@ -1,0 +1,92 @@
+{
+  "id": "2010_eco_01",
+  "year": "2010",
+  "category": "Economy",
+  "title": "The Eurozone Debt Crisis Erupts",
+  "title_zh": "欧元区债务危机爆发",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "In 2010, the global financial focus shifted to Europe as the sovereign debt crisis began to unravel the stability of the Eurozone. Greece revealed that its budget deficit was significantly higher than previously reported, triggering a loss of investor confidence. Borrowing costs for the country soared, threatening it with default and potential exit from the euro.",
+      "translation": "2010年，随着主权债务危机开始瓦解欧元区的稳定性，全球金融焦点转向了欧洲。希腊透露其预算赤字大大高于此前的报告，引发了投资者信心的丧失。该国的借贷成本飙升，威胁其面临违约并可能退出欧元区。",
+      "vocab": [
+        {
+          "word": "sovereign",
+          "phonetic": "/ˈsɒvrɪn/",
+          "pos": "adj.",
+          "definition": "Possessing supreme or ultimate power; (of a nation) acting independently. 主权的，独立自主的。",
+          "audio": "data/audio/vocab/sovereign.mp3"
+        },
+        {
+          "word": "deficit",
+          "phonetic": "/ˈdefɪsɪt/",
+          "pos": "n.",
+          "definition": "The amount by which something, especially a sum of money, is too small. 赤字，亏空。",
+          "audio": "data/audio/vocab/deficit.mp3"
+        },
+        {
+          "word": "default",
+          "phonetic": "/dɪˈfɔːlt/",
+          "pos": "n.",
+          "definition": "Failure to fulfill an obligation, especially to repay a loan or appear in a court of law. 违约，拖欠。",
+          "audio": "data/audio/vocab/default.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Fears of contagion spread rapidly to other heavily indebted nations such as Portugal, Ireland, Italy, and Spain. To prevent a collapse of the common currency, the European Union and the International Monetary Fund orchestrated a massive bailout package. However, the aid came with strict austerity conditions, requiring deep cuts to public spending and structural reforms.",
+      "translation": "对蔓延的恐惧迅速扩散到葡萄牙、爱尔兰、意大利和西班牙等其他负债累累的国家。为了防止单一货币崩溃，欧盟和国际货币基金组织策划了大规模的救助计划。然而，援助伴随着严格的紧缩条件，要求大幅削减公共支出并进行结构性改革。",
+      "vocab": [
+        {
+          "word": "contagion",
+          "phonetic": "/kənˈteɪdʒən/",
+          "pos": "n.",
+          "definition": "The communication of disease from one person to another by close contact; the spreading of a harmful idea or practice. 蔓延，传染。",
+          "audio": "data/audio/vocab/contagion.mp3"
+        },
+        {
+          "word": "orchestrated",
+          "phonetic": "/ˈɔːkɪstreɪtɪd/",
+          "pos": "v.",
+          "definition": "Plan or coordinate the elements of (a situation) to produce a desired effect. 策划，协调。",
+          "audio": "data/audio/vocab/orchestrated.mp3"
+        },
+        {
+          "word": "austerity",
+          "phonetic": "/ɒˈsterəti/",
+          "pos": "n.",
+          "definition": "Difficult economic conditions created by government measures to reduce a budget deficit. 紧缩，朴素。",
+          "audio": "data/audio/vocab/austerity.mp3"
+        }
+      ]
+    },
+    {
+      "text": "These measures led to widespread social unrest and political instability across Southern Europe. Citizens protested against pension cuts and tax hikes, arguing that they were paying for the mistakes of banks and politicians. The crisis exposed the structural flaws of the monetary union and tested the limits of European solidarity.",
+      "translation": "这些措施导致南欧各地出现广泛的社会动荡和政治不稳定。公民抗议养老金削减和税收增加，认为他们是在为银行和政客的错误买单。这场危机暴露了货币联盟的结构性缺陷，并考验了欧洲团结的极限。",
+      "vocab": [
+        {
+          "word": "unrest",
+          "phonetic": "/ʌnˈrest/",
+          "pos": "n.",
+          "definition": "A state of dissatisfaction, disturbance, and agitation in a group of people. 动荡，骚乱。",
+          "audio": "data/audio/vocab/unrest.mp3"
+        },
+        {
+          "word": "solidarity",
+          "phonetic": "/ˌsɒlɪˈdærəti/",
+          "pos": "n.",
+          "definition": "Unity or agreement of feeling or action, especially among individuals with a common interest. 团结，一致。",
+          "audio": "data/audio/vocab/solidarity.mp3"
+        },
+        {
+          "word": "monetary",
+          "phonetic": "/ˈmʌnɪtri/",
+          "pos": "adj.",
+          "definition": "Relating to money or currency. 货币的，金融的。",
+          "audio": "data/audio/vocab/monetary.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_eco_01_full.mp3"
+}

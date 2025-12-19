@@ -1,0 +1,95 @@
+{
+  "id": "2011_tec_02",
+  "year": "2011",
+  "category": "Technology",
+  "title": "The Resurgence of Artificial Intelligence",
+  "title_zh": "人工智能的复兴",
+  "source": "Scientific American",
+  "chunks": [
+    {
+      "text": "In early 2011, IBM's Watson supercomputer made headlines by defeating legendary champions on the quiz show Jeopardy!. This historic victory demonstrated the incredible progress in natural language processing and machine learning. Watson's ability to comprehend complex riddles and retrieve precise information in milliseconds signaled a significant leap forward for cognitive computing.",
+      "translation": "2011年初，IBM的沃森超级计算机因在问答节目《危险边缘》中击败传奇冠军而占据头条。这一历史性的胜利展示了自然语言处理和机器学习领域的惊人进步。沃森理解复杂谜题并在毫秒内检索精确信息的能力，标志着认知计算的一次重大飞跃。",
+      "vocab": [
+        {
+          "word": "processing",
+          "phonetic": "/ˈprəʊsesɪŋ/",
+          "pos": "n.",
+          "definition": "Operations performed on data by a computer. 处理。",
+          "audio": "data/audio/vocab/processing.mp3"
+        },
+        {
+          "word": "comprehend",
+          "phonetic": "/ˌkɒmprɪˈhend/",
+          "pos": "v.",
+          "definition": "Grasp mentally; understand. 理解。",
+          "audio": "data/audio/vocab/comprehend.mp3"
+        },
+        {
+          "word": "cognitive",
+          "phonetic": "/ˈkɒgnətɪv/",
+          "pos": "adj.",
+          "definition": "Relating to conscious intellectual activity. 认知的。",
+          "audio": "data/audio/vocab/cognitive.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_tec_02_chunk_0.mp3"
+    },
+    {
+      "text": "Beyond entertainment, the potential applications for such advanced algorithms were vast, particularly in healthcare and finance. Researchers envisioned a future where AI could assist doctors in diagnosing rare diseases by analyzing massive datasets of medical literature. However, the complexity of these systems also raised ethical questions about transparency and the potential for algorithmic bias.",
+      "translation": "除了娱乐之外，这种先进算法的潜在应用非常广泛，特别是在医疗保健和金融领域。研究人员预想了一个人工智能可以通过分析海量的医学文献数据库，协助医生诊断罕见疾病的未来。然而，这些系统的复杂性也引发了关于透明度和算法偏见潜在可能性的伦理问题。",
+      "vocab": [
+        {
+          "word": "algorithms",
+          "phonetic": "/ˈælgərɪðəmz/",
+          "pos": "n.",
+          "definition": "Sets of rules to be followed in calculations or problem-solving. 算法。",
+          "audio": "data/audio/vocab/algorithms.mp3"
+        },
+        {
+          "word": "diagnosing",
+          "phonetic": "/ˌdaɪəgˈnəʊzɪŋ/",
+          "pos": "v.",
+          "definition": "Identifying the nature of an illness or other problem. 诊断。",
+          "audio": "data/audio/vocab/diagnosing.mp3"
+        },
+        {
+          "word": "bias",
+          "phonetic": "/ˈbaɪəs/",
+          "pos": "n.",
+          "definition": "Prejudice in favor of or against one thing, person, or group. 偏见。",
+          "audio": "data/audio/vocab/bias.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_tec_02_chunk_1.mp3"
+    },
+    {
+      "text": "The success of Watson reignited global interest in AI research, which had experienced several periods of stagnation in previous decades. Investment in neural networks and big data infrastructure accelerated as tech giants scrambled to integrate intelligence into their products. By the end of 2011, the foundations for the modern era of smart assistants and autonomous systems were firmly established.",
+      "translation": "沃森的成功重新激发了全球对人工智能研究的兴趣，而在过去的几十年里，该领域经历了几次停滞。随着科技巨头争相将智能融入其产品，对神经网络和大数据基础设施的投资加速了。到2011年底，智能助手和自动系统现代基石已稳固确立。",
+      "vocab": [
+        {
+          "word": "stagnation",
+          "phonetic": "/stægˈneɪʃn/",
+          "pos": "n.",
+          "definition": "The state of not flowing or moving; lack of development. 停滞。",
+          "audio": "data/audio/vocab/stagnation.mp3"
+        },
+        {
+          "word": "accelerated",
+          "phonetic": "/əkˈseləreɪtɪd/",
+          "pos": "v.",
+          "definition": "Begun to move or happen more quickly. 加速。",
+          "audio": "data/audio/vocab/accelerated.mp3"
+        },
+        {
+          "word": "autonomous",
+          "phonetic": "/ɔːˈtɒnəməs/",
+          "pos": "adj.",
+          "definition": "Acting independently or having the freedom to do so. 自主的，自动的。",
+          "audio": "data/audio/vocab/autonomous.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_tec_02_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_tec_02_full.mp3"
+}

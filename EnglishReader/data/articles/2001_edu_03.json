@@ -1,0 +1,92 @@
+{
+  "id": "2001_edu_03",
+  "year": "2001",
+  "category": "Education",
+  "title": "No Child Left Behind Transforms American Schools",
+  "title_zh": "《不让一个孩子掉队》法案改变美国学校",
+  "source": "Education Week",
+  "chunks": [
+    {
+      "text": "The United States Congress passed landmark education legislation in 2001 that dramatically expanded federal involvement in public schooling. The No Child Left Behind Act mandated standardized testing to measure student achievement and imposed accountability measures on underperforming schools. Proponents argued that rigorous assessment would identify struggling students and compel improvement.",
+      "translation": "美国国会在2001年通过了具有里程碑意义的教育立法，大幅扩大了联邦政府对公立学校教育的参与。《不让一个孩子掉队》法案强制要求进行标准化测试来衡量学生成绩，并对表现不佳的学校实施问责措施。支持者认为，严格的评估将识别出有困难的学生并推动改进。",
+      "vocab": [
+        {
+          "word": "landmark",
+          "phonetic": "/ˈlændmɑːk/",
+          "pos": "adj.",
+          "definition": "Historically significant or noteworthy. 里程碑式的；具有重大意义的。",
+          "audio": "data/audio/vocab/landmark.mp3"
+        },
+        {
+          "word": "mandate",
+          "phonetic": "/ˈmændeɪt/",
+          "pos": "v.",
+          "definition": "To officially require something. 强制执行；授权。",
+          "audio": "data/audio/vocab/mandate.mp3"
+        },
+        {
+          "word": "accountability",
+          "phonetic": "/əˌkaʊntəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The obligation to accept responsibility. 问责制；责任。",
+          "audio": "data/audio/vocab/accountability.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Critics contended that excessive emphasis on testing narrowed curricula and encouraged teaching to examinations rather than fostering genuine understanding. Teachers reported pressure to sacrifice creative instruction for test preparation drills. The policy intensified debates about appropriate methods for evaluating educational quality and teacher effectiveness.",
+      "translation": "批评者认为，过分强调考试缩小了课程范围，鼓励应试教学而不是培养真正的理解力。教师们反映有压力要牺牲创造性教学来进行应试训练。该政策加剧了关于评估教育质量和教师效能的适当方法的争论。",
+      "vocab": [
+        {
+          "word": "curriculum",
+          "phonetic": "/kəˈrɪkjələm/",
+          "pos": "n.",
+          "definition": "The subjects comprising a course of study. 课程；课程设置。",
+          "audio": "data/audio/vocab/curriculum.mp3"
+        },
+        {
+          "word": "foster",
+          "phonetic": "/ˈfɒstər/",
+          "pos": "v.",
+          "definition": "To encourage the development of. 培养；促进。",
+          "audio": "data/audio/vocab/foster.mp3"
+        },
+        {
+          "word": "effectiveness",
+          "phonetic": "/ɪˈfektɪvnəs/",
+          "pos": "n.",
+          "definition": "The degree to which something achieves intended results. 有效性；效力。",
+          "audio": "data/audio/vocab/effectiveness.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Schools serving disadvantaged populations faced particular challenges in meeting ambitious proficiency targets. Some educators argued that socioeconomic factors beyond school control significantly influenced academic outcomes. The legislation nonetheless represented a significant philosophical shift toward data-driven education reform that would shape policy discussions for years afterward.",
+      "translation": "为弱势群体服务的学校在达到雄心勃勃的熟练度目标方面面临着特别的挑战。一些教育工作者认为，学校控制之外的社会经济因素显著影响了学业成果。尽管如此，该立法代表了向数据驱动的教育改革的重大哲学转变，这将在此后多年影响政策讨论。",
+      "vocab": [
+        {
+          "word": "proficiency",
+          "phonetic": "/prəˈfɪʃnsi/",
+          "pos": "n.",
+          "definition": "A high degree of competence or skill. 熟练程度；精通。",
+          "audio": "data/audio/vocab/proficiency.mp3"
+        },
+        {
+          "word": "socioeconomic",
+          "phonetic": "/ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+          "pos": "adj.",
+          "definition": "Relating to social and economic factors. 社会经济的。",
+          "audio": "data/audio/vocab/socioeconomic.mp3"
+        },
+        {
+          "word": "philosophical",
+          "phonetic": "/ˌfɪləˈsɒfɪkl/",
+          "pos": "adj.",
+          "definition": "Relating to fundamental beliefs or principles. 哲学的；理念上的。",
+          "audio": "data/audio/vocab/philosophical.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2001_edu_03_full.mp3"
+}

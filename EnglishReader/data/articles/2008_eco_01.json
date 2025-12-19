@@ -1,0 +1,92 @@
+{
+  "id": "2008_eco_01",
+  "year": "2008",
+  "category": "Economy",
+  "title": "The Global Financial Crisis Intensifies",
+  "title_zh": "全球金融危机加剧",
+  "source": "The Wall Street Journal",
+  "chunks": [
+    {
+      "text": "The year 2008 witnessed the most severe global financial crisis since the Great Depression. The collapse of Lehman Brothers in September sent shockwaves through international markets, leading to a freeze in credit availability. Banks ceased lending to one another, and stock markets plummeted as panic spread among investors worldwide.",
+      "translation": "2008年见证了大萧条以来最严重的全球金融危机。9月份雷曼兄弟的倒闭在国际市场引起了剧烈震荡，导致信贷冻结。银行停止了彼此间的借贷，随着恐慌在全球投资者中蔓延，股票市场暴跌。",
+      "vocab": [
+        {
+          "word": "shockwaves",
+          "phonetic": "/ˈʃɒkweɪvz/",
+          "pos": "n.",
+          "definition": "A widespread feeling of shock and anxiety. 冲击波，震荡。",
+          "audio": "data/audio/vocab/shockwaves.mp3"
+        },
+        {
+          "word": "ceased",
+          "phonetic": "/siːst/",
+          "pos": "v.",
+          "definition": "Bring or come to an end. 停止，终止。",
+          "audio": "data/audio/vocab/ceased.mp3"
+        },
+        {
+          "word": "plummeted",
+          "phonetic": "/ˈplʌmɪtɪd/",
+          "pos": "v.",
+          "definition": "Fall or drop straight down at high speed. 暴跌，骤降。",
+          "audio": "data/audio/vocab/plummeted.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments were forced to step in with massive bailout packages to rescue failing financial institutions. The United States enacted the Troubled Asset Relief Program (TARP), authorizing billions to stabilize the banking sector. Despite these interventions, the crisis precipitated a deep global recession, leading to widespread job losses and foreclosures.",
+      "translation": "各国政府被迫介入，提供巨额救助方案以拯救濒临倒闭的金融机构。美国颁布了不良资产救助计划（TARP），授权数十亿美元以稳定银行业。尽管有这些干预措施，危机还是引发了严重的全球衰退，导致广泛的失业和房屋止赎。",
+      "vocab": [
+        {
+          "word": "bailout",
+          "phonetic": "/ˈbeɪlaʊt/",
+          "pos": "n.",
+          "definition": "An act of giving financial assistance to a failing business or economy to save it from collapse. 紧急财政援助，救助。",
+          "audio": "data/audio/vocab/bailout.mp3"
+        },
+        {
+          "word": "interventions",
+          "phonetic": "/ˌɪntəˈvenʃnz/",
+          "pos": "n.",
+          "definition": "The action or process of intervening. 干预，介入。",
+          "audio": "data/audio/vocab/interventions.mp3"
+        },
+        {
+          "word": "precipitated",
+          "phonetic": "/prɪˈsɪpɪteɪtɪd/",
+          "pos": "v.",
+          "definition": "Cause (an event or situation, typically one that is bad or undesirable) to happen suddenly, unexpectedly, or prematurely. 促成，引发。",
+          "audio": "data/audio/vocab/precipitated.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The events of 2008 exposed fundamental flaws in the regulatory frameworks governing global finance. It highlighted the dangers of complex derivatives and excessive risk-taking by major corporations. In the aftermath, calls for stricter financial regulations and greater transparency became a central theme of international economic policy debates.",
+      "translation": "2008年的事件暴露了管理全球金融的监管框架中的根本缺陷。它突显了复杂衍生品和主要公司过度冒险的危险。在危机之后，要求更严格的金融监管和更高的透明度成为国际经济政策辩论的核心主题。",
+      "vocab": [
+        {
+          "word": "derivatives",
+          "phonetic": "/dɪˈrɪvətɪvz/",
+          "pos": "n.",
+          "definition": "Financial securities with a value that relies on or is derived from an underlying asset or group of assets. 衍生品。",
+          "audio": "data/audio/vocab/derivatives.mp3"
+        },
+        {
+          "word": "aftermath",
+          "phonetic": "/ˈɑːftəmæθ/",
+          "pos": "n.",
+          "definition": "The consequences or aftereffects of a significant unpleasant event. 后果，余波。",
+          "audio": "data/audio/vocab/aftermath.mp3"
+        },
+        {
+          "word": "transparency",
+          "phonetic": "/trænsˈpærənsi/",
+          "pos": "n.",
+          "definition": "The condition of being transparent; openness, communication, and accountability. 透明度。",
+          "audio": "data/audio/vocab/transparency.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2008_eco_01_full.mp3"
+}

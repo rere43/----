@@ -1,0 +1,99 @@
+{
+  "id": "2007_eco_01",
+  "year": "2007",
+  "category": "Economy",
+  "title": "The Subprime Mortgage Crisis Begins",
+  "title_zh": "次贷危机初现端倪",
+  "source": "The Financial Times",
+  "audio": "data/audio/articles/2007_eco_01_full.mp3",
+  "chunks": [
+    {
+      "text": "In 2007, the global financial system began to show distinct signs of distress as the US housing market faltered. What started as isolated defaults in the subprime mortgage sector quickly evolved into a broader credit crunch. Financial institutions that had heavily invested in mortgage-backed securities found themselves holding toxic assets, leading to a freeze in interbank lending.",
+      "translation": "2007年，随着美国房地产市场的动摇，全球金融体系开始显现出明显的困境迹象。起初只是次级抵押贷款领域孤立的违约事件，很快演变成更广泛的信贷紧缩。大量投资于抵押贷款支持证券的金融机构发现自己持有有毒资产，导致银行间借贷冻结。",
+      "vocab": [
+        {
+          "word": "distress",
+          "phonetic": "/dɪˈstres/",
+          "pos": "n.",
+          "definition": "Extreme anxiety, sorrow, or pain; financial difficulty. 困窘，危难。",
+          "audio": "data/audio/vocab/distress.mp3"
+        },
+        {
+          "word": "faltered",
+          "phonetic": "/ˈfɔːltərd/",
+          "pos": "v.",
+          "definition": "Start to lose strength or momentum. 衰退，动摇。",
+          "audio": "data/audio/vocab/faltered.mp3"
+        },
+        {
+          "word": "toxic",
+          "phonetic": "/ˈtɒksɪk/",
+          "pos": "adj.",
+          "definition": "Poisonous; (of a financial asset) having no value and no liquidity. 有毒的；（资产）不良的。",
+          "audio": "data/audio/vocab/toxic.mp3"
+        },
+        {
+          "word": "mortgage",
+          "phonetic": "/ˈmɔːrgɪdʒ/",
+          "pos": "n.",
+          "definition": "A legal agreement by which a bank or other creditor lends money at interest in exchange for taking title of the debtor's property. 抵押贷款，按揭。",
+          "audio": "data/audio/vocab/mortgage.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Central banks around the world were forced to intervene, injecting billions of dollars into the markets to maintain liquidity. Despite these efforts, the uncertainty regarding the extent of the losses persisted. The crisis highlighted the complex and often opaque nature of modern financial instruments, which had spread risk throughout the global economy rather than containing it.",
+      "translation": "世界各地的中央银行被迫干预，向市场注入数十亿美元以维持流动性。尽管做出了这些努力，关于损失程度的不确定性依然存在。这场危机突显了现代金融工具复杂且往往不透明的本质，这些工具将风险扩散到了整个全球经济，而不是将其控制住。",
+      "vocab": [
+        {
+          "word": "intervene",
+          "phonetic": "/ˌɪntəˈviːn/",
+          "pos": "v.",
+          "definition": "Come between so as to prevent or alter a result or course of events. 干预，介入。",
+          "audio": "data/audio/vocab/intervene.mp3"
+        },
+        {
+          "word": "liquidity",
+          "phonetic": "/lɪˈkwɪdəti/",
+          "pos": "n.",
+          "definition": "The availability of liquid assets to a market or company. 流动性。",
+          "audio": "data/audio/vocab/liquidity.mp3"
+        },
+        {
+          "word": "opaque",
+          "phonetic": "/əʊˈpeɪk/",
+          "pos": "adj.",
+          "definition": "Not able to be seen through; not transparent. 不透明的，晦涩的。",
+          "audio": "data/audio/vocab/opaque.mp3"
+        }
+      ]
+    },
+    {
+      "text": "By the end of the year, major investment banks were reporting significant write-downs, and consumer confidence plummeted. This period marked the beginning of a recession that would eventually rival the Great Depression in severity. The term 'subprime' became a household word, symbolizing the dangers of excessive leverage and lax regulatory oversight.",
+      "translation": "到年底，主要投资银行报告了巨额资产减记，消费者信心骤降。这一时期标志着一场严重程度最终将与大萧条相匹敌的衰退的开始。“次贷”一词变得家喻户晓，象征着过度杠杆化和监管松懈的危险。",
+      "vocab": [
+        {
+          "word": "plummeted",
+          "phonetic": "/ˈplʌmɪtɪd/",
+          "pos": "v.",
+          "definition": "Fall or drop straight down at high speed. 暴跌，骤降。",
+          "audio": "data/audio/vocab/plummeted.mp3"
+        },
+        {
+          "word": "leverage",
+          "phonetic": "/ˈliːvərɪdʒ/",
+          "pos": "n.",
+          "definition": "The use of borrowed capital for (an investment), expecting the profits made to be greater than the interest payable. 杠杆作用，举债经营。",
+          "audio": "data/audio/vocab/leverage.mp3"
+        },
+        {
+          "word": "oversight",
+          "phonetic": "/ˈəʊvəsaɪt/",
+          "pos": "n.",
+          "definition": "The action of overseeing something. 监管，监督。",
+          "audio": "data/audio/vocab/oversight.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "2000_tec_02",
+  "year": "2000",
+  "category": "Technology",
+  "title": "Y2K: Lessons from the Millennium Bug",
+  "title_zh": "千年虫：来自千禧年漏洞的教训",
+  "source": "Scientific American",
+  "chunks": [
+    {
+      "text": "The transition to the year 2000 brought widespread anxiety about potential computer malfunctions known as the Y2K bug. Early programmers had used two-digit year codes to conserve memory, inadvertently creating a vulnerability that threatened critical infrastructure worldwide. Governments and corporations invested heavily in remediation efforts.",
+      "translation": "进入2000年的过渡带来了对被称为千年虫的潜在计算机故障的广泛焦虑。早期程序员使用两位数的年份代码来节省内存，无意中造成了一个威胁全球关键基础设施的漏洞。各国政府和企业在修复工作上投入了大量资金。",
+      "vocab": [
+        {
+          "word": "malfunction",
+          "phonetic": "/mælˈfʌŋkʃn/",
+          "pos": "n.",
+          "definition": "A failure to function normally. 故障；失灵。",
+          "audio": "data/audio/vocab/malfunction.mp3"
+        },
+        {
+          "word": "inadvertently",
+          "phonetic": "/ˌɪnədˈvɜːtəntli/",
+          "pos": "adv.",
+          "definition": "Without intention; accidentally. 无意地；不经意地。",
+          "audio": "data/audio/vocab/inadvertently.mp3"
+        },
+        {
+          "word": "remediation",
+          "phonetic": "/rɪˌmiːdiˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of remedying something. 补救；修复。",
+          "audio": "data/audio/vocab/remediation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Software engineers worked tirelessly to identify and correct flawed code before the midnight deadline. Financial institutions, power grids, and transportation networks underwent rigorous testing to ensure operational continuity. The collaborative response demonstrated humanity's capacity to address technological challenges through coordinated action.",
+      "translation": "软件工程师们不知疲倦地工作，在午夜截止日期前识别和纠正有缺陷的代码。金融机构、电网和交通网络都进行了严格的测试，以确保运营的连续性。这次协作响应展示了人类通过协调行动应对技术挑战的能力。",
+      "vocab": [
+        {
+          "word": "tirelessly",
+          "phonetic": "/ˈtaɪələsli/",
+          "pos": "adv.",
+          "definition": "With great effort and without giving up. 不知疲倦地；孜孜不倦地。",
+          "audio": "data/audio/vocab/tirelessly.mp3"
+        },
+        {
+          "word": "rigorous",
+          "phonetic": "/ˈrɪɡərəs/",
+          "pos": "adj.",
+          "definition": "Extremely thorough and careful. 严格的；缜密的。",
+          "audio": "data/audio/vocab/rigorous.mp3"
+        },
+        {
+          "word": "continuity",
+          "phonetic": "/ˌkɒntɪˈnjuːəti/",
+          "pos": "n.",
+          "definition": "The unbroken and consistent existence of something. 连续性；持续性。",
+          "audio": "data/audio/vocab/continuity.mp3"
+        }
+      ]
+    },
+    {
+      "text": "When January 1st arrived with minimal disruption, some critics dismissed Y2K preparations as overblown hysteria. Yet experts argued that the smooth transition vindicated the massive investment in prevention. The episode highlighted the growing dependence of modern society on digital systems and the importance of proactive maintenance.",
+      "translation": "当1月1日到来时几乎没有造成中断，一些批评者将千年虫的准备工作斥为过度的歇斯底里。然而专家们认为，平稳的过渡证明了在预防方面的巨额投资是值得的。这一事件凸显了现代社会对数字系统日益增长的依赖，以及主动维护的重要性。",
+      "vocab": [
+        {
+          "word": "disruption",
+          "phonetic": "/dɪsˈrʌpʃn/",
+          "pos": "n.",
+          "definition": "Disturbance or problems that interrupt an activity. 中断；扰乱。",
+          "audio": "data/audio/vocab/disruption.mp3"
+        },
+        {
+          "word": "vindicate",
+          "phonetic": "/ˈvɪndɪkeɪt/",
+          "pos": "v.",
+          "definition": "To show or prove to be right or justified. 证明…正确；为…辩护。",
+          "audio": "data/audio/vocab/vindicate.mp3"
+        },
+        {
+          "word": "proactive",
+          "phonetic": "/prəʊˈæktɪv/",
+          "pos": "adj.",
+          "definition": "Creating or controlling a situation rather than responding to it. 主动的；积极的。",
+          "audio": "data/audio/vocab/proactive.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_tec_02_full.mp3"
+}

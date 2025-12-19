@@ -1,0 +1,92 @@
+{
+  "id": "2000_edu_03",
+  "year": "2000",
+  "category": "Education",
+  "title": "The Digital Divide in Educational Access",
+  "title_zh": "教育机会中的数字鸿沟",
+  "source": "Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "The dawn of the internet age revealed stark disparities in educational technology access across socioeconomic boundaries. Affluent schools equipped classrooms with computers and high-speed connections, while underfunded institutions struggled with obsolete equipment. This digital divide threatened to perpetuate existing inequalities in academic achievement.",
+      "translation": "互联网时代的来临揭示了不同社会经济阶层在教育技术获取方面的显著差距。富裕的学校为教室配备了计算机和高速网络连接，而资金不足的机构则在使用过时的设备中挣扎。这种数字鸿沟有可能使学业成就方面的现有不平等长期存在。",
+      "vocab": [
+        {
+          "word": "disparity",
+          "phonetic": "/dɪˈspærəti/",
+          "pos": "n.",
+          "definition": "A great difference or inequality. 差距；不平等。",
+          "audio": "data/audio/vocab/disparity.mp3"
+        },
+        {
+          "word": "affluent",
+          "phonetic": "/ˈæfluənt/",
+          "pos": "adj.",
+          "definition": "Having a great deal of money; wealthy. 富裕的；富足的。",
+          "audio": "data/audio/vocab/affluent.mp3"
+        },
+        {
+          "word": "perpetuate",
+          "phonetic": "/pəˈpetʃueɪt/",
+          "pos": "v.",
+          "definition": "To make something continue indefinitely. 使永久化；使持续。",
+          "audio": "data/audio/vocab/perpetuate.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Educators recognized that computer literacy had become essential for workforce preparation in the knowledge economy. Students lacking technological proficiency faced diminished prospects in an increasingly competitive job market. Policymakers debated various strategies to bridge this gap, including subsidized equipment programs and expanded infrastructure investment.",
+      "translation": "教育工作者认识到，在知识经济中，计算机素养已成为劳动力培养的必备技能。缺乏技术熟练度的学生在竞争日益激烈的就业市场中面临着前景黯淡的困境。政策制定者就缩小这一差距的各种策略进行了辩论，包括设备补贴计划和扩大基础设施投资。",
+      "vocab": [
+        {
+          "word": "literacy",
+          "phonetic": "/ˈlɪtərəsi/",
+          "pos": "n.",
+          "definition": "Competence or knowledge in a specified area. 素养；读写能力。",
+          "audio": "data/audio/vocab/literacy.mp3"
+        },
+        {
+          "word": "proficiency",
+          "phonetic": "/prəˈfɪʃnsi/",
+          "pos": "n.",
+          "definition": "A high degree of competence or skill. 熟练；精通。",
+          "audio": "data/audio/vocab/proficiency.mp3"
+        },
+        {
+          "word": "subsidize",
+          "phonetic": "/ˈsʌbsɪdaɪz/",
+          "pos": "v.",
+          "definition": "To support financially with a subsidy. 补贴；资助。",
+          "audio": "data/audio/vocab/subsidize.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Community organizations launched initiatives to provide technology training for disadvantaged youth. Libraries emerged as crucial access points, offering free internet connectivity to those without home computers. These grassroots efforts complemented governmental programs aimed at democratizing digital education resources.",
+      "translation": "社区组织发起了为弱势青年提供技术培训的倡议。图书馆成为重要的接入点，为没有家用电脑的人提供免费的互联网连接。这些基层努力补充了旨在使数字教育资源民主化的政府项目。",
+      "vocab": [
+        {
+          "word": "initiative",
+          "phonetic": "/ɪˈnɪʃətɪv/",
+          "pos": "n.",
+          "definition": "A new plan or action to improve something. 倡议；主动性。",
+          "audio": "data/audio/vocab/initiative.mp3"
+        },
+        {
+          "word": "connectivity",
+          "phonetic": "/ˌkɒnekˈtɪvəti/",
+          "pos": "n.",
+          "definition": "The state of being connected to the internet. 连通性；网络连接。",
+          "audio": "data/audio/vocab/connectivity.mp3"
+        },
+        {
+          "word": "democratize",
+          "phonetic": "/dɪˈmɒkrətaɪz/",
+          "pos": "v.",
+          "definition": "To make accessible to everyone. 使民主化；使大众化。",
+          "audio": "data/audio/vocab/democratize.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2000_edu_03_full.mp3"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2011_eco_01",
+  "year": "2011",
+  "category": "Economy",
+  "title": "The Emergence of the Sharing Economy",
+  "title_zh": "共享经济的兴起",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "In 2011, the global market witnessed the disruptive potential of the sharing economy, a model facilitated by sophisticated digital platforms. Companies like Airbnb and Uber began to leverage underutilized assets, allowing individuals to monetize everything from spare rooms to private vehicles. This shift represented a fundamental departure from traditional ownership-based consumption, driven by the increasing ubiquity of smartphones.",
+      "translation": "2011年，全球市场见证了共享经济的颠覆性潜力，这是一种由复杂的数字平台促成的模式。Airbnb和Uber等公司开始利用未充分利用的资产，允许个人将从空闲房间到私家车的一切资源变现。这一转变代表了对传统基于所有权的消费模式的根本背离，并由智能手机的日益普及所推动。",
+      "vocab": [
+        {
+          "word": "disruptive",
+          "phonetic": "/dɪsˈrʌptɪv/",
+          "pos": "adj.",
+          "definition": "Causing radical change in an industry. 颠覆性的。",
+          "audio": "data/audio/vocab/disruptive.mp3"
+        },
+        {
+          "word": "monetize",
+          "phonetic": "/ˈmʌnɪtaɪz/",
+          "pos": "v.",
+          "definition": "Convert into or express in the form of currency. 变现，货币化。",
+          "audio": "data/audio/vocab/monetize.mp3"
+        },
+        {
+          "word": "ubiquity",
+          "phonetic": "/juːˈbɪkwəti/",
+          "pos": "n.",
+          "definition": "The state of being everywhere at once. 普遍存在。",
+          "audio": "data/audio/vocab/ubiquity.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_01_chunk_0.mp3"
+    },
+    {
+      "text": "Advocates of this peer-to-peer model emphasized its environmental benefits, citing reduced waste and optimized resource allocation. By sharing existing products, consumers could enjoy lower costs while contributing to a more sustainable future. However, this rapid expansion also triggered intense scrutiny from regulators who worried about the lack of standardized safety measures and fair labor practices.",
+      "translation": "这种点对点模式的倡导者强调了其环境效益，理由是减少了浪费并优化了资源配置。通过共享现有产品，消费者在享受更低成本的同时，也为更可持续的未来做出了贡献。然而，这种快速扩张也引起了监管机构的严密审查，他们担心缺乏标准化的安全措施和公平的劳动实践。",
+      "vocab": [
+        {
+          "word": "allocation",
+          "phonetic": "/ˌæləˈkeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of distributing resources. 配置，分配。",
+          "audio": "data/audio/vocab/allocation.mp3"
+        },
+        {
+          "word": "scrutiny",
+          "phonetic": "/ˈskruːtəni/",
+          "pos": "n.",
+          "definition": "Critical observation or examination. 审查，监视。",
+          "audio": "data/audio/vocab/scrutiny.mp3"
+        },
+        {
+          "word": "standardized",
+          "phonetic": "/ˈstændədaɪzd/",
+          "pos": "adj.",
+          "definition": "Made to conform to a standard. 标准化的。",
+          "audio": "data/audio/vocab/standardized.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_01_chunk_1.mp3"
+    },
+    {
+      "text": "Despite these controversies, the decentralized nature of the sharing economy proved resilient during economic fluctuations. It empowered ordinary citizens to supplement their income and fostered a new culture of digital trust among strangers. As 2011 concluded, it was clear that these platforms were not just temporary trends but were destined to reshape the global economic landscape.",
+      "translation": "尽管存在这些争议，共享经济的去中心化特质在经济波动中表现出了韧性。它赋予了普通公民增加收入的能力，并在陌生人之间培养了一种新的数字信任文化。随着2011年的结束，显而易见的是，这些平台不仅仅是暂时的趋势，而是注定要重塑全球经济格局。",
+      "vocab": [
+        {
+          "word": "resilient",
+          "phonetic": "/rɪˈzɪliənt/",
+          "pos": "adj.",
+          "definition": "Able to withstand or recover quickly from difficult conditions. 有韧性的，复原力强的。",
+          "audio": "data/audio/vocab/resilient.mp3"
+        },
+        {
+          "word": "fluctuations",
+          "phonetic": "/ˌflʌktʃuˈeɪʃnz/",
+          "pos": "n.",
+          "definition": "Irregular rising and falling in number or amount. 波动。",
+          "audio": "data/audio/vocab/fluctuations.mp3"
+        },
+        {
+          "word": "supplement",
+          "phonetic": "/ˈsʌplɪmənt/",
+          "pos": "v.",
+          "definition": "Add an extra element or amount to. 补充，增补。",
+          "audio": "data/audio/vocab/supplement.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2011_eco_01_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2011_eco_01_full.mp3"
+}

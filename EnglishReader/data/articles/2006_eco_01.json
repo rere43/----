@@ -1,0 +1,92 @@
+{
+  "id": "2006_eco_01",
+  "year": "2006",
+  "category": "Economy",
+  "title": "Global Growth Masks Rising Imbalances",
+  "title_zh": "全球增长掩盖失衡上升",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "Global output in 2006 showed notable resilience as trade flows broadened and consumer demand stayed firm. Many exporters posted large current-account surplus figures, yet policymakers worried that commodity-price volatility could erode confidence.",
+      "translation": "2006年全球产出表现出显著的韧性，贸易流动扩大，消费者需求保持稳健。许多出口国出现了巨大的经常账户顺差，但政策制定者担心大宗商品价格波动会削弱信心。",
+      "vocab": [
+        {
+          "word": "resilience",
+          "phonetic": "/rɪˈzɪliəns/",
+          "pos": "n.",
+          "definition": "The ability to recover quickly. 韧性；恢复力。",
+          "audio": "data/audio/vocab/resilience.mp3"
+        },
+        {
+          "word": "surplus",
+          "phonetic": "/ˈsɜːpləs/",
+          "pos": "n.",
+          "definition": "An amount more than what is needed. 剩余；顺差。",
+          "audio": "data/audio/vocab/surplus.mp3"
+        },
+        {
+          "word": "volatility",
+          "phonetic": "/ˌvɒləˈtɪləti/",
+          "pos": "n.",
+          "definition": "The state of rapid change. 波动性。",
+          "audio": "data/audio/vocab/volatility.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Across the United States and parts of Europe, housing prices climbed, fueled by cheap credit and aggressive leverage among lenders. The spread of complex mortgage products encouraged speculation and made household balance sheets more fragile.",
+      "translation": "在美国以及欧洲部分地区，房价上涨，在廉价信贷和放贷机构激进杠杆的推动下攀升。复杂的抵押贷款产品的普及鼓励了投机，并使家庭资产负债表更加脆弱。",
+      "vocab": [
+        {
+          "word": "leverage",
+          "phonetic": "/ˈliːvərɪdʒ/",
+          "pos": "n.",
+          "definition": "The use of borrowed funds to increase returns. 杠杆作用。",
+          "audio": "data/audio/vocab/leverage.mp3"
+        },
+        {
+          "word": "mortgage",
+          "phonetic": "/ˈmɔːɡɪdʒ/",
+          "pos": "n.",
+          "definition": "A loan secured by property. 抵押贷款。",
+          "audio": "data/audio/vocab/mortgage.mp3"
+        },
+        {
+          "word": "speculation",
+          "phonetic": "/ˌspekjəˈleɪʃn/",
+          "pos": "n.",
+          "definition": "Risky trading based on expectations. 投机。",
+          "audio": "data/audio/vocab/speculation.mp3"
+        }
+      ]
+    },
+    {
+      "text": "International institutions urged gradual rebalancing so deficit and surplus economies could adjust without sharp shocks. They argued that fiscal prudence and higher savings would improve long-term sustainability.",
+      "translation": "国际机构敦促逐步再平衡，使顺差和逆差经济体能够在不出现剧烈冲击的情况下调整。他们认为，财政审慎和更高的储蓄将改善长期可持续性。",
+      "vocab": [
+        {
+          "word": "rebalancing",
+          "phonetic": "/ˌriːˈbælənsɪŋ/",
+          "pos": "n.",
+          "definition": "The act of restoring balance. 再平衡；调整。",
+          "audio": "data/audio/vocab/rebalancing.mp3"
+        },
+        {
+          "word": "prudence",
+          "phonetic": "/ˈpruːdəns/",
+          "pos": "n.",
+          "definition": "Careful and sensible judgment. 审慎；谨慎。",
+          "audio": "data/audio/vocab/prudence.mp3"
+        },
+        {
+          "word": "sustainability",
+          "phonetic": "/səˌsteɪnəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The ability to be maintained over time. 可持续性。",
+          "audio": "data/audio/vocab/sustainability.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2006_eco_01_full.mp3"
+}

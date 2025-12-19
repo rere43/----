@@ -1,0 +1,92 @@
+{
+  "id": "2004_env_04",
+  "year": "2004",
+  "category": "Environment",
+  "title": "Indian Ocean Tsunami Devastates Coastal Communities",
+  "title_zh": "印度洋海啸摧毁沿海社区",
+  "source": "Nature",
+  "chunks": [
+    {
+      "text": "The catastrophic Indian Ocean tsunami of December 2004 claimed approximately 230,000 lives across multiple nations, ranking among history's deadliest natural disasters. A massive undersea earthquake triggered waves that traveled thousands of kilometers, devastating coastal communities from Indonesia to East Africa. The disaster exposed critical gaps in early warning systems for oceanic hazards.",
+      "translation": "2004年12月的灾难性印度洋海啸在多个国家夺走了约23万人的生命，是历史上最致命的自然灾害之一。一场大规模海底地震引发的海浪传播了数千公里，从印度尼西亚到东非的沿海社区遭到毁灭性打击。这场灾难暴露了海洋灾害预警系统的关键缺陷。",
+      "vocab": [
+        {
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "definition": "Causing sudden great damage. 灾难性的；毁灭性的。",
+          "audio": "data/audio/vocab/catastrophic.mp3"
+        },
+        {
+          "word": "undersea",
+          "phonetic": "/ˌʌndəˈsiː/",
+          "pos": "adj.",
+          "definition": "Situated below the sea surface. 海底的；海面下的。",
+          "audio": "data/audio/vocab/undersea.mp3"
+        },
+        {
+          "word": "hazard",
+          "phonetic": "/ˈhæzəd/",
+          "pos": "n.",
+          "definition": "A danger or risk. 危险；风险。",
+          "audio": "data/audio/vocab/hazard.mp3"
+        }
+      ]
+    },
+    {
+      "text": "International relief efforts mobilized unprecedented resources as governments and organizations rushed aid to affected regions. Logistical challenges complicated distribution of supplies to remote and devastated areas lacking functional infrastructure. The humanitarian response demonstrated both remarkable global solidarity and persistent coordination difficulties.",
+      "translation": "国际救援工作调动了前所未有的资源，各国政府和组织争相向受灾地区提供援助。后勤挑战使向缺乏功能性基础设施的偏远和受灾地区分发物资变得复杂。人道主义响应既展示了非凡的全球团结，也显示出持续存在的协调困难。",
+      "vocab": [
+        {
+          "word": "mobilize",
+          "phonetic": "/ˈməʊbɪlaɪz/",
+          "pos": "v.",
+          "definition": "To organize for a purpose. 动员；调动。",
+          "audio": "data/audio/vocab/mobilize.mp3"
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃər/",
+          "pos": "n.",
+          "definition": "Basic physical structures needed. 基础设施。",
+          "audio": "data/audio/vocab/infrastructure.mp3"
+        },
+        {
+          "word": "solidarity",
+          "phonetic": "/ˌsɒlɪˈdærəti/",
+          "pos": "n.",
+          "definition": "Unity based on common interests. 团结；一致。",
+          "audio": "data/audio/vocab/solidarity.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Scientists emphasized that effective warning networks could have dramatically reduced casualties by providing evacuation time. Governments subsequently invested substantially in regional tsunami detection and alert systems. The tragedy prompted renewed attention to disaster preparedness and the vulnerability of densely populated coastal zones worldwide.",
+      "translation": "科学家们强调，有效的预警网络可以通过提供疏散时间来大幅减少伤亡。各国政府随后大量投资于区域海啸探测和警报系统。这场悲剧促使人们重新关注灾害防备以及全球人口密集沿海地区的脆弱性。",
+      "vocab": [
+        {
+          "word": "evacuation",
+          "phonetic": "/ɪˌvækjuˈeɪʃn/",
+          "pos": "n.",
+          "definition": "The action of leaving a dangerous place. 疏散；撤离。",
+          "audio": "data/audio/vocab/evacuation.mp3"
+        },
+        {
+          "word": "detection",
+          "phonetic": "/dɪˈtekʃn/",
+          "pos": "n.",
+          "definition": "The action of discovering something. 探测；发现。",
+          "audio": "data/audio/vocab/detection.mp3"
+        },
+        {
+          "word": "preparedness",
+          "phonetic": "/prɪˈpeərɪdnəs/",
+          "pos": "n.",
+          "definition": "The state of being ready. 准备状态；防备。",
+          "audio": "data/audio/vocab/preparedness.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2004_env_04_full.mp3"
+}

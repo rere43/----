@@ -1,0 +1,92 @@
+{
+  "id": "2003_eco_01",
+  "year": "2003",
+  "category": "Economy",
+  "title": "SARS Disrupts Global Economic Activity",
+  "title_zh": "非典扰乱全球经济活动",
+  "source": "The Economist",
+  "chunks": [
+    {
+      "text": "The emergence of Severe Acute Respiratory Syndrome in early 2003 demonstrated how infectious disease outbreaks could rapidly destabilize economic systems in an interconnected world. Travel restrictions and quarantine measures severely impacted tourism, aviation, and hospitality industries across Asia. Consumer confidence plummeted as fear of contagion kept shoppers away from public spaces.",
+      "translation": "2003年初严重急性呼吸系统综合症的出现表明，在一个相互关联的世界中，传染病爆发可以迅速破坏经济系统。旅行限制和隔离措施严重影响了整个亚洲的旅游、航空和酒店业。由于对传染的恐惧使购物者远离公共场所，消费者信心急剧下降。",
+      "vocab": [
+        {
+          "word": "destabilize",
+          "phonetic": "/diːˈsteɪbəlaɪz/",
+          "pos": "v.",
+          "definition": "To upset the stability of something. 破坏稳定；动摇。",
+          "audio": "data/audio/vocab/destabilize.mp3"
+        },
+        {
+          "word": "quarantine",
+          "phonetic": "/ˈkwɒrəntiːn/",
+          "pos": "n.",
+          "definition": "Isolation to prevent disease spread. 隔离；检疫。",
+          "audio": "data/audio/vocab/quarantine.mp3"
+        },
+        {
+          "word": "contagion",
+          "phonetic": "/kənˈteɪdʒən/",
+          "pos": "n.",
+          "definition": "The spreading of disease by contact. 传染；蔓延。",
+          "audio": "data/audio/vocab/contagion.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Supply chains experienced significant disruption as factories suspended operations and workers remained home. International businesses reconsidered their dependence on concentrated manufacturing hubs vulnerable to localized crises. The outbreak highlighted the fragility of just-in-time production systems that minimized inventory buffers.",
+      "translation": "随着工厂暂停运营和工人居家隔离，供应链受到严重干扰。国际企业重新考虑其对容易受到局部危机影响的集中制造中心的依赖。此次疫情凸显了将库存缓冲降至最低的准时制生产系统的脆弱性。",
+      "vocab": [
+        {
+          "word": "disruption",
+          "phonetic": "/dɪsˈrʌpʃn/",
+          "pos": "n.",
+          "definition": "Disturbance that interrupts activity. 中断；扰乱。",
+          "audio": "data/audio/vocab/disruption.mp3"
+        },
+        {
+          "word": "vulnerability",
+          "phonetic": "/ˌvʌlnərəˈbɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being easily harmed. 脆弱性；易受伤害。",
+          "audio": "data/audio/vocab/vulnerability.mp3"
+        },
+        {
+          "word": "fragility",
+          "phonetic": "/frəˈdʒɪləti/",
+          "pos": "n.",
+          "definition": "The quality of being easily broken. 脆弱；易碎。",
+          "audio": "data/audio/vocab/fragility.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Governments implemented emergency fiscal measures to support affected industries and maintain employment. The crisis accelerated adoption of remote communication technologies as organizations sought alternatives to face-to-face interaction. Economists noted that the episode provided valuable lessons about pandemic preparedness that unfortunately went largely unheeded.",
+      "translation": "各国政府实施了紧急财政措施来支持受影响的行业并维持就业。随着各组织寻求面对面互动的替代方案，这场危机加速了远程通信技术的采用。经济学家指出，这一事件为大流行病防备提供了宝贵的经验教训，但不幸的是，这些教训在很大程度上没有被重视。",
+      "vocab": [
+        {
+          "word": "fiscal",
+          "phonetic": "/ˈfɪskl/",
+          "pos": "adj.",
+          "definition": "Relating to government revenue and spending. 财政的；国库的。",
+          "audio": "data/audio/vocab/fiscal.mp3"
+        },
+        {
+          "word": "accelerate",
+          "phonetic": "/əkˈseləreɪt/",
+          "pos": "v.",
+          "definition": "To increase speed or rate. 加速；加快。",
+          "audio": "data/audio/vocab/accelerate.mp3"
+        },
+        {
+          "word": "unheeded",
+          "phonetic": "/ʌnˈhiːdɪd/",
+          "pos": "adj.",
+          "definition": "Not paid attention to. 未被注意的；被忽视的。",
+          "audio": "data/audio/vocab/unheeded.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2003_eco_01_full.mp3"
+}

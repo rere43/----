@@ -1,0 +1,92 @@
+{
+  "id": "2010_edu_03",
+  "year": "2010",
+  "category": "Education",
+  "title": "Common Core Standards Adopted",
+  "title_zh": "共同核心标准被采纳",
+  "source": "The Washington Post",
+  "chunks": [
+    {
+      "text": "In 2010, the United States embarked on a major educational reform initiative with the release of the Common Core State Standards. The goal was to establish consistent academic benchmarks across states for English language arts and mathematics. Proponents argued that these standards would ensure all students were prepared for college and careers, regardless of where they lived.",
+      "translation": "2010年，随着《共同核心州立标准》的发布，美国开始了一项重大的教育改革倡议。目标是为英语语言艺术和数学建立跨州一致的学术基准。支持者认为，这些标准将确保所有学生，无论居住在何处，都能为大学和职业生涯做好准备。",
+      "vocab": [
+        {
+          "word": "benchmarks",
+          "phonetic": "/ˈbentʃmɑːks/",
+          "pos": "n.",
+          "definition": "A standard or point of reference against which things may be compared or assessed. 基准，标准。",
+          "audio": "data/audio/vocab/benchmarks.mp3"
+        },
+        {
+          "word": "consistent",
+          "phonetic": "/kənˈsɪstənt/",
+          "pos": "adj.",
+          "definition": "Acting or done in the same way over time, especially so as to be fair or accurate. 一致的，始终如一的。",
+          "audio": "data/audio/vocab/consistent.mp3"
+        },
+        {
+          "word": "regardless",
+          "phonetic": "/rɪˈgɑːdləs/",
+          "pos": "adv.",
+          "definition": "Without paying attention to the present situation; despite the prevailing circumstances. 不管，不顾。",
+          "audio": "data/audio/vocab/regardless.mp3"
+        }
+      ]
+    },
+    {
+      "text": "The adoption of the standards was swift, with over 40 states signing on within months. However, the implementation faced significant challenges and backlash. Critics raised concerns about federal overreach, the appropriateness of the curriculum, and the increased reliance on standardized testing to evaluate student and teacher performance.",
+      "translation": "标准的采用非常迅速，几个月内就有超过40个州签署加入。然而，实施面临着重大挑战和强烈反对。批评者对联邦过度干预、课程的适当性以及更加依赖标准化考试来评估学生和教师的表现提出了担忧。",
+      "vocab": [
+        {
+          "word": "backlash",
+          "phonetic": "/ˈbæklæʃ/",
+          "pos": "n.",
+          "definition": "A strong and adverse reaction by a large number of people, especially to a social or political development. 强烈反对，反冲。",
+          "audio": "data/audio/vocab/backlash.mp3"
+        },
+        {
+          "word": "overreach",
+          "phonetic": "/ˌəʊvəˈriːtʃ/",
+          "pos": "n.",
+          "definition": "The act of going beyond what is allowed or intended. 过度延伸，越权。",
+          "audio": "data/audio/vocab/overreach.mp3"
+        },
+        {
+          "word": "appropriateness",
+          "phonetic": "/əˈprəʊpriətnəs/",
+          "pos": "n.",
+          "definition": "The quality of being suitable or proper in the circumstances. 适当性，适宜性。",
+          "audio": "data/audio/vocab/appropriateness.mp3"
+        }
+      ]
+    },
+    {
+      "text": "Despite the controversy, the Common Core initiative sparked a national conversation about educational quality and equity. It prompted the development of new teaching materials and assessment tools. While the long-term impact remains debated, it represented a significant attempt to modernize and unify the American education system.",
+      "translation": "尽管存在争议，共同核心倡议引发了关于教育质量和公平的全国性对话。它促使开发了新的教材和评估工具。虽然长期影响仍有争议，但它代表了现代化和统一美国教育体系的一次重大尝试。",
+      "vocab": [
+        {
+          "word": "equity",
+          "phonetic": "/ˈekwəti/",
+          "pos": "n.",
+          "definition": "The quality of being fair and impartial. 公平，公正。",
+          "audio": "data/audio/vocab/equity.mp3"
+        },
+        {
+          "word": "prompted",
+          "phonetic": "/ˈprɒmptɪd/",
+          "pos": "v.",
+          "definition": "Cause or bring about (an action or feeling). 促使，激起。",
+          "audio": "data/audio/vocab/prompted.mp3"
+        },
+        {
+          "word": "unify",
+          "phonetic": "/ˈjuːnɪfaɪ/",
+          "pos": "v.",
+          "definition": "Make or become united, uniform, or whole. 统一，使一致。",
+          "audio": "data/audio/vocab/unify.mp3"
+        }
+      ]
+    }
+  ],
+  "audio": "data/audio/articles/2010_edu_03_full.mp3"
+}

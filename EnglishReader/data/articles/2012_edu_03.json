@@ -1,0 +1,95 @@
+{
+  "id": "2012_edu_03",
+  "year": "2012",
+  "category": "Education",
+  "title": "The Digital Disruption of Higher Education",
+  "title_zh": "高等教育的数字化颠覆",
+  "source": "The Chronicle of Higher Education",
+  "chunks": [
+    {
+      "text": "In 2012, higher education reached a critical juncture as the popularity of Massive Open Online Courses (MOOCs) reached an all-time high. Major platforms like Coursera and edX, backed by prestigious universities, offered thousands of free courses to a global audience. This movement aimed to democratize access to elite knowledge, challenging the traditional paradigm of the brick-and-mortar classroom.",
+      "translation": "2012年，随着大规模在线开放课程（MOOCs）的普及达到历史最高点，高等教育到了一个关键时刻。在名牌大学的支持下，Coursera和edX等主要平台向全球受众提供了数千门免费课程。这一运动旨在使获取精英知识的机会大众化，挑战了传统实体课堂的范式。",
+      "vocab": [
+        {
+          "word": "juncture",
+          "phonetic": "/ˈdʒʌŋktʃər/",
+          "pos": "n.",
+          "definition": "A particular point in events or time. 关头，时刻。",
+          "audio": "data/audio/vocab/juncture.mp3"
+        },
+        {
+          "word": "prestigious",
+          "phonetic": "/preˈstɪdʒəs/",
+          "pos": "adj.",
+          "definition": "Inspiring respect and admiration; having high status. 有声望的。",
+          "audio": "data/audio/vocab/prestigious.mp3"
+        },
+        {
+          "word": "paradigm",
+          "phonetic": "/ˈpærədaɪm/",
+          "pos": "n.",
+          "definition": "A typical example or pattern of something; a model. 范式，典范。",
+          "audio": "data/audio/vocab/paradigm.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_edu_03_chunk_0.mp3"
+    },
+    {
+      "text": "While proponents hailed MOOCs as a solution to the rising cost of college tuition and a tool for lifelong learning, critics raised concerns about their effectiveness. They pointed to extremely low completion rates and the lack of personalized interaction between instructors and students. The debate intensified over whether online certificates could ever truly substitute for a traditional degree in the professional labor market.",
+      "translation": "尽管支持者称赞MOOC是解决不断上涨的大学学费问题的方案以及终身学习的工具，但批评者对其有效性提出了担忧。他们指出完成率极低，且导师与学生之间缺乏个性化互动。关于在线证书是否能真正替代专业劳动力市场中的传统学位，争论日益激烈。",
+      "vocab": [
+        {
+          "word": "tuition",
+          "phonetic": "/tjuˈɪʃn/",
+          "pos": "n.",
+          "definition": "A sum of money charged for teaching or instruction by a school, college, or university. 学费。",
+          "audio": "data/audio/vocab/tuition.mp3"
+        },
+        {
+          "word": "intensified",
+          "phonetic": "/ɪnˈtensɪfaɪd/",
+          "pos": "v.",
+          "definition": "Become or make more intense. 加剧。",
+          "audio": "data/audio/vocab/intensified.mp3"
+        },
+        {
+          "word": "substitute",
+          "phonetic": "/ˈsʌbstɪtjuːt/",
+          "pos": "v.",
+          "definition": "Use or add in place of. 替代。",
+          "audio": "data/audio/vocab/substitute.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_edu_03_chunk_1.mp3"
+    },
+    {
+      "text": "Despite the skepticism, 2012 was a transformative year that forced academic institutions to embrace digital innovation. Many universities began to integrate blended learning models, combining online resources with in-person seminars to enhance student engagement. This period marked the beginning of a fundamental shift towards more flexible, technology-driven educational systems adapted to the needs of the 21st century.",
+      "translation": "尽管存在怀疑，2012年仍是具有变革意义的一年，它迫使学术机构拥抱数字创新。许多大学开始整合混合学习模式，将在线资源与面对面研讨会相结合，以提高学生的参与度。这一时期标志着高等教育向更灵活、由技术驱动的教育体系转变的开始，以适应21世纪的需求。",
+      "vocab": [
+        {
+          "word": "skepticism",
+          "phonetic": "/ˈskeptɪsɪzəm/",
+          "pos": "n.",
+          "definition": "A skeptical attitude; doubt as to the truth of something. 怀疑。",
+          "audio": "data/audio/vocab/skepticism.mp3"
+        },
+        {
+          "word": "transformative",
+          "phonetic": "/trænsˈfɔːmətɪv/",
+          "pos": "adj.",
+          "definition": "Causing a marked change in someone or something. 变革性的。",
+          "audio": "data/audio/vocab/transformative.mp3"
+        },
+        {
+          "word": "seminars",
+          "phonetic": "/ˈsemɪnɑːrz/",
+          "pos": "n.",
+          "definition": "Classes at a college or university in which a topic is discussed by a teacher and a small group of students. 研讨会。",
+          "audio": "data/audio/vocab/seminars.mp3"
+        }
+      ],
+      "audio": "data/audio/articles/2012_edu_03_chunk_2.mp3"
+    }
+  ],
+  "audio": "data/audio/articles/2012_edu_03_full.mp3"
+}
