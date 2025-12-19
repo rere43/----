@@ -11,8 +11,18 @@ document.addEventListener('DOMContentLoaded', () => {
         modal: document.getElementById('vocabModal'),
         closeModal: document.querySelector('.close-modal'),
         vocabList: document.getElementById('vocabList'),
-        vocabAutoPlay: document.getElementById('vocabAutoPlay')
+        vocabAutoPlay: document.getElementById('vocabAutoPlay'),
+        fontIncrease: document.getElementById('fontIncrease'),
+        fontDecrease: document.getElementById('fontDecrease'),
+        fontSizeDisplay: document.getElementById('fontSizeDisplay'),
+        volumeSlider: document.getElementById('volumeSlider'),
+        volumeIcon: document.getElementById('volumeIcon')
     };
+
+    let globalVolume = 0.8;
+
+    const fontSizes = ['small', 'medium', 'large', 'xlarge'];
+    const fontSizeLabels = ['小', '中', '大', '特大'];
 
     let savedVocab = JSON.parse(localStorage.getItem('cet6_vocab')) || {};
     let history = JSON.parse(localStorage.getItem('cet6_history')) || {};
@@ -29,9 +39,51 @@ document.addEventListener('DOMContentLoaded', () => {
         if (autoPlaySetting !== null) {
             els.vocabAutoPlay.checked = autoPlaySetting === 'true';
         }
+        // 初始化字号
+        const savedFontSize = localStorage.getItem('font_size') || 'medium';
+        setFontSize(savedFontSize);
+        // 初始化音量
+        const savedVolume = localStorage.getItem('volume');
+        if (savedVolume !== null) {
+            globalVolume = parseFloat(savedVolume);
+            els.volumeSlider.value = globalVolume * 100;
+            updateVolumeIcon();
+        }
         setupEvents();
         loadManifest();
         updateVocabCount();
+    }
+
+    function setFontSize(size) {
+        const idx = fontSizes.indexOf(size);
+        if (idx === -1) return;
+        document.documentElement.setAttribute('data-font-size', size);
+        els.fontSizeDisplay.textContent = fontSizeLabels[idx];
+        localStorage.setItem('font_size', size);
+    }
+
+    function changeFontSize(delta) {
+        const current = document.documentElement.getAttribute('data-font-size') || 'medium';
+        const idx = fontSizes.indexOf(current);
+        const newIdx = Math.max(0, Math.min(fontSizes.length - 1, idx + delta));
+        setFontSize(fontSizes[newIdx]);
+    }
+
+    function setVolume(value) {
+        globalVolume = value;
+        if (currentAudio) currentAudio.volume = globalVolume;
+        localStorage.setItem('volume', globalVolume);
+        updateVolumeIcon();
+    }
+
+    function updateVolumeIcon() {
+        if (globalVolume === 0) {
+            els.volumeIcon.textContent = '🔇';
+        } else if (globalVolume < 0.5) {
+            els.volumeIcon.textContent = '🔉';
+        } else {
+            els.volumeIcon.textContent = '🔊';
+        }
     }
 
     function setupEvents() {
@@ -45,10 +97,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
         els.vocabAutoPlay.addEventListener('change', (e) => localStorage.setItem('vocab_autoplay', e.target.checked));
 
+        // 字号控制
+        els.fontIncrease.addEventListener('click', () => changeFontSize(1));
+        els.fontDecrease.addEventListener('click', () => changeFontSize(-1));
+
+        // 音量控制
+        els.volumeSlider.addEventListener('input', (e) => setVolume(e.target.value / 100));
+        els.volumeIcon.addEventListener('click', () => {
+            if (globalVolume > 0) {
+                els.volumeSlider.dataset.prevVolume = globalVolume;
+                setVolume(0);
+                els.volumeSlider.value = 0;
+            } else {
+                const prev = parseFloat(els.volumeSlider.dataset.prevVolume) || 0.8;
+                setVolume(prev);
+                els.volumeSlider.value = prev * 100;
+            }
+        });
+
         // 通用播放函数
         window.playAudio = (src) => {
             stopAllAudio();
             currentAudio = new Audio(src);
+            currentAudio.volume = globalVolume;
             currentAudio.play().catch(e => console.error(e));
         };
 
@@ -75,11 +146,16 @@ document.addEventListener('DOMContentLoaded', () => {
             const vocabWord = e.target.closest('.vocab-word');
             if (vocabWord) {
                 const data = JSON.parse(decodeURIComponent(vocabWord.dataset.tooltip));
-                if (currentSpeakingWord !== data.word) {
+                const isPlaying = currentAudio && !currentAudio.paused && !currentAudio.ended;
+                // 同一单词正在播放时，只刷新防抖计时器
+                if (currentSpeakingWord === data.word && isPlaying) {
+                    setSpeakingState(data.word);
+                } else if (currentSpeakingWord !== data.word) {
                     stopAllAudio();
                     setSpeakingState(data.word);
                     if (data.audio) {
                         currentAudio = new Audio(data.audio);
+                        currentAudio.volume = globalVolume;
                         currentAudio.play();
                     } else {
                         const utterance = new SpeechSynthesisUtterance(data.word);
@@ -153,7 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function setSpeakingState(word) {
         currentSpeakingWord = word;
         if (speakingTimer) clearTimeout(speakingTimer);
-        speakingTimer = setTimeout(() => { currentSpeakingWord = null; }, 500);
+        speakingTimer = setTimeout(() => { currentSpeakingWord = null; }, 1000);
     }
 
     function getEnglishVoice() {
